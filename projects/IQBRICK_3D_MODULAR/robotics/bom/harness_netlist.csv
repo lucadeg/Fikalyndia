@@ -1,0 +1,21 @@
+harness_id,signal,from,to,construction_candidate,gauge_or_dimension_candidate,acceptance_before_production,segregation_class,length_m_measured,release_status
+H-001,48V_MOTOR_BUS,DC PDU,DRIVES,2x copper flexible + PE bonding as needed,2.5-4 mm2 candidate,"PWM noise separation; derate ampacity, fault withstand, inrush, fusing; no default permitted current",POWER,TBD,UNAPPROVED
+H-002,24V_TOOL_POWER,TOOL PDU,TC-01,2 wires flex + separate appropriately designed chassis reference,0.5-1.0 mm2 candidate,"switch, fuse, no hot mating, current limit candidate 2A",POWER,TBD,UNAPPROVED
+H-003,SERVO_PHASES,DRIVE,MOTOR,3 conductors + EMI shield rated flex,0.75-2.5 mm2 candidate,U/V/W; current RMS/peak; length; shield bonding to vendor drawing,MOTOR,TBD,UNAPPROVED
+H-004,MOTOR_ENCODER,Jx motor,Jx drive,shielded differential twisted pair(s),0.14-0.25 mm2 candidate,connector pinout and compatible ABI/Hall/SSI as selected,ENCODER,TBD,UNAPPROVED
+H-005,OUTPUT_ENCODER,Jx output,Jx drive,shielded pair(s) + regulated power,0.14-0.25 mm2 candidate,"multi-turn absoluteness; shielding, EMC and error checks",ENCODER,TBD,UNAPPROVED
+H-006,CANFD_TRUNK,IPC gateway,DRIVE modules,impedance appropriate shielded twisted pair,bus end 120 ohms where topology calls for,termination at 2 ends; stubs; isolation; bitrate measured,DATA,TBD,UNAPPROVED
+H-007,SAFETY_ESTOP,E-stop devices,safety PLC,two independent safety-rated channels,rated cable by system integrator,"dual-channel diagnostic, no shared unverified path",SAFETY,TBD,UNAPPROVED
+H-008,GUARD_INTERLOCK,door switch,safety PLC,rated interlock channels,rated cable by system integrator,wiring fault detect; reset prevention,SAFETY,TBD,UNAPPROVED
+H-009,DRIVE_SAFETY,safety PLC,safe drive inputs,dedicated safety interface,OEM pinout only,do not assume ODrive generic fault as certified STO,SAFETY,TBD,UNAPPROVED
+H-010,HOLDING_BRAKE,safety brake controller,J2/J3 brake,separate power monitored,rated flex wiring,power-off retention and controlled release,SAFETY,TBD,UNAPPROVED
+H-011,THERMAL,axis thermistor,drive,low-level signal twisted wires,temperature sensor OEM,sensor short/open detect; cable run separation,SENSOR,TBD,UNAPPROVED
+H-012,TOOL_ID,tool EEPROM,reader,I2C/1-wire candidate on protected tool contacts,length and signal conditioning TBD,"ID is advisory, not safety release",TOOL_IO,TBD,UNAPPROVED
+H-013,TOOL_PRESENT,tool latch sensors,PLC,diagnostic pair(s),qualified flex wire,two channels do not automatically mean safety-rated,TOOL_IO,TBD,UNAPPROVED
+H-014,TOOL_CAN,wrist hub,tool,differential data pair,CAN FD compatible cable,mating and bus topology/termination must be engineered,TOOL_IO,TBD,UNAPPROVED
+H-015,TOOL_VACUUM,vacuum generator,tool cup,vacuum rated hose with restraint,OD4/OD6 mm candidate,collapse/leak/flow and safe blow-off,PNEUMATIC,TBD,UNAPPROVED
+H-016,TOOL_COMPRESSED_AIR,filter regulator,tool valve,pressure-rated flexible pneumatic,OD4/OD6 mm candidate,pressure relief/lockout and fittings qualified,PNEUMATIC,TBD,UNAPPROVED
+H-017,VISION_ETHERNET,edge IPC,wrist camera,flex shielded Ethernet cable,CAT5e/6 flexible candidate,EMC latency moving chain,DATA,TBD,UNAPPROVED
+H-018,CHASSIS_PE,bonding network,metal link frames,earth straps/bonding conductors,sized under applicable electrical standard,"continuity, vibration, moving axes, earthing topology",EARTH,TBD,UNAPPROVED
+H-019,EMC_SHIELDS,shields,motor drive + cabinet,360-degree termination where specified,glands and earth clamps,"conducted/radiated tests, no ground loop assumption",EARTH,TBD,UNAPPROVED
+H-020,RESERVE_TORSION,wrist axis,tool connector,torsion-rated service loop or slip ring if needed,length defined in CAD,J6 limited travel or engineered slip ring with lifetime rating,MECHANICAL,TBD,UNAPPROVED

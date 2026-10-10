@@ -65,7 +65,11 @@ python -B tools/quote.py --inputs examples/illustrative_cost_inputs.json --kit I
 La stima è una simulazione di costo dei **soli pezzi stampati**: esclude hardware esterno, certificazioni, overhead e installazione. Il file CAD OpenSCAD `cad/iqbrick_interface.scad` può essere esportato come STL da un'installazione OpenSCAD disponibile in un ambiente autorizzato; non è stato ancora renderizzato o fisicamente stampato/testato.
 
 ### Stato corrente
-- 44 SKU catalogati come P (stampabile non critico), H (ibrido da qualificare) e X (non sostituibile con stampa plastica generica).
+- 56 SKU catalogati come P (stampabile non critico), H (ibrido da qualificare) e X (non sostituibile con stampa plastica generica), inclusi 12 componenti aggiuntivi della famiglia robotica.
 - Tre kit concettuali in `examples/pilot_kits.json`.
 - Nessun pezzo approvato per impiego operativo, industriale, alimentare, strutturale o di sicurezza.
 - I test automatici verificano coerenza catalogo e modello di stima, non proprietà materiali o sicurezza reale.
+
+
+## IQBRICK ARM v0.2 — robotica a sei assi, multiutensile
+[Accedi al progetto bracci robotici](robotics/README.md): varianti LITE6/WORK6 con sei joint cartridges, riduttori e motori BLDC, sensori assoluti, ODrive oppure MCU STM32G474 + TI DRV8353R come alternative da qualificare, cablaggio 24/48V, safety indipendente, 8 utensili concettuali, interfacce di tool-change, CAD OpenSCAD/URDF e modello di screening delle coppie. Contiene **62 voci BOM** e **20 circuiti cablaggio**, oltre ai test software. Non è un robot funzionante, certificato o autorizzato alla movimentazione.

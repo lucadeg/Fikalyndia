@@ -1,0 +1,63 @@
+item_id,group,description,qty_LITE6_concept,qty_WORK6_concept,selection_group,candidate_or_reference,material_or_form,mandatory_verification,source_url,release_status
+J001,MECHANICAL,Base pedestal machined,1,1,STRUCTURE,machined flange + foundation,Al6082-T6 or steel,load tipping bolt sizing seismic/base fixing,TBD,UNAPPROVED
+J002,MECHANICAL,Upper arm load-bearing extrusion,1,1,STRUCTURE,metal extrusion tube with validated coupling,Al6082-T6,buckling stiffness fatigue dynamic load,TBD,UNAPPROVED
+J003,MECHANICAL,Forearm load-bearing extrusion,1,1,STRUCTURE,metal extrusion tube with validated coupling,Al6082-T6,deflection mass inertias,TBD,UNAPPROVED
+J004,MECHANICAL,Wrist structural frame,1,1,STRUCTURE,machined carrier,Al6082-T6,joint bending angular tolerance,TBD,UNAPPROVED
+J005,MECHANICAL,Axis bearings cartridges,6,6,STRUCTURE,paired bearings/cross roller candidate,Bearing steel,radial axial tilting load L10 life and lubrication,TBD,UNAPPROVED
+J006,MECHANICAL,Transmission precision gearbox,6,6,AXIS_TRANSMISSION,strain-wave/cycloidal/planetary candidate,Hardened steel,torque curve backlash torsional stiffness life,TBD,UNAPPROVED
+J007,MECHANICAL,Metal coupling and retainers,6,6,STRUCTURE,keyed pin + bolted machined joint,Steel,positive retention and torque specs,TBD,UNAPPROVED
+J008,MECHANICAL,Mechanical limit stops,6,6,STRUCTURE,metal stops with absorbers where needed,Steel/rubber,safety analysis and energy at fault,TBD,UNAPPROVED
+J009,MECHANICAL,Printable non-structural covers,6,6,PRINTED,IQBRICK printable shields candidates,ASA/PA12,UV/temperature creep ingress test,TBD,UNAPPROVED
+J010,MECHANICAL,Anti-backdrive/holding module gravity axes,2,2,SAFETY,vendor brakes or rated counterbalance solution,Qualified mechanical system,power loss and safe holding,TBD,UNAPPROVED
+J011,MECHANICAL,Robot mounting/transport jig,1,1,STRUCTURE,fabricated fixture,Steel,lift transport and tip hazard,TBD,UNAPPROVED
+D001,ACTUATION,BLDC servo motor axis,6,6,MOTOR,vendor motor rated with current/torque curves,Brushless servo,continuous peak speed and inertia,TBD,UNAPPROVED
+D002,ACTUATION,Motor Hall or absolute encoder,6,6,MOTOR,encoder on motor side,Encoder module,phase alignment and resolution,TBD,UNAPPROVED
+D003,ACTUATION,Output absolute joint encoder,6,6,ENCODER,qualified absolute SSI/BiSS-C compatible,Encoder module,zero backlash multi-turn and interface,TBD,UNAPPROVED
+D004,ACTUATION,Temperature probe motor,6,6,MOTOR,PT1000/NTC vendor specified,Sensor,temperature response and input range,TBD,UNAPPROVED
+D005,DRIVE,Vendor servo controller 1 axis,6,6,VENDOR_DRIVE,ODrive S1 candidate subject to safety drive review,PCB assembled,CAN bus version specs regen thermal safety functions,https://docs.odriverobotics.com/v/latest/hardware/s1-datasheet.html,UNAPPROVED
+D006,DRIVE,MCU motor control,6,6,CUSTOM_DRIVE,STM32G474RE candidate,Integrated MCU,firmware FDCAN PWM ADC verification,https://www.st.com/en/microcontrollers-microprocessors/stm32g474re.html,UNAPPROVED
+D007,DRIVE,3phase gate driver,6,6,CUSTOM_DRIVE,TI DRV8353R candidate,Integrated gate-driver,MOSFET shunts PCB EMC fault handling,https://www.ti.com/product/DRV8353R,UNAPPROVED
+D008,DRIVE,MOSFET bridge power stage,6,6,CUSTOM_DRIVE,qualified 3phase bridge MOSFETs,Semiconductor,thermal current transients shoot-through,TBD,UNAPPROVED
+D009,DRIVE,High-side/DC bus current sense,6,6,CUSTOM_DRIVE,shunt and isolated ADC reference,Sensor,calibration current bandwidth,TBD,UNAPPROVED
+D010,DRIVE,Isolated CAN-FD transceiver,6,6,CUSTOM_DRIVE,TI ISO1042 variant TBD,Semiconductor,bus isolation common mode voltage,TBD,UNAPPROVED
+D011,DRIVE,Driver PCB and heatsink assembly,6,6,CUSTOM_DRIVE,PCB with ESD protections and EMC layout,FR4/Al,thermal surge short circuit design,TBD,UNAPPROVED
+P001,POWER,AC-to-DC industrial PSU,1,1,POWER,24V or 48V supply with capacity TBD,Industrial certified PSU,simultaneous motor load regen current fault,TBD,UNAPPROVED
+P002,POWER,24V isolated tool supply,1,1,POWER,24V controlled current limited PDU,DC/DC,SELV and tool interlock rating,TBD,UNAPPROVED
+P003,POWER,Distribution unit DC fused,1,1,POWER,fused branch PDU and disconnect,Electrical device,selectivity branch current voltage drop,TBD,UNAPPROVED
+P004,POWER,Regeneration brake resistor/energy module,1,1,POWER,vendor approved regen protection,Power resistor/drive module,regen at rapid decel and fault,TBD,UNAPPROVED
+P005,POWER,Power discharge and bus monitor,1,1,POWER,DC link monitor and discharge,Electrical device,safe voltage after isolation,TBD,UNAPPROVED
+P006,POWER,Chassis protective earth/bonding,1,1,POWER,wiring straps terminals tested,Copper,bonding continuity and vibration,TBD,UNAPPROVED
+S001,SAFETY,Safety controller/relay,1,1,SAFETY,vendor safety PLC/relais selected per PLr,Certified assembly,ISO13849 evaluation incl diagnostics,TBD,UNAPPROVED
+S002,SAFETY,E-stop dual channel buttons,2,2,SAFETY,rated E-stop devices,Industrial switch,function and environmental ratings,TBD,UNAPPROVED
+S003,SAFETY,Guard interlock/locking switch,1,1,SAFETY,rated guarded cell switch,Industrial switch,fault detection and safe restart,TBD,UNAPPROVED
+S004,SAFETY,Safe drive interface,6,6,SAFETY,certified safe drive STO or equivalent safety system,Certified assembly,not assumed present on generic drive,TBD,UNAPPROVED
+S005,SAFETY,Endstop switches,6,6,LIMIT,mechanical/electronic reference switches,Industrial sensor,repeatability overtravel fault,TBD,UNAPPROVED
+S006,SAFETY,Tool retention sensors A/B,2,2,SAFETY,dissimilar sensor technologies candidate,Sensor,independent diagnostic and safety analysis,TBD,UNAPPROVED
+S007,SAFETY,Mechanical tool retention latch,1,1,SAFETY,metal quick-change OEM or machined approved,Steel,tool drop and worst-case load,TBD,UNAPPROVED
+S008,SAFETY,Servo brake interlock modules,2,2,SAFETY,qualified brake channel interface,Certified assembly,holding and loss-of-power,TBD,UNAPPROVED
+C001,CONTROL,Industrial edge computer Linux,1,1,CONTROL,x86 fanless IPC ROS2,Industrial PC,latency EMC RAM lifecycle cybersecurity,TBD,UNAPPROVED
+C002,CONTROL,Industrial controller I/O,1,1,CONTROL,isolated 24V field I/O,PLC I/O,input levels robust wiring,TBD,UNAPPROVED
+C003,CONTROL,Motion bus gateway,1,1,CONTROL,CAN FD or EtherCAT master adapter,Interface module,timestamp jitter frame loss,TBD,UNAPPROVED
+C004,CONTROL,Tool EEPROM ID ,1,1,TOOL_IO,industrial ID/EEPROM reader,Memory IC,whitelist no safety reliance,TBD,UNAPPROVED
+C005,CONTROL,Time sync / logger,1,1,CONTROL,integrated IPC logger,Software/system,audit fault time and retention,TBD,UNAPPROVED
+W001,WIRING,Flexible DC bus cable,1,1,WIRING,2.5-4 mm2 example flexible rated pair,Copper cable,ampacity short circuit derating,TBD,UNAPPROVED
+W002,WIRING,3phase motor flexible shielded bundle,6,6,WIRING,0.75-2.5 mm2 example U-V-W,Shielded copper,PWM EMI temperature flex,TBD,UNAPPROVED
+W003,WIRING,Encoder differential twisted pairs,6,6,WIRING,shielded 2-4 pairs 0.14-0.25 mm2,Twisted pair,baud EMI bend life,TBD,UNAPPROVED
+W004,WIRING,CAN-FD shielded pair trunk,1,1,WIRING,qualified impedance pair with end termination,Cable,stubs endpoints common mode,TBD,UNAPPROVED
+W005,WIRING,Safety dual-channel cable harness,1,1,WIRING,fault-aware industrial flex harness,Cable,PLr validation and segregation,TBD,UNAPPROVED
+W006,WIRING,Cable chain continuous flex,1,1,WIRING,industrial e-chain/robotic flex ,Mechanical polymer,bend radius torsion fatigue,TBD,UNAPPROVED
+W007,WIRING,24V tool cable harness,1,1,WIRING,keyed tool side 24V CAN IO,Copper/connector,current tool disconnect non exposed contacts,TBD,UNAPPROVED
+W008,WIRING,Shielded industrial Ethernet,1,1,WIRING,EtherCAT or vision link as selected,Copper cable,EMC strain relief,TBD,UNAPPROVED
+W009,WIRING,Power/encoder connectors M8/M12 or vendor,1,1,WIRING,selected rated keyed connector set,Industrial connector,current IP mating cycles keying,TBD,UNAPPROVED
+W010,WIRING,Strain-relief gland and wrap,1,1,WIRING,proper strain relief with grounding,Polymer/metal,protect abrasion and shock,TBD,UNAPPROVED
+T001,TOOLING,Tool flange metal with keyed datum,1,1,TOOLING,selected ISO9409-1 compatible pattern,Al6082/Steel,source drawing load/bolt pattern,https://www.iso.org/standard/36578.html,UNAPPROVED
+T002,TOOLING,Tool changer rack and dock,1,1,TOOLING,metal parking fixture,Steel,tool supported while no latch,TBD,UNAPPROVED
+T003,TOOLING,Tool communication interface,1,1,TOOL_IO,tool I/O 24V CAN and identity,Industrial electronics,electrical safe mating and topology,TBD,UNAPPROVED
+T004,TOOLING,Vacuum source or air distribution,0,0,OPTIONAL_TOOL,commercial pneumatic kit,Certified component,pressure air consumption hygiene,TBD,UNAPPROVED
+T005,TOOLING,Parallel gripper end effector,0,0,OPTIONAL_TOOL,commercial gripper with exchangeable tips,Mechatronic system,grip retention fail-safe,TBD,UNAPPROVED
+T006,TOOLING,Vision tool camera,0,0,OPTIONAL_TOOL,global shutter industrial camera,Sensor,tool CoG image calibration,TBD,UNAPPROVED
+T007,TOOLING,Probe or brush tool,0,0,OPTIONAL_TOOL,tool selected case by case,Mechatronic system,force and guarding,TBD,UNAPPROVED
+Q001,QA,Force/torque measurement fixture,1,1,LAB_ONLY,calibrated torque test bench,Test equipment,static dynamic stop effects,TBD,UNAPPROVED
+Q002,QA,Calibration encoder fixture,1,1,LAB_ONLY,precision indexed fixture,Test equipment,absolute zero across reboots,TBD,UNAPPROVED
+Q003,QA,Calibration F/T sensor optional,0,0,OPTIONAL_SENSOR,qualified 6axis force torque transducer,Sensor,calibration overload,TBD,UNAPPROVED
+Q004,QA,Safety validation instruments,1,1,LAB_ONLY,qualified measurement/test gear,Test equipment,traceable stop times safety diagnostics,TBD,UNAPPROVED

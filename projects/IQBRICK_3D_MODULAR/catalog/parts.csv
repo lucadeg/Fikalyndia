@@ -43,3 +43,15 @@ IQB-FEN-004,FENCE,Pannello decorativo removibile,H,C1,CONCEPT,IQB-H25,ASA,FFF,Cl
 IQB-GEN-001,GENERAL,Piastra provino geometrico,P,C0,CONCEPT,IQB-P25,PETG,FFF,Fit demo,Prototype only,false
 IQB-GEN-002,GENERAL,Dima per foratura non strutturale,P,C0,CONCEPT,IQB-P25,PLA,FFF,Bench jig,No drill safety shield,false
 IQB-GEN-003,GENERAL,Modulo etichetta versione,P,C0,CONCEPT,IQB-P25,PETG,FFF,Revision identifier,No safety marking substitution,false
+IQB-ROB-006,ROBOTICS,Wrist cable protective guide,P,C1,CONCEPT,IQB-WIRE,PA12,SLS,Low energy cable organization,Must not impede joint travel and bend radius,false
+IQB-ROB-007,ROBOTICS,Encoder sensor bezel,P,C1,CONCEPT,IQB-P25,ASA,FFF,Protective accessory away from load path,No sensor alignment without mechanical qualification,false
+IQB-ROB-008,ROBOTICS,Tool parking identification clip,P,C0,CONCEPT,IQB-P25,PETG,FFF,Rack labels and revision identification,Not supporting tool mass,false
+IQB-ROB-009,ROBOTICS,Gripper soft test pad,P,C1,CONCEPT,IQB-EOAT,TPU,FFF,Prototype jaw pad on benchtop gripper,No food contact and no load-retaining claims,false
+IQB-ROB-010,ROBOTICS,Joint load-bearing housing,H,C2,CONCEPT,IQB-H25,ALUMINIUM,CNC,Machined housing with optional printed cover,Bearing seats and joint load test required,false
+IQB-ROB-011,ROBOTICS,Robot quick tool retention latch,X,C3,CONCEPT,NONE,STEEL,PURCHASE,Positive retaining interface with load rating,Not replaceable by snap fit polymer,false
+IQB-ROB-012,ROBOTICS,Brake for gravity joints,X,C3,CONCEPT,NONE,CERTIFIED_BRAKE,PURCHASE,Safety holding system,Safety release and power failure tests,false
+IQB-ROB-013,ROBOTICS,Motor servo electronics,X,C3,CONCEPT,NONE,CERTIFIED_SYSTEM,PURCHASE,Electrical actuation controller candidate,Servo rated and safety controls separate,false
+IQB-ROB-014,ROBOTICS,Tool interface protective cap,P,C0,CONCEPT,IQB-P25,ASA,FFF,Stored disconnected tool protection,No force or energized electrical contact,false
+IQB-ROB-015,ROBOTICS,Cable chain adaptor plate,H,C2,CONCEPT,IQB-H25,ALUMINIUM,CNC,Metal anchor for moving harness,Motion bending strain relief verify,false
+IQB-ROB-016,ROBOTICS,Robot axis keyed structural shaft,X,C3,CONCEPT,NONE,METAL,CNC,Load bearing shaft,No ordinary polymer print substitution,false
+IQB-ROB-017,ROBOTICS,Force sensor non-load shroud,P,C1,CONCEPT,IQB-P25,PA12,SLS,Sensor enclosure in guarded cell,Protect without distorting metrology,false
