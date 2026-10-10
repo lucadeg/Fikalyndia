@@ -1,21 +1,153 @@
 # FIKALYNDIA
 
-Piattaforma agroindustriale pugliese basata sulla valorizzazione integrale di *Opuntia ficus-indica*.
+**Master Project v2.2 · 7 ottobre 2026 · Puglia, Italia**
 
-## Documento guida
+*FIKALYNDIA è un piano d'impresa unitario per la trasformazione e la commercializzazione del fico d'India pugliese (`Opuntia ficus-indica`), con una roadmap per la progressiva integrazione agricola, industriale, digitale e circolare.*
 
-- [Master Project v2.0 — 6 ottobre 2026](docs/master/FIKALYNDIA_Master_Project_v2.0_2026-10-06.md) — riferimento corrente: un'unica impresa; fase iniziale di trasformazione e commercializzazione; richiesta di €50.000 nell'ambito di Resto al Sud 2.0 (ammissibilità da verificare).
-- [Master Project v1.0 — 2 ottobre 2026](docs/archive/FIKALYNDIA_Master_Project_v1.0_2026-10-02.md) — versione storica per tracciabilità.
-- [Biologia, nutrizione, agronomia, biochimica e zero-waste v1.0](docs/scienza/FIKALYNDIA_Biologia_Nutrizione_Agronomia_Biochimica_ZeroWaste_v1.0_2026-10-02.md) — studio tecnico-scientifico complementare.
+> **Documento guida corrente:** [Master Project v2.2 — testo integrale](docs/master/FIKALYNDIA_Master_Project_v2.2_2026-10-07_ESTRAZIONE_TESTUALE.md).  
+> **Nota di integrità:** il file Markdown è l'estrazione testuale dell'originale Word da **71.036.241 byte** e **37 tavole grafiche**. Il **DOCX binario originale non è ancora caricato su GitHub**: le tavole ad alta risoluzione restano conservate nell'allegato originale e non sono rappresentate graficamente nel file Markdown. Il testo non va presentato come equivalente visuale al Word.
 
-## Perimetri separati
+## 1. Identità e modello iniziale
 
-La fase iniziale FIKALYNDIA da €50.000 riguarda la trasformazione agroalimentare e la commercializzazione del fico d'India. Eventuali iniziative agricole, fungicole o infrastrutturali sono programmi di sviluppo indipendenti, soggetti a studi di fattibilità, autorizzazioni e fonti finanziarie specifiche. Non vanno imputati automaticamente al budget iniziale né dichiarati finanziati senza concessione.
+| Elemento | Definizione dal master v2.2 |
+|---|---|
+| Società iniziale | **Un'unica impresa FIKALYNDIA** |
+| Attività iniziale | Acquisto di materia prima agricola tracciabile, trasformazione, confezionamento e vendita |
+| Territorio | Puglia |
+| Materia prima strategica | `Opuntia ficus-indica` |
+| ATECO primario **proposto** | **10.39.00** — Altre attività di lavorazione e conservazione di frutta e ortaggi |
+| Misura iniziale di riferimento | Resto al Sud 2.0, **voucher richiesto €50.000** — ammissibilità da verificare |
+| Modello | Trasformazione agroalimentare, micro-hub, servizi esterni selettivi, vendite B2B e D2C |
+| Strategia economica | Avvio **asset-light**; investimenti agricoli e infrastrutturali rimandati ai risultati di mercato |
 
-## Integrità documentale
+**Regola fondante:** il voucher iniziale da €50.000 riguarda il perimetro produttivo-commerciale d'avvio e **non finanzia automaticamente** terreni, parco macchine, impianti ipogei, distillerie, cosmetica, servizi agritech, filiere officinali o bioraffineria.
 
-I documenti principali sono archiviati come versioni distinte, senza sostituire retroattivamente i contenuti precedenti. Le integrazioni successive devono essere tracciate in branch e pull request dedicati.
+### Filiera iniziale
 
-## Programmi evolutivi
+```text
+Fornitori agricoli qualificati
+   ↓
+Ricezione e tracciabilità della materia prima
+   ↓
+Pretrattamento e trasformazione agroalimentare
+   ↓
+Controlli igienici, qualità e conservazione
+   ↓
+Confezionamento e identità di marca
+   ↓
+B2B · Horeca · Retail · E-commerce
+   ↓
+Margini misurati → reinvestimento nelle fasi successive
+```
 
-**IPOGEO** — programma pilota per coltivazioni in ambiente controllato e, ove tecnicamente fattibile, ipogeo. Il progetto funghi P01 viene sviluppato in branch dedicato e non modifica il business case base FIKALYNDIA.
+## 2. Architettura prodotti del master
+
+**Prime linee commerciali**, secondo il capitolo 9 del Master v2.2:
+
+- **FIKALYNDIA Pure**;
+- **FIKALYNDIA Preserve**;
+- **FIKALYNDIA Professional Base**;
+- **FIKALYNDIA Dried / Fruit Leather** (successiva priorità P1).
+
+Il master distingue le linee di partenza da spirits, beauty, estratti, oil, biorefinery e attività agricole avanzate. Queste ultime sono **roadmap future**, da realizzare soltanto dopo dimostrazione di domanda, legalità, fattibilità tecnica e finanza.
+
+## 3. Roadmap industriale FIKALYNDIA
+
+| Fase del master v2.2 | Orizzonte indicativo | Obiettivo |
+|---|---|---|
+| **Fase 0** — Avvio | 0–6 mesi | trasformazione e commercializzazione iniziale |
+| **Fase 1** — Validazione | 6–18 mesi | domanda reale, processi, margini, riordini |
+| **Fase 2** — Semi-integrazione | 18–36 mesi | primi investimenti selettivi a valle delle prove |
+| **Fase 3** — Integrazione | 36–60 mesi | allargamento ragionato di filiere e infrastrutture |
+| **Fase 4** — Piattaforma | oltre 60 mesi | ecosistema agroindustriale e circolare integrato |
+
+Il master descrive **dieci decision gate**, KPI di fornitura, trasformazione, qualità, mercato, sostenibilità e servizi agricoli. I traguardi sono obiettivi, non risultati operativi già raggiunti.
+
+## 4. Atlante visuale del Master v2.2 — 37 tavole
+
+**Nel DOCX originale sono incorporate 37 immagini**. Di seguito l'indice testuale delle tavole, conservato per navigazione e futura pubblicazione degli originali ad alta risoluzione.
+
+| Tavola | Titolo |
+|---:|---|
+| 01 | Masterplan pilota: filiera prima del terreno |
+| 02 | Bonifica ed efficientamento del terreno |
+| 03 | Layout colturale futuro |
+| 04 | Infrastrutture: ciò che serve, quando serve |
+| 05 | Strategia anno 1 |
+| 06 | Calendario operativo 0–12 mesi |
+| 07 | Budget iniziale €50.000 |
+| 08 | Economics: dalla materia prima al margine |
+| 09 | Catena del valore zero-waste |
+| 10 | Visione a regime |
+| 11 | Fermentato premium |
+| 12 | Mediterranean Craft Ale |
+| 13 | Amaro / liquore mediterraneo |
+| 14 | Collezione food artisan |
+| 15 | Portfolio premium di famiglia |
+| 16 | Seed oil & skincare |
+| 17 | Herbal collection |
+| 18 | Gourmet, snack e derivati |
+| 19 | Wellness line |
+| 20 | Luxury gift set |
+| 21 | Puglian prickly pear collection |
+| 22 | Zafferano di Puglia |
+| 23 | Camomilla e calendula |
+| 24 | Coriandolo e Nigella sativa |
+| 25 | Erbe aromatiche di Puglia |
+| 26 | Apiario e impollinazione |
+| 27 | Collezione colture complementari |
+| 28 | Land & AgriTech — avvio asset-light |
+| 29 | LAND START — workflow |
+| 30 | Matrice servizi terzi |
+| 31 | Hub + Satellite |
+| 32 | Smart irrigation & sensor kit |
+| 33 | Flotta agritech futura |
+| 34 | Land & AgriTech — modello di ricavo |
+| 35 | Sviluppo ipogeo — concept futuro |
+| 36 | FIKALYNDIA FarmOS |
+| 37 | Visione integrata 60+ mesi |
+
+**Non presumere che le Tavole 28–37 siano già impianti, beni o servizi attivi:** sono roadmap visuali integrate nel master. L'assenza dei file immagine nel repository rimane una lacuna documentale esplicita finché il Word non verrà trasferito.
+
+## 5. Programma IPOGEO — moduli industriali separati
+
+L'atlante del master v2.2 include lo **sviluppo ipogeo come concept futuro (Tavola 35)**. Il successivo programma IPOGEO è sviluppato in branch separati per mantenere la tracciabilità tecnica e la distinzione dei fabbisogni finanziari:
+
+| Piano | Tema | Branch | Revisione |
+|---|---|---|---|
+| **IPOGEO P01** | Fungaia indoor / ipogea | [`ipogeo/01-fungicoltura`](../../tree/ipogeo/01-fungicoltura) | [PR #1](../../pull/1) |
+| **IPOGEO P02** | Microgreens e coltivazione verticale LED | [`ipogeo/02-microgreens`](../../tree/ipogeo/02-microgreens) | [PR #2](../../pull/2) |
+| **IPOGEO P03** | Piante officinali, aromatiche e botanicals | [`ipogeo/03-piante-officinali`](../../tree/ipogeo/03-piante-officinali) | [PR #3](../../pull/3) |
+
+I tre piani sono **prefattibilità**, non cantieri autorizzati o domande di finanziamento approvate; le PR Draft non vanno dichiarate integrate su `main`.
+
+## 6. Biblioteca documentale
+
+| Documento | Funzione |
+|---|---|
+| [**Master Project v2.2 — testo integrale**](docs/master/FIKALYNDIA_Master_Project_v2.2_2026-10-07_ESTRAZIONE_TESTUALE.md) | **Riferimento testuale principale**, estratto dal DOCX originale |
+| [Master Project v2.0 — 6 ottobre 2026](docs/master/FIKALYNDIA_Master_Project_v2.0_2026-10-06.md) | Baseline storica precedente |
+| [Master Project v1.0 — 2 ottobre 2026](docs/archive/FIKALYNDIA_Master_Project_v1.0_2026-10-02.md) | Archivio storico |
+| [Studio biologia, nutrizione, agronomia, biochimica e zero-waste v1.0](docs/scienza/FIKALYNDIA_Biologia_Nutrizione_Agronomia_Biochimica_ZeroWaste_v1.0_2026-10-02.md) | Integrazione scientifica e ciclo di valorizzazione |
+
+### Integrità del documento v2.2 originale
+
+```text
+Nome sorgente:
+FIKALYNDIA_Master_Project_v2.2_2026-10-07_COMPLETO_37_TAVOLE_HIRES.docx
+
+Dimensione: 71.036.241 byte
+Tavole incorporate: 37
+SHA-256:
+f7830136249524f3e63280ef767c75a62837fd68b89b059bb52a0688f91940a9
+```
+
+**Stato di pubblicazione:** `README.md` aggiornato alla v2.2 e contenuto testuale archiviato; **DOCX e 37 illustrazioni ad alta risoluzione ancora da pubblicare**. Non affermare altrimenti finché caricamento e SHA-256 del file GitHub non sono verificati.
+
+## 7. Regole di gestione
+
+1. Conservare i documenti storici senza riscriverli.
+2. Separare le assunzioni progettuali da dati misurati, investimenti approvati e contributi concessi.
+3. Documentare i cambi di perimetro finanziario, le dipendenze e le eventuali infrastrutture comuni.
+4. Effettuare studi edilizi, geotecnici, sanitari, energetici ed economici prima di costruire qualsiasi spazio sotterraneo.
+5. Pubblicare le modifiche ai moduli in branch e PR specifiche, con controlli di integrità e tracciabilità.
