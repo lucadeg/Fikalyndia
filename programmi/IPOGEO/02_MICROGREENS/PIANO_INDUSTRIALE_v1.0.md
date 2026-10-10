@@ -279,3 +279,9 @@ La coltivazione indoor non è “zero-energy”, “zero-CO₂” né “biologi
 [N] Nessun impianto, rilievo, preventivo firmato, prova colturale, contratto, certificazione, bando approvato, concessione o capitale finanziato è documentato per P02.
 
 **Non usare il presente documento per dichiarare attività operative già eseguite.**
+
+## 15. Aggiornamento critica tesoreria — 10/10/2026
+
+È stato aggiunto un [modello mensile di cassa 2027–2029](TESORERIA_36_MESI.csv), con [metodologia](TESORERIA_METODOLOGIA.md) esplicita. Nello scenario con incassi a 30 giorni e spese pagate nello stesso mese, la cassa operativa cumulata raggiunge il **minimo di circa −€89.567**, prima di CAPEX, IVA, prestiti, imposte e sovvenzioni. Pertanto i **€30.000 di circolante iniziale** del fabbisogno base **€330.000** non rappresentano una copertura realistica del ramp-up. La copertura lorda CAPEX più deficit operativo minimo sarebbe **circa €389.567**, con ulteriori necessità possibili.
+
+Questa evidenza non autorizza a inventare contributi o mutui. Il piano finanziario bancabile deve quantificare liquidità nel tempo e non soltanto investimenti fissi e un anno a regime.
