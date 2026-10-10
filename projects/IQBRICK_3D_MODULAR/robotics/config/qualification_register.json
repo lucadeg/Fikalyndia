@@ -1,0 +1,147 @@
+{
+  "schema_version": "0.3.0",
+  "target": "IQBRICK ARM six-axis platform",
+  "overall_status": "BLOCKED_NO_REAL_WORLD_VALIDATION",
+  "design_inputs_provisional": true,
+  "qualification_owner_assigned": false,
+  "site_specific_environment_approved": false,
+  "commissioned": false,
+  "hardware_motion_approved": false,
+  "items": [
+    {
+      "id": "G01",
+      "discipline": "site",
+      "name": "Approved use-case URS and duty cycle",
+      "status": "OPEN",
+      "owner_role": "Industrial owner",
+      "evidence": [],
+      "acceptance": "payload, TCP, rate, environment and business case signed"
+    },
+    {
+      "id": "G02",
+      "discipline": "cad",
+      "name": "Dimensioned mechanical CAD/STEP and true mass properties",
+      "status": "OPEN",
+      "owner_role": "Mechanical designer",
+      "evidence": [],
+      "acceptance": "6 joint cartridges + collision envelope + link mass and CoG measured"
+    },
+    {
+      "id": "G03",
+      "discipline": "mechanics",
+      "name": "Dynamics and structural fatigue FEA correlated to tests",
+      "status": "OPEN",
+      "owner_role": "Mechanical engineer",
+      "evidence": [],
+      "acceptance": "load cases, joint bending, failure cases, material datasheets and tested load path"
+    },
+    {
+      "id": "G04",
+      "discipline": "drives",
+      "name": "Actuator and gearbox curves verified for six axes",
+      "status": "OPEN",
+      "owner_role": "Motion control engineer",
+      "evidence": [],
+      "acceptance": "exact orderable models, continuous/peak torque speed, inertia, ratio, stiffness, temp, life"
+    },
+    {
+      "id": "G05",
+      "discipline": "power",
+      "name": "48V DC power, regen, braking and fault coordination",
+      "status": "OPEN",
+      "owner_role": "Electrical engineer",
+      "evidence": [],
+      "acceptance": "manufacturer drive derating, bus transient, cable sizing, fuse selectivity and EMI"
+    },
+    {
+      "id": "G06",
+      "discipline": "safety",
+      "name": "Machine ISO 12100 risk assessment and safety requirements PLr",
+      "status": "OPEN",
+      "owner_role": "Functional safety engineer",
+      "evidence": [],
+      "acceptance": "hazard IDs, each SF PLr and risk reduction signed"
+    },
+    {
+      "id": "G07",
+      "discipline": "safety",
+      "name": "Safety hardware evidence and integrated validation",
+      "status": "OPEN",
+      "owner_role": "Functional safety engineer",
+      "evidence": [],
+      "acceptance": "certified components as required, ISO 13849/IEC62061 architecture and validation"
+    },
+    {
+      "id": "G08",
+      "discipline": "safety",
+      "name": "Joint holding against gravity under supply failure",
+      "status": "OPEN",
+      "owner_role": "Motion and safety engineer",
+      "evidence": [],
+      "acceptance": "brake/counterbalance, power fail with worst-case load physical test"
+    },
+    {
+      "id": "G09",
+      "discipline": "toolchanger",
+      "name": "Tool latch retention, dual diagnostics and drop mitigation",
+      "status": "OPEN",
+      "owner_role": "Mechanical and safety engineer",
+      "evidence": [],
+      "acceptance": "mechanical proof tests and fault injection with every tool"
+    },
+    {
+      "id": "G10",
+      "discipline": "control",
+      "name": "Motion hardware, ROS2 integration, calibration and traceability",
+      "status": "OPEN",
+      "owner_role": "Controls developer",
+      "evidence": [],
+      "acceptance": "drive/encoder feedback and local deterministic loop test, signed firmware"
+    },
+    {
+      "id": "G11",
+      "discipline": "electrical",
+      "name": "IEC60204 etc electrical/EMC panel/harness installation evidence",
+      "status": "OPEN",
+      "owner_role": "Qualified electrician/engineer",
+      "evidence": [],
+      "acceptance": "electrical drawings, PE continuity, insulation, EMC and protected wiring"
+    },
+    {
+      "id": "G12",
+      "discipline": "manufacturing",
+      "name": "FAT / SAT / operation manual and instruction",
+      "status": "OPEN",
+      "owner_role": "QA and integrator",
+      "evidence": [],
+      "acceptance": "passed physical bench + cell tests and approved operating procedures"
+    },
+    {
+      "id": "G13",
+      "discipline": "food",
+      "name": "Separate hygienic/food-contact validation if needed",
+      "status": "OPEN",
+      "owner_role": "Food safety engineer",
+      "evidence": [],
+      "acceptance": "MOCA/HACCP and cleanability for applicable tools"
+    },
+    {
+      "id": "G14",
+      "discipline": "underground",
+      "name": "Separate underground site assessment if needed",
+      "status": "OPEN",
+      "owner_role": "Site and fire engineer",
+      "evidence": [],
+      "acceptance": "site permits, fire/ventilation/radon/egress, water ingress"
+    },
+    {
+      "id": "G15",
+      "discipline": "finance",
+      "name": "Comparable vendor RFQ + TCO + payback",
+      "status": "OPEN",
+      "owner_role": "Procurement/finance",
+      "evidence": [],
+      "acceptance": "quotes and unit economics by operation, outsource alternative"
+    }
+  ]
+}

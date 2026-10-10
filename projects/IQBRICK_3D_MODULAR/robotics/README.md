@@ -68,3 +68,15 @@ Inventario reale dei carichi e del ciclo, relazione meccanica e CAD quotato, par
 | J3 | 60:1 | 75% | 0,5934 Nm | 343,77 rpm |
 
 Questi numeri **non includono coppia/inertia dinamica, urti, curve del motore, riduttore effettivo, limiti termici o fattori safety** e non autorizzano acquisto/avvio. Aggiornare con CAD di massa verificata e duty cycle reale. I risultati aggiuntivi sono coperti da dieci nuovi test: **42 test robotici**, più 20 del nucleo IQBRICK.
+
+
+## Stage 3 — evidence-driven technical gate
+The robotics package also includes:
+- [dynamics6.py](tools/dynamics6.py), an independent 3D 6-axis rigid-body screening engine with numerical Coriolis and testable energy identities;
+- [power_regen_screen.py](tools/power_regen_screen.py), a nominal 48V/50.5V voltage-headroom and simplistic regenerative-capacitor risk example, not a power circuit design;
+- [release_audit.py](tools/release_audit.py), with the 15 still-open gates in [qualification_register.json](config/qualification_register.json);
+- [source-linked component candidates](bom/verified_candidate_sources.csv) and [25 unexecuted FAT/SAT procedures](bom/fat_sat_test_matrix.csv);
+- [3D printable annular fit coupon](examples/tool_fit_annular_coupon_unrated.stl) plus [stdlib STL generator](tools/mesh_coupler_coupon.py). The artifact is a printable *geometric test coupon*, not a load-bearing toolchanger.
+- [Engineering documents](docs/ENGINEERING_EXECUTION_BACKLOG.md) with detailed mechanical, electrical, CAD, RFQ and FAT/SAT requirements.
+
+The CI template (ci/iqbrick-robotics-ci.template.yml) defines software checks and fail-closed gates, but is not yet installed under .github/workflows because the GitHub OAuth credential lacks workflow scope. Locally executed tests do not prove physical safety, manufacturer performance, dimensional accuracy after printing or certification. Robot motors and manipulator hardware have **not been ordered, fabricated or energized**.

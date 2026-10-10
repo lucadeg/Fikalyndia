@@ -1,0 +1,26 @@
+test_id,stage,test_objective,method_plan,evidence_required,acceptance_criteria_to_define,owner_role,state
+FAT-001,power-off,Mechanical joint cartridge clearances and fasteners,"Drawings, gauges, torque sheet, inspection","Dimensions and revision, photo, signed technician","Within approved tolerance, none defined yet",mechanical lead,NOT_RUN
+FAT-002,power-off,Robot base stability and anchor strength,Foundation/basement signed design + proof-load,Signed base report,Approved mount withstands worst load,structural engineer,NOT_RUN
+FAT-003,power-off,Tool latch static holding strength,Test on guarded fixture with instrumented load,Force-displacement graph with signature,Above design load with factor derived from risk,mechanical lead,NOT_RUN
+FAT-004,power-off,Encoder absolute zero/calibration,"Independent position standards, reboots",Encoder logs/calibration SHA256,Repeatability within accepted tolerance,motion engineer,NOT_RUN
+FAT-005,power-off,Cable bend/strain and PE routing,Measure installation and each joint swept range,"Harness drawings, PE and strain photos",Cable fatigue and safety separation accepted,electrical lead,NOT_RUN
+FAT-006,power-off,Metal fabrication and bearing preload,QA inspection and supplier certificates,CMM/weld/bearing records,Drawings approved and all CTQs passed,mechanical lead,NOT_RUN
+FAT-007,low-energy-bench,Motor current/velocity/torque curves J1–J6,Instrumented single-axis bench under current limitation,Load/temperature/time data each joint,Vendor operating envelope and duty passed,motion engineer,NOT_RUN
+FAT-008,low-energy-bench,Drive DC voltage overshoot and regeneration,Controlled deceleration plus voltage measurement,Waveforms and test log,Below published drive maximum incl margin,electrical lead,NOT_RUN
+FAT-009,low-energy-bench,Short circuit and branch protection,Approved electrical test protocol and fault simulation,Protective test records,Fault isolation meets signed protection coordination,electrical lead,NOT_RUN
+FAT-010,low-energy-bench,Encoder dropout and command watchdog,Fault injection on isolated bench,Time logs and stop response,Validated stop policy and no unexpected motion,control/safety team,NOT_RUN
+FAT-011,low-energy-bench,Motor driver thermal steady state,Duty load & thermal imaging,"Temperature profiles, ambient and calibration",Within published ratings incl hottest position,motion engineer,NOT_RUN
+FAT-012,guarded-cell,Gravity axis loss-of-power retention,Safely supported high-load test with approved safety setup,Brake release/hold curves and measured drop,No dangerous fall under worst payload/tool,safety engineer,NOT_RUN
+FAT-013,guarded-cell,Safety E-stop dual channels,Independent fault injection and measured stop time,"Signed test report, PLr function trace",Accepted risk-specific required performance,safety engineer,NOT_RUN
+FAT-014,guarded-cell,"Safety door, guard reset and restart",Guard opened during bounded motion test,"Logs, circuit traces",No hazardous unexpected restart,safety engineer,NOT_RUN
+FAT-015,guarded-cell,Toolchanger loss supply and release prevention,Guarded tool rack test under possible load,Mechanical retention and dual-signal report,All unsafe release failures blocked physically,safety engineer,NOT_RUN
+FAT-016,guarded-cell,Tool ID revision mismatch,Wrong-tool offline and supervised commissioning test,Trace/tool manifest logs,No tool-based recipe enabled incorrectly,QA and control,NOT_RUN
+FAT-017,guarded-cell,Workspace and reach with all validated tools,"Measured 3D path, collision envelope, singularities",Robot calibration and collision fixtures,Within approved reach and clearance,robot integrator,NOT_RUN
+FAT-018,guarded-cell,Accuracy/repeatability ISO9283 relevant,Calibrated measurement method and cycles,Position distributions/cycle times,Task-specific approved accuracy,robot integrator,NOT_RUN
+FAT-019,guarded-cell,Endurance of joints and wiring harness,Long-duration duty with temperature and faults,"Test-hour history, maintenance events",Declared target reliability evidenced,QA,NOT_RUN
+SAT-001,site,Power/ground/EMC at deployment site,Qualified electrician and EMI validation,"PE, insulation and functional reports",Compliance to site/specification,electrical lead,NOT_RUN
+SAT-002,site,Protective cell stop-distance and safe access,Physical integrated function tests,Signed site safety dossier,Safety approval for actual work cell,safety engineer,NOT_RUN
+SAT-003,site,Opuntia goods grip/handling capacity,Process trial with real load and packaging,"Throughput, drop, damage, rejected lots",Business-approved effectiveness & safe use,process owner,NOT_RUN
+SAT-004,site,Food contact or hygiene when applicable,Sanitation/MOCA process validation,HACCP/MOCA evidence,Conformity to exact tool/product destination,food safety,NOT_RUN
+SAT-005,site,Underground site suitability when applicable,"Legal, radon, fire, ventilation and egress reviews",Approved site documents,All approvals and emergency drills complete,site engineer,NOT_RUN
+SAT-006,site,Operational recovery & maintenance,"Operator training, faults and restore drill","Training, manuals, incident and service logs",No unexpected restarts; traceability verified,QA,NOT_RUN
