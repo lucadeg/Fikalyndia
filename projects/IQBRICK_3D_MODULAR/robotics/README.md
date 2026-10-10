@@ -54,3 +54,17 @@ Inventario reale dei carichi e del ciclo, relazione meccanica e CAD quotato, par
 - ISO 9409-1 (flange): https://www.iso.org/standard/36578.html
 - ISO 10218-1 e 10218-2 2025: https://www.iso.org/standard/73933.html e https://www.iso.org/standard/73934.html
 - UE regolamento macchine: https://eur-lex.europa.eu/eli/reg/2023/1230/en
+
+
+## Stage 2 — verifica preliminare motori/riduttori
+- [Gearbox and servo sizing calculator](tools/actuator_sizing.py) con [rapporti/rendimenti assunti](examples/gear_scenarios.json): valore meramente **illustrativo**, non scelta hardware.
+- [Provino OpenSCAD dell'accoppiamento utensile](cad/toolchanger_alignment_coupon.scad): cover, locator e dock per prove geometriche. Non è una flangia portante né una serratura.
+- [Test supplementari](tests/test_actuator_sizing.py) su rendimenti, coppia al motore, giri/minuto, validazione degli input e blocco di approvazioni fittizie.
+
+### WORK6: esempio J2/J3 con assunzioni non verificate
+| Asse | Rapporto ipotetico | Efficienza ipotetica | Coppia motore di screening | Velocità motore a 0,6 rad/s uscita |
+|---|---:|---:|---:|---:|
+| J2 | 80:1 | 75% | 0,9208 Nm | 458,37 rpm |
+| J3 | 60:1 | 75% | 0,5934 Nm | 343,77 rpm |
+
+Questi numeri **non includono coppia/inertia dinamica, urti, curve del motore, riduttore effettivo, limiti termici o fattori safety** e non autorizzano acquisto/avvio. Aggiornare con CAD di massa verificata e duty cycle reale. I risultati aggiuntivi sono coperti da dieci nuovi test: **42 test robotici**, più 20 del nucleo IQBRICK.
