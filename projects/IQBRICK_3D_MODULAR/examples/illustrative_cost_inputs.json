@@ -1,0 +1,41 @@
+{
+  "disclaimer": "DEMONSTRATION ONLY. NO REAL PRICES OR MEASURED PRINT TIME. External hardware costs are not included.",
+  "part_estimates": {
+    "IQB-AGR-001": {
+      "mass_g": 110,
+      "print_hours": 2.3,
+      "operator_hours": 0.15,
+      "material_eur_per_kg": 22,
+      "machine_eur_per_hour": 3.5,
+      "operator_eur_per_hour": 18,
+      "consumables_eur": 0.2,
+      "qa_eur": 0.5,
+      "postprocessing_eur": 0.4,
+      "scrap_fraction": 0.1
+    },
+    "IQB-AGR-002": {
+      "mass_g": 15,
+      "print_hours": 0.4,
+      "operator_hours": 0.15,
+      "material_eur_per_kg": 22,
+      "machine_eur_per_hour": 3.5,
+      "operator_eur_per_hour": 18,
+      "consumables_eur": 0.2,
+      "qa_eur": 0.5,
+      "postprocessing_eur": 0.4,
+      "scrap_fraction": 0.1
+    },
+    "IQB-AGR-003": {
+      "mass_g": 12,
+      "print_hours": 0.25,
+      "operator_hours": 0.15,
+      "material_eur_per_kg": 22,
+      "machine_eur_per_hour": 3.5,
+      "operator_eur_per_hour": 18,
+      "consumables_eur": 0.2,
+      "qa_eur": 0.5,
+      "postprocessing_eur": 0.4,
+      "scrap_fraction": 0.1
+    }
+  }
+}

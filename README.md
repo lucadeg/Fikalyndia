@@ -157,3 +157,8 @@ f7830136249524f3e63280ef767c75a62837fd68b89b059bb52a0688f91940a9
 3. Documentare i cambi di perimetro finanziario, le dipendenze e le eventuali infrastrutture comuni.
 4. Effettuare studi edilizi, geotecnici, sanitari, energetici ed economici prima di costruire qualsiasi spazio sotterraneo.
 5. Pubblicare le modifiche ai moduli in branch e PR specifiche, con controlli di integrità e tracciabilità.
+
+
+## IQBRICK — Sistema modulare stampabile in 3D (sottoprogetto autonomo)
+
+[IQBRICK / Modular Additive Construction System](projects/IQBRICK_3D_MODULAR/README.md): catalogo di componenti stampabili o ibridi, interfacce parametriche P25, kit pilota, scomposizione dei sottosistemi IQube, controlli di sicurezza, roadmap industriale e strumenti per stime economiche. **Progetto CAD/tecnico in fase CONCEPT**, non componenti industriali certificati. La piattaforma non sostituisce la struttura portante di fabbricati, camere ipogee, ripari di sicurezza o recipienti pressurizzati.
