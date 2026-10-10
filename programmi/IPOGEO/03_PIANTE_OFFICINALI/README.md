@@ -42,7 +42,9 @@ La coltivazione **100% sotto LED** per produrre grandi quantità di materia prim
 | EBITDA | circa €19.844/anno |
 | CAPEX fisso | €245.000 |
 | Capitale circolante iniziale **provvisorio** | €50.000 |
-| Fabbisogno nominale | €295.000, prima di deficit di ramp-up e ponte contributi |
+| Fabbisogno nominale | €295.000, **insufficiente** nello scenario di cash flow |
+
+**Deficit operativo cumulato massimo simulato −€97.450** (gennaio 2029), che richiede copertura almeno pari al CAPEX €245.000 più €97.450 = **€342.450** prima di IVA, debito, anticipo grant e imprevisti.
 
 **EBITDA 5,95%**: il caso centrale è troppo fragile per decidere un investimento definitivo senza ordini e prove; a peggioramento di prezzi/supply può perdere denaro. Le rese, le percentuali di trasformazione e le tariffe sono tutte ipotesi non validate.
 
@@ -57,6 +59,8 @@ La coltivazione **100% sotto LED** per produrre grandi quantità di materia prim
 7. [Bilancio massa](BILANCIO_MASSA.csv) — passaggi da fresco grezzo a fresco/dry vendibile.
 8. [Fonti ed evidenze](FONTI_E_ASSUNZIONI.md) — fonti ufficiali e assunzioni.
 9. [Registro rischi](RISCHI_E_GATE.csv) — blocchi di investimento e mitigazioni.
+10. [Tesoreria mensile 36 mesi](TESORERIA_36_MESI.csv) — entrate, uscite e cash gap nel ramp-up.
+11. [Metodo e risultato della tesoreria](TESORERIA_METODOLOGIA.md) — scenario di fabbisogno superiore al circolante iniziale.
 
 ## Distinzione rigorosa dei claim
 
