@@ -152,3 +152,9 @@ Se si vendono vassoi vivi o si includono semi/radici nel prodotto finito, fare *
 - Domanda presentata per P02: **NO**.
 - Documenti urbanistici/sanitari approvati: **NO**.
 - Progetto P02 pronto per banca: **NO**.
+
+## 9. Risultato della tesoreria 36 mesi aggiunto alla prefattibilità
+
+Il [modello di cassa illustrativo](TESORERIA_METODOLOGIA.md) con incassi ritardati di un mese, uscite correnti e ramp-up 2027–2029 porta a un **massimo fabbisogno cumulato operativo circa €89.567**, escludendo CAPEX, IVA, interessi, debito e contributi. I €30.000 di circolante iniziale **non coprono** tale rischio: mancano almeno €59.567 rispetto al picco operativo nello scenario considerato, prima di un ulteriore buffer. Il fabbisogno lordo CAPEX+cash drawdown arriverebbe quindi a circa **€389.567**, non a €330.000. Questo valore è un test di stress e NON una nuova spesa riconosciuta ammissibile.
+
+Modello CSV: [TESORERIA_36_MESI.csv](TESORERIA_36_MESI.csv). Le ipotesi sono tutte non validate. Non promuovere la domanda a livello bancabile prima di integrare tempi di contributi, IVA, CAPEX per mese e piano debiti.
