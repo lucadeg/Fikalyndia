@@ -26,6 +26,8 @@ L'etichetta **IPOGEO** identifica un programma di ricerca e di eventuale insedia
 6. [Scenari finanziari CSV](SCENARI_ECONOMICI.csv) — parametri e ricavi/costi/EBITDA ricalcolabili.
 7. [Mix varietale CSV](MIX_COLTURE.csv) — quantità, prezzi e ricavi per linea di produzione.
 8. [Fonti e verifica](FONTI_E_ASSUNZIONI.md) — letteratura scientifica, fonti pubbliche, limiti dell'evidenza.
+9. [Tesoreria mensile CSV](TESORERIA_36_MESI.csv) — 36 mesi di incassi, esborsi e saldo operativo.
+10. [Metodologia tesoreria](TESORERIA_METODOLOGIA.md) — fabbisogno di liquidità e criticità del working capital.
 
 ## Business case, in sintesi — tutte assunzioni [A]
 
