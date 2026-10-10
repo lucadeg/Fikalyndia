@@ -144,7 +144,13 @@ f7830136249524f3e63280ef767c75a62837fd68b89b059bb52a0688f91940a9
 
 **Stato di pubblicazione:** `README.md` aggiornato alla v2.2 e contenuto testuale archiviato; **DOCX e 37 illustrazioni ad alta risoluzione ancora da pubblicare**. Non affermare altrimenti finché caricamento e SHA-256 del file GitHub non sono verificati.
 
-## 7. Regole di gestione
+## 7. Progetto esterno segnalato (acquisizione in attesa)
+
+È stata registrata una [nuova fonte di progetto Google Docs](docs/incoming/PROGETTO_GOOGLE_DOC_1lvV7CmB9OqQm7XltfwNewiOGXacfwDaGtwpmwOXrmyw.md), indicata il 10 ottobre 2026.
+
+**Stato: ACCESSO NON AUTORIZZATO.** Il testo e le eventuali tavole non sono stati acquisiti (Google Docs 403, Drive 404, esportazione web 401). Nessun contenuto, business plan o capitolo del Master Project è stato modificato sulla base di una fonte illeggibile. L'inserimento sostanziale richiede autorizzazione all'accesso o allegato del documento.
+
+## 8. Regole di gestione
 
 1. Conservare i documenti storici senza riscriverli.
 2. Separare le assunzioni progettuali da dati misurati, investimenti approvati e contributi concessi.
