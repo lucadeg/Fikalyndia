@@ -1,0 +1,75 @@
+# INACTIVE TEMPLATE: OAuth credential cannot update .github/workflows without workflow scope.
+# To activate, a repository maintainer with workflow permission must review it and
+# install it under .github/workflows. Local test execution is already verified.
+name: IQBRICK Robotics - software and governance gates
+on:
+  pull_request:
+    paths:
+      - 'projects/IQBRICK_3D_MODULAR/**'
+      - '.github/workflows/iqbrick-robotics-ci.yml'
+  push:
+    branches:
+      - main
+      - feat/iqbrick-modular-3d-platform
+    paths:
+      - 'projects/IQBRICK_3D_MODULAR/**'
+      - '.github/workflows/iqbrick-robotics-ci.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: iqbrick-robotics-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Core IQBRICK unit tests
+        run: |
+          python -B -m unittest discover -s projects/IQBRICK_3D_MODULAR/tests -p 'test_*.py' -v
+      - name: Robot design unit tests
+        run: |
+          python -B -m unittest discover -s projects/IQBRICK_3D_MODULAR/robotics/tests -p 'test_*.py' -v
+      - name: Catalog and kit validation
+        run: |
+          python -B projects/IQBRICK_3D_MODULAR/tools/validate_catalog.py
+      - name: Expected fail-closed qualification
+        run: |
+          python -B - <<'PY'
+          import json
+          import sys
+          from pathlib import Path
+          root=Path('projects/IQBRICK_3D_MODULAR/robotics')
+          sys.path.insert(0,str(root/'tools'))
+          from release_audit import inspect
+          reg=json.loads((root/'config'/'qualification_register.json').read_text(encoding='utf-8'))
+          result=inspect(reg)
+          assert result['status']=='BLOCKED', result
+          assert not result['machine_release_allowed'], result
+          assert result['open_gates']==15, result
+          print('Fail-closed operational gate: PASS')
+          PY
+      - name: Validate URDF XMLs and joint topology
+        run: |
+          python -B - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          path=Path('projects/IQBRICK_3D_MODULAR/robotics/examples')
+          files=sorted(path.glob('arm_*6_preview.urdf'))
+          assert len(files)==2,files
+          for file in files:
+              xml=ET.parse(file).getroot()
+              assert xml.tag=='robot'
+              assert len(xml.findall('./joint'))==7
+              assert len([j for j in xml.findall('./joint') if j.get('type')=='revolute'])==6
+              print(file.name,'geometry-only preview verified')
+          PY

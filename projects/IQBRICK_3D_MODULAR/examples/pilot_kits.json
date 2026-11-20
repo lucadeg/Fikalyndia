@@ -1,0 +1,90 @@
+{
+  "version": "0.1.0",
+  "status": "CONCEPT_ONLY",
+  "authorized_for_field_use": false,
+  "notes": "Quantita e componenti dimostrativi; nessuna distinzione di portata certificata. Hardware esterno richiede specifiche di acquisto e verifica.",
+  "kits": [
+    {
+      "assembly_id": "IQB-KIT-A",
+      "name": "Field Sensor & Irrigation Organizer",
+      "status": "CONCEPT",
+      "uses": [
+        "IQB-AGR-001",
+        "IQB-AGR-002",
+        "IQB-AGR-003"
+      ],
+      "printed_parts": [
+        {
+          "part_id": "IQB-AGR-001",
+          "qty": 1
+        },
+        {
+          "part_id": "IQB-AGR-002",
+          "qty": 4
+        },
+        {
+          "part_id": "IQB-AGR-003",
+          "qty": 6
+        }
+      ],
+      "external_items": [
+        {
+          "description": "Ferramenta inox per supporti non portanti",
+          "quantity": 1,
+          "unit": "set",
+          "qualified_supplier_required": true
+        }
+      ]
+    },
+    {
+      "assembly_id": "IQB-KIT-B",
+      "name": "Laboratory Service Panel Concept",
+      "status": "CONCEPT",
+      "printed_parts": [
+        {
+          "part_id": "IQB-STR-001",
+          "qty": 2
+        },
+        {
+          "part_id": "IQB-STR-002",
+          "qty": 4
+        },
+        {
+          "part_id": "IQB-FOO-001",
+          "qty": 2
+        }
+      ],
+      "external_items": [
+        {
+          "description": "Telaio e fissaggi con requisiti applicabili",
+          "quantity": 1,
+          "unit": "set",
+          "qualified_supplier_required": true
+        }
+      ]
+    },
+    {
+      "assembly_id": "IQB-KIT-C",
+      "name": "Fence Sign & Cap Retrofit",
+      "status": "CONCEPT",
+      "printed_parts": [
+        {
+          "part_id": "IQB-FEN-001",
+          "qty": 4
+        },
+        {
+          "part_id": "IQB-FEN-002",
+          "qty": 4
+        }
+      ],
+      "external_items": [
+        {
+          "description": "Pali e recinzione convenzionale progettata",
+          "quantity": 1,
+          "unit": "system",
+          "qualified_supplier_required": true
+        }
+      ]
+    }
+  ]
+}

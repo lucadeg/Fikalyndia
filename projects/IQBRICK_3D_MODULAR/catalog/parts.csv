@@ -1,0 +1,57 @@
+part_id,domain,name,strategy,criticality,status,interface,material_candidate,process_candidate,intended_use,risk_note,operation_authorized
+IQB-STR-001,STRUCTURE,Pannello cosmetico 100 mm,P,C0,CONCEPT,IQB-P25,ASA,FFF,Rivestimento interno non fire-rated,No structural or fire function,false
+IQB-STR-002,STRUCTURE,Chiave di allineamento reversibile,P,C0,CONCEPT,IQB-P25,PETG,FFF,Allineamento pannelli,Alignment only,false
+IQB-STR-003,STRUCTURE,Clip rivestimento su profilo metallico,P,C1,CONCEPT,IQB-H25,ASA,FFF,Cladding accessory,Frame retains load,false
+IQB-STR-004,STRUCTURE,Pannello composito prefabbricato,H,C2,CONCEPT,IQB-H25,ALUMINIUM,CNC,Tamponamento con frame,Engineer fire and wind loads,false
+IQB-STR-005,STRUCTURE,Trave portante di container,X,C3,CONCEPT,NONE,STEEL,FABRICATION,Frame primary,Not a polymer printed replacement,false
+IQB-STR-006,STRUCTURE,Pavimento tecnico carichi pesanti,H,C3,CONCEPT,NONE,STEEL,FABRICATION,Access floor structure,Certified structural route,false
+IQB-STR-007,STRUCTURE,Raccordo clip parete non portante,P,C0,CONCEPT,IQB-P25,PETG,FFF,Service cover,No occupant loads,false
+IQB-UND-001,UNDERGROUND,Guida cavo tunnel ispezionabile,P,C1,CONCEPT,IQB-P25,ASA,FFF,Cable routing accessory,No fire compartment substitution,false
+IQB-UND-002,UNDERGROUND,Parete portante controterra,X,C3,CONCEPT,NONE,CONCRETE,CIVIL,Retaining structure,Geotechnical engineering mandatory,false
+IQB-UND-003,UNDERGROUND,Distanziatore guaina non strutturale,P,C1,CONCEPT,IQB-P25,PETG,FFF,Dry service route,Do not damage waterproofing,false
+IQB-UND-004,UNDERGROUND,Porta tagliafuoco certificata,X,C3,CONCEPT,NONE,CERTIFIED_SYSTEM,PURCHASE,Fire compartmentation,No uncertified printed substitute,false
+IQB-AGR-001,AGRICULTURE,Custodia sensore terreno,P,C1,CONCEPT,IQB-P25,ASA,FFF,Sensor weatherproofing,Ingress protection qualification,false
+IQB-AGR-002,AGRICULTURE,Supporto etichetta pianta,P,C0,CONCEPT,IQB-P25,ASA,FFF,Plant asset tag,No choking stems,false
+IQB-AGR-003,AGRICULTURE,Clip guida tubo non pressurizzata,P,C0,CONCEPT,IQB-TUBE,ASA,FFF,Irrigation hose management,No water sealing,false
+IQB-AGR-004,AGRICULTURE,Giunto tubo irriguo pressione,X,C2,CONCEPT,NONE,CERTIFIED_POLYMER,PURCHASE,Hydraulic joint,Rated pressure and potable context,false
+IQB-AGR-005,AGRICULTURE,Cestino utensili non food-contact,P,C1,CONCEPT,IQB-P50,PETG,FFF,Tool kit,No direct food contact,false
+IQB-FOO-001,FOOD,Portaetichette di linea,P,C0,CONCEPT,IQB-P25,PETG,FFF,Batch ID plate outside food area,No food contact,false
+IQB-FOO-002,FOOD,Vassoio in contatto con alimento,X,C2,CONCEPT,NONE,CERTIFIED_FCM,PURCHASE,Food contact tray,MOCA dossier required,false
+IQB-FOO-003,FOOD,Schermo comandi esterno,P,C1,CONCEPT,IQB-P25,ASA,FFF,Non safety HMI bezel,No sanitary exposure,false
+IQB-FOO-004,FOOD,Pannello lavabile igienico,H,C2,CONCEPT,NONE,CERTIFIED_PANEL,PURCHASE,Wash-down cladding,Cleanability and compliance,false
+IQB-WAT-001,WATER,Etichetta identificazione circuito,P,C0,CONCEPT,IQB-TUBE,ASA,FFF,Pipe ID,Non-pressure,false
+IQB-WAT-002,WATER,Supporto trasduttore esterno,H,C2,CONCEPT,IQB-H25,PA12,SLS,Sensor mount,Certified metallic primary fixing,false
+IQB-WAT-003,WATER,Serbatoio a pressione,X,C3,CONCEPT,NONE,CERTIFIED_VESSEL,PURCHASE,Pressure vessel,Pressure equipment conformity,false
+IQB-WAT-004,WATER,Raccordo potabile in pressione,X,C2,CONCEPT,NONE,CERTIFIED_FCM,PURCHASE,Potable water coupling,No generic FFF,false
+IQB-ENE-001,ENERGY,Supporto telemetria quadro esterno,P,C1,CONCEPT,IQB-H25,ASA,FFF,Non-critical telemetry mount,No fire enclosure function,false
+IQB-ENE-002,ENERGY,Supporto marcatura fili,P,C0,CONCEPT,IQB-WIRE,PETG,FFF,Non-safety labeling,Not insulation,false
+IQB-ENE-003,ENERGY,Involucro batteria industriale,X,C3,CONCEPT,NONE,CERTIFIED_SYSTEM,PURCHASE,Battery safety enclosure,No uncertified printed case,false
+IQB-ENE-004,ENERGY,Connettore elettrico potenza,X,C3,CONCEPT,NONE,CERTIFIED_ELECTRICAL,PURCHASE,Power connection,Only compliant devices,false
+IQB-LOG-001,LOGISTICS,Divisore cassetto magazzino,P,C0,CONCEPT,IQB-P50,PETG,FFF,Small items separation,No heavy storage,false
+IQB-LOG-002,LOGISTICS,Clip barcode di scaffale,P,C0,CONCEPT,IQB-P25,PETG,FFF,Bin identification,Does not support goods,false
+IQB-LOG-003,LOGISTICS,Traversa scaffalatura portante,X,C3,CONCEPT,NONE,STEEL,PURCHASE,Pallet rack beam,Rated system,false
+IQB-LOG-004,LOGISTICS,Protezione antipolvere cassetta,P,C0,CONCEPT,IQB-P50,ASA,FFF,Dust cover,Not sterile packaging,false
+IQB-ROB-001,ROBOTICS,Carter estetico giunto braccio,P,C1,CONCEPT,IQB-P25,PA12,SLS,Robot casing,Not safety guard,false
+IQB-ROB-002,ROBOTICS,Adattatore prototipo gripper,H,C2,CONCEPT,IQB-EOAT,PA12,SLS,Low-force guarded bench,Requires risk assessment,false
+IQB-ROB-003,ROBOTICS,Albero portante braccio robot,X,C3,CONCEPT,NONE,METAL,CNC,Load-bearing shaft,Mechanical qualification,false
+IQB-ROB-004,ROBOTICS,Dispositivo frenatura sicurezza,X,C3,CONCEPT,NONE,CERTIFIED_BRAKE,PURCHASE,Safety stop,No printed replacement,false
+IQB-ROB-005,ROBOTICS,Passacavo catena articolata,P,C1,CONCEPT,IQB-WIRE,PA12,SLS,Dynamic cable guide,Wear and bend tests,false
+IQB-FEN-001,FENCE,Copripalo recinzione,P,C0,CONCEPT,IQB-P25,ASA,FFF,Weather cap,No restraint,false
+IQB-FEN-002,FENCE,Supporto cartello rete,P,C0,CONCEPT,IQB-P25,ASA,FFF,Non safety sign mount,Weather test,false
+IQB-FEN-003,FENCE,Palo recinzione portante,X,C3,CONCEPT,NONE,STEEL,PURCHASE,Fence post,Wind and structural loads,false
+IQB-FEN-004,FENCE,Pannello decorativo removibile,H,C1,CONCEPT,IQB-H25,ASA,FFF,Cladding on approved posts,No safety barrier,false
+IQB-GEN-001,GENERAL,Piastra provino geometrico,P,C0,CONCEPT,IQB-P25,PETG,FFF,Fit demo,Prototype only,false
+IQB-GEN-002,GENERAL,Dima per foratura non strutturale,P,C0,CONCEPT,IQB-P25,PLA,FFF,Bench jig,No drill safety shield,false
+IQB-GEN-003,GENERAL,Modulo etichetta versione,P,C0,CONCEPT,IQB-P25,PETG,FFF,Revision identifier,No safety marking substitution,false
+IQB-ROB-006,ROBOTICS,Wrist cable protective guide,P,C1,CONCEPT,IQB-WIRE,PA12,SLS,Low energy cable organization,Must not impede joint travel and bend radius,false
+IQB-ROB-007,ROBOTICS,Encoder sensor bezel,P,C1,CONCEPT,IQB-P25,ASA,FFF,Protective accessory away from load path,No sensor alignment without mechanical qualification,false
+IQB-ROB-008,ROBOTICS,Tool parking identification clip,P,C0,CONCEPT,IQB-P25,PETG,FFF,Rack labels and revision identification,Not supporting tool mass,false
+IQB-ROB-009,ROBOTICS,Gripper soft test pad,P,C1,CONCEPT,IQB-EOAT,TPU,FFF,Prototype jaw pad on benchtop gripper,No food contact and no load-retaining claims,false
+IQB-ROB-010,ROBOTICS,Joint load-bearing housing,H,C2,CONCEPT,IQB-H25,ALUMINIUM,CNC,Machined housing with optional printed cover,Bearing seats and joint load test required,false
+IQB-ROB-011,ROBOTICS,Robot quick tool retention latch,X,C3,CONCEPT,NONE,STEEL,PURCHASE,Positive retaining interface with load rating,Not replaceable by snap fit polymer,false
+IQB-ROB-012,ROBOTICS,Brake for gravity joints,X,C3,CONCEPT,NONE,CERTIFIED_BRAKE,PURCHASE,Safety holding system,Safety release and power failure tests,false
+IQB-ROB-013,ROBOTICS,Motor servo electronics,X,C3,CONCEPT,NONE,CERTIFIED_SYSTEM,PURCHASE,Electrical actuation controller candidate,Servo rated and safety controls separate,false
+IQB-ROB-014,ROBOTICS,Tool interface protective cap,P,C0,CONCEPT,IQB-P25,ASA,FFF,Stored disconnected tool protection,No force or energized electrical contact,false
+IQB-ROB-015,ROBOTICS,Cable chain adaptor plate,H,C2,CONCEPT,IQB-H25,ALUMINIUM,CNC,Metal anchor for moving harness,Motion bending strain relief verify,false
+IQB-ROB-016,ROBOTICS,Robot axis keyed structural shaft,X,C3,CONCEPT,NONE,METAL,CNC,Load bearing shaft,No ordinary polymer print substitution,false
+IQB-ROB-017,ROBOTICS,Force sensor non-load shroud,P,C1,CONCEPT,IQB-P25,PA12,SLS,Sensor enclosure in guarded cell,Protect without distorting metrology,false

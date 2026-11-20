@@ -1,0 +1,85 @@
+{
+  "schema_version": "0.2.0",
+  "status": "CONCEPT_NOT_RATED",
+  "motion_enable": false,
+  "commissioned": false,
+  "source": "Parametric illustrative assumptions. No geometries or rated payloads are physically verified.",
+  "variants": {
+    "LITE6": {
+      "supply_v": 24,
+      "reach_m": 0.45,
+      "payload_kg": 0.5,
+      "upper_m": 0.2,
+      "forearm_m": 0.17,
+      "wrist_m": 0.08,
+      "upper_mass_kg": 0.65,
+      "forearm_mass_kg": 0.4,
+      "wrist_mass_kg": 0.28,
+      "tool_mass_kg": 0.18,
+      "tool_cg_extra_m": 0.02,
+      "payload_cg_extra_m": 0.06,
+      "screening_factor": 2,
+      "nominal_top_speed_rad_s": 0.8
+    },
+    "WORK6": {
+      "supply_v": 48,
+      "reach_m": 0.65,
+      "payload_kg": 2,
+      "upper_m": 0.3,
+      "forearm_m": 0.25,
+      "wrist_m": 0.1,
+      "upper_mass_kg": 1.4,
+      "forearm_mass_kg": 1,
+      "wrist_mass_kg": 0.7,
+      "tool_mass_kg": 0.45,
+      "tool_cg_extra_m": 0.03,
+      "payload_cg_extra_m": 0.06,
+      "screening_factor": 2,
+      "nominal_top_speed_rad_s": 0.6
+    }
+  },
+  "joints": [
+    {
+      "id": "J1",
+      "axis": "z",
+      "lower_deg": -170,
+      "upper_deg": 170,
+      "role": "base_yaw"
+    },
+    {
+      "id": "J2",
+      "axis": "y",
+      "lower_deg": -110,
+      "upper_deg": 110,
+      "role": "shoulder_pitch"
+    },
+    {
+      "id": "J3",
+      "axis": "y",
+      "lower_deg": -135,
+      "upper_deg": 135,
+      "role": "elbow_pitch"
+    },
+    {
+      "id": "J4",
+      "axis": "x",
+      "lower_deg": -175,
+      "upper_deg": 175,
+      "role": "forearm_roll"
+    },
+    {
+      "id": "J5",
+      "axis": "y",
+      "lower_deg": -115,
+      "upper_deg": 115,
+      "role": "wrist_pitch"
+    },
+    {
+      "id": "J6",
+      "axis": "x",
+      "lower_deg": -175,
+      "upper_deg": 175,
+      "role": "tool_roll"
+    }
+  ]
+}

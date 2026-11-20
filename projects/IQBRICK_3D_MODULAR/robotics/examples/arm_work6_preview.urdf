@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<robot name="iqbrick_work6_geometry_only">
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="4.0" />
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.001" />
+    </inertial>
+    <visual>
+      <origin xyz="0.05 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.1 0.1 0.1" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="link_1">
+    <inertial>
+      <origin xyz="0.05 0 0" rpy="0 0 0" />
+      <mass value="0.6" />
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.001" />
+    </inertial>
+    <visual>
+      <origin xyz="0.05 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.1 0.045 0.045" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="link_2">
+    <inertial>
+      <origin xyz="0.15 0 0" rpy="0 0 0" />
+      <mass value="1.4" />
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.001" />
+    </inertial>
+    <visual>
+      <origin xyz="0.15 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.3 0.045 0.045" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="link_3">
+    <inertial>
+      <origin xyz="0.125 0 0" rpy="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.001" />
+    </inertial>
+    <visual>
+      <origin xyz="0.125 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.25 0.045 0.045" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="link_4">
+    <inertial>
+      <origin xyz="0.025 0 0" rpy="0 0 0" />
+      <mass value="0.35" />
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.001" />
+    </inertial>
+    <visual>
+      <origin xyz="0.025 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.05 0.045 0.045" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="link_5">
+    <inertial>
+      <origin xyz="0.025 0 0" rpy="0 0 0" />
+      <mass value="0.35" />
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.001" />
+    </inertial>
+    <visual>
+      <origin xyz="0.025 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.05 0.045 0.045" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="link_6">
+    <inertial>
+      <origin xyz="0.02 0 0" rpy="0 0 0" />
+      <mass value="0.45" />
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.001" />
+    </inertial>
+    <visual>
+      <origin xyz="0.02 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.04 0.045 0.045" />
+      </geometry>
+    </visual>
+  </link>
+  <joint name="J1" type="revolute">
+    <parent link="base_link" />
+    <child link="link_1" />
+    <origin xyz="0 0 0.1" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-2.9670597283903604" upper="2.9670597283903604" effort="1" velocity="0.6" />
+  </joint>
+  <joint name="J2" type="revolute">
+    <parent link="link_1" />
+    <child link="link_2" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.9198621771937625" upper="1.9198621771937625" effort="1" velocity="0.6" />
+  </joint>
+  <joint name="J3" type="revolute">
+    <parent link="link_2" />
+    <child link="link_3" />
+    <origin xyz="0.3 0 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-2.356194490192345" upper="2.356194490192345" effort="1" velocity="0.6" />
+  </joint>
+  <joint name="J4" type="revolute">
+    <parent link="link_3" />
+    <child link="link_4" />
+    <origin xyz="0.25 0 0" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-3.0543261909900767" upper="3.0543261909900767" effort="1" velocity="0.6" />
+  </joint>
+  <joint name="J5" type="revolute">
+    <parent link="link_4" />
+    <child link="link_5" />
+    <origin xyz="0.05 0 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-2.007128639793479" upper="2.007128639793479" effort="1" velocity="0.6" />
+  </joint>
+  <joint name="J6" type="revolute">
+    <parent link="link_5" />
+    <child link="link_6" />
+    <origin xyz="0.05 0 0" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-3.0543261909900767" upper="3.0543261909900767" effort="1" velocity="0.6" />
+  </joint>
+  <joint name="tool0_fixed" type="fixed">
+    <parent link="link_6" />
+    <child link="tool0" />
+    <origin xyz="0.04 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="tool0" />
+</robot>

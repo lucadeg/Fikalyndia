@@ -1,0 +1,26 @@
+{
+  "status": "SCENARIO_ASSUMPTIONS_NOT_VENDOR_SELECTION",
+  "comments": "Ratios and efficiency are hypothetical: never procurement specifications.",
+  "variants": {
+    "LITE6": {
+      "J2": {
+        "ratio": 50,
+        "efficiency": 0.72
+      },
+      "J3": {
+        "ratio": 40,
+        "efficiency": 0.72
+      }
+    },
+    "WORK6": {
+      "J2": {
+        "ratio": 80,
+        "efficiency": 0.75
+      },
+      "J3": {
+        "ratio": 60,
+        "efficiency": 0.75
+      }
+    }
+  }
+}

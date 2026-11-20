@@ -1,0 +1,20 @@
+material_id,material_family,manufacturing_role,candidate_process,principal_risks,qualification_gate
+PLA,thermoplastic,indoor design fixture,FFF,heat and long-term creep,dimensional functional tests
+PETG,thermoplastic,indoor service accessory,FFF,creep UV and low temperature impacts,fit and long-term tests
+ASA,thermoplastic,outdoor accessory candidate,FFF,UV aging orientation and emission handling,weathering dimensional creep
+PA12,thermoplastic,complex accessory candidate,SLS,moisture and process variation,mechanical qualification per batch
+PET_CF,composite,stiff noncritical fixture candidate,FFF,anisotropy brittleness wear,orientation fatigue and notch tests
+PA_CF,composite,hybrid fixture candidate,FFF,anisotropy moisture and inserts,process qualification and cyclic loads
+TPU,elastomer,soft cushion prototype,FFF,chemical resistance and wear,compression set testing
+PEEK,thermoplastic,advanced special application,FFF,printer process cost and fire response,qualified high-temp process
+ALUMINIUM,metal,backbone frame and certified loads,CNC,fastening buckling corrosion,engineering design and material trace
+STEEL,metal,load-bearing structural components,FABRICATION,corrosion weld quality structure,certified procurement and installation
+CONCRETE,structural mineral,engineered underground envelope,CIVIL,soil pressure moisture seismic,geotechnical structural project
+CERTIFIED_FCM,qualified purchased article,food contact tray and potable use,PURCHASE,migration sanitation traceability,food-contact declaration and testing
+CERTIFIED_SYSTEM,qualified purchased system,fire electrical and safety enclosures,PURCHASE,application-specific conformity,system certificate and proper installation
+CERTIFIED_VESSEL,qualified purchased article,pressure vessel,PURCHASE,burst pressure and fatigue,PED applicability and approved supplier
+CERTIFIED_ELECTRICAL,qualified purchased article,power connector,PURCHASE,shock thermal and fire,component certification for rated use
+CERTIFIED_BRAKE,qualified purchased article,robot safety brake,PURCHASE,loss of holding torque,risk assessment and robot-specific certification
+CERTIFIED_PANEL,qualified purchased article,hygienic washable panel,PURCHASE,chemical cleaning and fire reaction,food hygiene and building qualification
+CERTIFIED_POLYMER,qualified purchased article,pressurized irrigation fitting,PURCHASE,pressure UV and potable water where applicable,rated joint and material conformity
+METAL,metal,custom shafts and primary robot axis,CNC,fatigue torsion and fracture,mechanical safety qualification

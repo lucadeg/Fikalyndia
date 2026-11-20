@@ -1,0 +1,72 @@
+{
+  "status": "CONCEPT_ONLY",
+  "tool_power_nominal_v": 24,
+  "tool_power_current_limit_a_example": 2,
+  "tools": [
+    {
+      "id": "TOOL-GRIP2",
+      "name": "Parallel Gripper",
+      "mass_kg_max_target": 0.45,
+      "conductor": "24V+CAN/IO",
+      "process": "Non-food packed goods",
+      "requires_qualified_grip_force": true
+    },
+    {
+      "id": "TOOL-SOFT",
+      "name": "Soft Gripper",
+      "mass_kg_max_target": 0.45,
+      "conductor": "24V+pneumatic",
+      "process": "Fruit contact only after MOCA and sanitation validation",
+      "requires_qualified_grip_force": true
+    },
+    {
+      "id": "TOOL-VAC",
+      "name": "Vacuum Suction",
+      "mass_kg_max_target": 0.45,
+      "conductor": "24V+vacuum",
+      "process": "Sealed packs only",
+      "requires_drop_protection": true
+    },
+    {
+      "id": "TOOL-VIS",
+      "name": "Visual Inspection",
+      "mass_kg_max_target": 0.45,
+      "conductor": "24V+Ethernet",
+      "process": "Camera and LED",
+      "requires_drop_protection": false
+    },
+    {
+      "id": "TOOL-SCAN",
+      "name": "QR Reader",
+      "mass_kg_max_target": 0.45,
+      "conductor": "24V+serial/Ethernet",
+      "process": "Batch scanning",
+      "requires_drop_protection": false
+    },
+    {
+      "id": "TOOL-PROBE",
+      "name": "Compliant Probe",
+      "mass_kg_max_target": 0.45,
+      "conductor": "24V+IO",
+      "process": "Low-energy measurement",
+      "requires_force_limit_validation": true
+    },
+    {
+      "id": "TOOL-BRUSH",
+      "name": "Cleaning Brush",
+      "mass_kg_max_target": 0.45,
+      "conductor": "24V+IO",
+      "process": "Non-food guarded cleaning",
+      "requires_guarding": true
+    },
+    {
+      "id": "TOOL-CUT",
+      "name": "Guarded Cutting Head",
+      "mass_kg_max_target": 0.45,
+      "conductor": "Qualified tool OEM",
+      "process": "Future food processing only",
+      "requires_guarding": true,
+      "initial_phase_excluded": true
+    }
+  ]
+}
