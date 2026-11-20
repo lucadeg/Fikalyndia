@@ -162,3 +162,7 @@ f7830136249524f3e63280ef767c75a62837fd68b89b059bb52a0688f91940a9
 ## IQBRICK — Sistema modulare stampabile in 3D (sottoprogetto autonomo)
 
 [IQBRICK / Modular Additive Construction System](projects/IQBRICK_3D_MODULAR/README.md): catalogo di componenti stampabili o ibridi, interfacce parametriche P25, kit pilota, scomposizione dei sottosistemi IQube, controlli di sicurezza, roadmap industriale e strumenti per stime economiche. **Progetto CAD/tecnico in fase CONCEPT**, non componenti industriali certificati. La piattaforma non sostituisce la struttura portante di fabbricati, camere ipogee, ripari di sicurezza o recipienti pressurizzati.
+
+## IQube – revisione territoriale da 1 ettaro (prefattibilità)
+
+Il documento IQube originale è conservato integralmente in [docs/incoming/Mr Vinx IQube.docx](docs/incoming/Mr%20Vinx%20IQube.docx). La [revisione IQube × Fikalyndia per 1 ettaro](docs/iqube/README.md) corregge i principali errori aritmetici/dimensionali e propone una filiera Opuntia prioritaria, con possibili espansioni containerizzate e ipogee su più livelli **solo dopo** verifiche agronomiche, geotecniche, edilizie, antincendio e finanziarie. Non modifica la domanda iniziale da €50.000 né dichiara gli spazi sotterranei già realizzabili.
