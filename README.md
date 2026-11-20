@@ -157,3 +157,8 @@ f7830136249524f3e63280ef767c75a62837fd68b89b059bb52a0688f91940a9
 3. Documentare i cambi di perimetro finanziario, le dipendenze e le eventuali infrastrutture comuni.
 4. Effettuare studi edilizi, geotecnici, sanitari, energetici ed economici prima di costruire qualsiasi spazio sotterraneo.
 5. Pubblicare le modifiche ai moduli in branch e PR specifiche, con controlli di integrità e tracciabilità.
+
+
+## IQube – revisione territoriale da 1 ettaro (prefattibilità)
+
+Il documento IQube originale è conservato integralmente in [docs/incoming/Mr Vinx IQube.docx](docs/incoming/Mr%20Vinx%20IQube.docx). La [revisione IQube × Fikalyndia per 1 ettaro](docs/iqube/README.md) corregge i principali errori aritmetici/dimensionali e propone una filiera Opuntia prioritaria, con possibili espansioni containerizzate e ipogee su più livelli **solo dopo** verifiche agronomiche, geotecniche, edilizie, antincendio e finanziarie. Non modifica la domanda iniziale da €50.000 né dichiara gli spazi sotterranei già realizzabili.
