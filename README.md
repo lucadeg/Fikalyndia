@@ -171,7 +171,7 @@ Il documento IQube originale è conservato integralmente in [docs/incoming/Mr Vi
 ## 9. Stato Founder OS e controllo qualità (3 dicembre 2026)
 
 - **FOS projectId:** `prj_fikalyndia` — `DISCOVERY`, con repository `https://github.com/lucadeg/Fikalyndia`; budget ufficialmente acquisito non verificato, nessuna finanziabilità attribuita.
-- **Portfolio FOS FIKALYNDIA:** 4 goal, 10 epic, 10 task di progetto e 9 task legali iniziali; 4 sezioni checklist (30 voci, 12 documentali confermate); 6 note di sprint; 3 dossier operativi di ripresa con readback.
+- **Portfolio FOS FIKALYNDIA:** 4 goal, **11 epic** (incluso `E-FIKA-LEGAL`), 10 task di progetto e 9 task legali collegati; **5 sezioni checklist (39 voci, 14 completate su evidenze, 25 aperte)**; 6 note sprint; 5 documenti FOS, inclusi dossier operativo, handoff, decision log e prove QA.
 - **IPOGEO-2026:** progetto FOS preesistente **distinto**, con 18 task e una checklist; non è stato assorbito in FIKALYNDIA e non sono stati modificati budget o cronoprogrammi.
 - **Codice in `main`:** [IQUBE, PR #4 merged](https://github.com/lucadeg/Fikalyndia/pull/4); [IQBRICK, PR #5 merged](https://github.com/lucadeg/Fikalyndia/pull/5). Pubblicazione codice/documentazione non equivale a idoneità strutturale, collaudo o certificazione.
 - **IPOGEO PR #1–#3:** tutte ancora `OPEN/DRAFT` alla verifica del 3 dicembre 2026.
