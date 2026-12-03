@@ -126,7 +126,10 @@ class ARMTests(unittest.TestCase):
 
     def test_output_not_authorized_outside_hermes(self):
         self.assertFalse(output_allowed(Path("C:/temp/out.urdf")))
-        self.assertTrue(output_allowed(ROOT/"examples"/"arm_work6_preview.urdf"))
+        with tempfile.TemporaryDirectory() as d:
+            allowed = Path(d)/".hermes"/"examples"/"arm_work6_preview.urdf"
+            allowed.parent.mkdir(parents=True)
+            self.assertTrue(output_allowed(allowed))
 
     def test_tool_manifest_concept(self):
         self.assertEqual(self.tools["status"],"CONCEPT_ONLY")
