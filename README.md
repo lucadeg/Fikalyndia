@@ -115,9 +115,9 @@ L'atlante del master v2.2 include lo **sviluppo ipogeo come concept futuro (Tavo
 
 | Piano | Tema | Branch | Revisione |
 |---|---|---|---|
-| **IPOGEO P01** | Fungaia indoor / ipogea | [`ipogeo/01-fungicoltura`](../../tree/ipogeo/01-fungicoltura) | [PR #1](../../pull/1) |
-| **IPOGEO P02** | Microgreens e coltivazione verticale LED | [`ipogeo/02-microgreens`](../../tree/ipogeo/02-microgreens) | [PR #2](../../pull/2) |
-| **IPOGEO P03** | Piante officinali, aromatiche e botanicals | [`ipogeo/03-piante-officinali`](../../tree/ipogeo/03-piante-officinali) | [PR #3](../../pull/3) |
+| **IPOGEO P01** | Fungaia indoor / ipogea | [`ipogeo/01-fungicoltura`](https://github.com/lucadeg/Fikalyndia/tree/ipogeo/01-fungicoltura) | [PR #1](https://github.com/lucadeg/Fikalyndia/pull/1) |
+| **IPOGEO P02** | Microgreens e coltivazione verticale LED | [`ipogeo/02-microgreens`](https://github.com/lucadeg/Fikalyndia/tree/ipogeo/02-microgreens) | [PR #2](https://github.com/lucadeg/Fikalyndia/pull/2) |
+| **IPOGEO P03** | Piante officinali, aromatiche e botanicals | [`ipogeo/03-piante-officinali`](https://github.com/lucadeg/Fikalyndia/tree/ipogeo/03-piante-officinali) | [PR #3](https://github.com/lucadeg/Fikalyndia/pull/3) |
 
 I tre piani sono **prefattibilità**, non cantieri autorizzati o domande di finanziamento approvate; le PR Draft non vanno dichiarate integrate su `main`.
 
@@ -148,7 +148,7 @@ f7830136249524f3e63280ef767c75a62837fd68b89b059bb52a0688f91940a9
 
 È stata registrata una [nuova fonte di progetto Google Docs](docs/incoming/PROGETTO_GOOGLE_DOC_1lvV7CmB9OqQm7XltfwNewiOGXacfwDaGtwpmwOXrmyw.md), indicata il 10 ottobre 2026.
 
-**Stato: ACCESSO NON AUTORIZZATO.** Il testo e le eventuali tavole non sono stati acquisiti (Google Docs 403, Drive 404, esportazione web 401). Nessun contenuto, business plan o capitolo del Master Project è stato modificato sulla base di una fonte illeggibile. L'inserimento sostanziale richiede autorizzazione all'accesso o allegato del documento.
+**Stato: ACCESSO NON AUTORIZZATO.** Il testo e le eventuali tavole non sono stati acquisiti (Google Docs 403, Drive 404, esportazione web 401). Non è possibile attribuire contenuti a questo URL senza accesso autenticato: il documento non è stato letto. **Separatamente**, la repository conserva già [Mr Vinx IQube.docx](docs/incoming/Mr%20Vinx%20IQube.docx) e la [revisione IQUBE per 1 ettaro](docs/iqube/README.md), integrate tramite [PR #4 merged](https://github.com/lucadeg/Fikalyndia/pull/4). **Non è stata verificata l'identità** tra quel DOCX e il Google Doc non accessibile; nessuna corrispondenza viene presunta.
 
 ## 8. Regole di gestione
 
@@ -166,3 +166,16 @@ f7830136249524f3e63280ef767c75a62837fd68b89b059bb52a0688f91940a9
 ## IQube – revisione territoriale da 1 ettaro (prefattibilità)
 
 Il documento IQube originale è conservato integralmente in [docs/incoming/Mr Vinx IQube.docx](docs/incoming/Mr%20Vinx%20IQube.docx). La [revisione IQube × Fikalyndia per 1 ettaro](docs/iqube/README.md) corregge i principali errori aritmetici/dimensionali e propone una filiera Opuntia prioritaria, con possibili espansioni containerizzate e ipogee su più livelli **solo dopo** verifiche agronomiche, geotecniche, edilizie, antincendio e finanziarie. Non modifica la domanda iniziale da €50.000 né dichiara gli spazi sotterranei già realizzabili.
+
+
+## 9. Stato Founder OS e controllo qualità (3 dicembre 2026)
+
+- **FOS projectId:** `prj_fikalyndia` — `DISCOVERY`, con repository `https://github.com/lucadeg/Fikalyndia`; budget ufficialmente acquisito non verificato, nessuna finanziabilità attribuita.
+- **Portfolio FOS FIKALYNDIA:** 4 goal, 10 epic, 10 task di progetto e 9 task legali iniziali; 4 sezioni checklist (30 voci, 12 documentali confermate); 6 note di sprint; 3 dossier operativi di ripresa con readback.
+- **IPOGEO-2026:** progetto FOS preesistente **distinto**, con 18 task e una checklist; non è stato assorbito in FIKALYNDIA e non sono stati modificati budget o cronoprogrammi.
+- **Codice in `main`:** [IQUBE, PR #4 merged](https://github.com/lucadeg/Fikalyndia/pull/4); [IQBRICK, PR #5 merged](https://github.com/lucadeg/Fikalyndia/pull/5). Pubblicazione codice/documentazione non equivale a idoneità strutturale, collaudo o certificazione.
+- **IPOGEO PR #1–#3:** tutte ancora `OPEN/DRAFT` alla verifica del 3 dicembre 2026.
+- **Chat esterne:** FOS riporta `externalSync = not_configured`, chat native 0; la documentazione di passaggio consegne non è una sincronizzazione di chat.
+- **Integrità dei dati:** endpoint FOS HTTP 200 e SQLite `PRAGMA quick_check=ok` dopo la riconciliazione.
+
+[**Dossier di riconciliazione FOS, matrice task/epic/sprint, decision log e blocchi**](docs/governance/FIKALYNDIA_FOS_RECONCILIATION_2026-12-03.md)
