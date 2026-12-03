@@ -171,13 +171,15 @@ Il documento IQube originale è conservato integralmente in [docs/incoming/Mr Vi
 ## 9. Stato Founder OS e controllo qualità (3 dicembre 2026)
 
 - **FOS projectId:** `prj_fikalyndia` — `DISCOVERY`, con repository `https://github.com/lucadeg/Fikalyndia`; budget ufficialmente acquisito non verificato, nessuna finanziabilità attribuita.
-- **Portfolio FOS FIKALYNDIA:** 4 goal, **11 epic** (incluso `E-FIKA-LEGAL`), 10 task di progetto e 9 task legali collegati; **5 sezioni checklist (39 voci, 14 completate su evidenze, 25 aperte)**; 6 note sprint; 5 documenti FOS, inclusi dossier operativo, handoff, decision log e prove QA.
+- **Portfolio FOS FIKALYNDIA:** 6 goal, **18 epic**, 24 task di progetto e 9 task legali collegati (**33 task totali**); **12 sezioni checklist (78 voci, 20 completate su evidenze, 58 aperte)**; 13 note sprint; 9 documenti FOS. I rami aggiuntivi `FIKA-ALC-*` (fermentato 1 ha) e `FIKA-AGRI-*` (modello agronomico 1 ha) restano evidence-gated e `NO_GO` finché i relativi gate non sono verificati.
+- **Governance FOS:** i riferimenti `Epic → Task` storici sono riconciliati sugli ID reali; il ramo AGRI usa sprint logici **S10–S12** per evitare collisioni con S6–S9 del ramo fermentato. `FIKA-FOS` è chiudibile soltanto quando il readback conferma planning, checklist, sprint e stato chat.
 - **IPOGEO-2026:** progetto FOS preesistente **distinto**, con 18 task e una checklist; non è stato assorbito in FIKALYNDIA e non sono stati modificati budget o cronoprogrammi.
-- **Codice in `main`:** [IQUBE, PR #4 merged](https://github.com/lucadeg/Fikalyndia/pull/4); [IQBRICK, PR #5 merged](https://github.com/lucadeg/Fikalyndia/pull/5). Pubblicazione codice/documentazione non equivale a idoneità strutturale, collaudo o certificazione.
+- **Codice in `main`:** [IQUBE, PR #4 merged](https://github.com/lucadeg/Fikalyndia/pull/4); [IQBRICK, PR #5 merged](https://github.com/lucadeg/Fikalyndia/pull/5); [regressione portabilità test `.hermes`, PR #6 merged](https://github.com/lucadeg/Fikalyndia/pull/6). La PR #6 modifica soltanto il test path-dependent e non allenta il guard di produzione.
+- **QA software:** sul commit della PR #6 `584587040b5d4ac0f56d91d467f97db57a1b0e95` sono stati verificati **132/132 test PASS**: IQUBE 15/15, IQBRICK core 20/20, robotics 97/97. Queste prove non equivalgono a collaudi meccanici, autorizzazioni edilizie o certificazioni.
 - **IPOGEO PR #1–#3:** tutte ancora `OPEN/DRAFT` alla verifica del 3 dicembre 2026.
 - **Chat esterne:** FOS riporta `externalSync = not_configured`, chat native 0; la documentazione di passaggio consegne non è una sincronizzazione di chat.
-- **Integrità dei dati:** endpoint FOS HTTP 200 e SQLite `PRAGMA quick_check=ok` dopo la riconciliazione.
+- **Integrità dei dati:** endpoint FOS HTTP 200; la riconciliazione mantiene separati risultati software, prove fisiche, autorizzazioni, mercato e finanza.
 
 [**Dossier di riconciliazione FOS, matrice task/epic/sprint, decision log e blocchi**](docs/governance/FIKALYNDIA_FOS_RECONCILIATION_2026-12-03.md)
 
-[**Report QA software IQUBE/IQBRICK: 132 test Python PASS e checksum dei log (3 dicembre 2026)**](docs/governance/FIKALYNDIA_QA_IQUBE_IQBRICK_2026-12-03.md). Queste prove non equivalgono a collaudi meccanici, autorizzazioni edilizie o certificazioni.
+[**Report QA software IQUBE/IQBRICK: 132 test Python PASS e checksum dei log (3 dicembre 2026)**](docs/governance/FIKALYNDIA_QA_IQUBE_IQBRICK_2026-12-03.md). Il dossier storico conserva il primo run; il readback FOS registra anche la correzione PR #6 e il rerun post-fix.
