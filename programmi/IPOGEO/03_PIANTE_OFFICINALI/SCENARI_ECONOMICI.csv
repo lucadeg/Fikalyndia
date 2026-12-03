@@ -1,0 +1,4 @@
+scenario,materia_prima_fresca_lorda_kg,quota_grezzo_fresco_pct,quota_grezzo_essiccato_pct,fresco_vendibile_kg,essiccato_vendibile_kg,prezzo_fresco_eur_kg,prezzo_essiccato_eur_kg,ricavi_fresco_eur,ricavi_essiccato_eur,ricavi_totali_eur,costo_variabile_eur,costi_fissi_eur,ebitda_eur,margine_ebitda_pct,stato
+critico,22000.000,35,65,6930.000,2574.000,11.000,42.000,76230.000,108108.000,184338.000,143000.000,148000.000,-106662.000,-57.862,ASSUNZIONE_NON_VALIDATA
+base,30764.800,35,65,9690.912,3599.482,14.000,55.000,135672.768,197971.488,333644.256,165800.000,148000.000,19844.256,5.948,ASSUNZIONE_NON_VALIDATA
+premium_condizionato,35000.000,35,65,11025.000,4095.000,17.000,75.000,187425.000,307125.000,494550.000,178500.000,158000.000,158050.000,31.958,ASSUNZIONE_NON_VALIDATA

@@ -1,0 +1,17 @@
+id,impatto,gate,trigger,azione,owner_ruolo,stato
+R01,critico,G0,geotecnica o radon sito ipogeo irrisolti,non eseguire scavi o accesso produttivo,tecnico_site,NOT_EVALUATED
+R02,critico,G0,destinazione d_uso vieta lavorazione alimentare,cambiare sito e business case,tecnico_urbanistico,NOT_EVALUATED
+R03,alto,G1,identificazione specie o parte errata,quarantena e analisi botanica,botanico_QA,NOT_EVALUATED
+R04,alto,G1,conversione essiccato sotto il 20pct nominale,aggiornare bilancio massa e margini,operations_QA,NOT_EVALUATED
+R05,critico,G2,nessun partner contrattato 28000kg,congelare investimenti e ridurre volumi,supply_lead,NOT_EVALUATED
+R06,critico,G2,prezzo secco sotto 55_eur_kg senza compensazioni,stress EBITDA e fermare scala,commerciale_CFO,NOT_EVALUATED
+R07,alto,G3,picco drying oltre capacita essiccatore,ricalcolare dryer e calendario conferimenti,impiantista,NOT_EVALUATED
+R08,critico,G3,cash gap operativo 97450_eur non coperto,no go finanziario,CFO,NOT_EVALUATED
+R09,critico,G4,attivita con materia terzi non rispetta prevalenza agricola,parere fiscale e revisione bandi,CAA_commercialista,NOT_EVALUATED
+R10,critico,G4,spese trasformazione non ammesse su SRD01,separare programmi e finanziamenti,consulente_incentivi,NOT_EVALUATED
+R11,critico,G4,classificazione alimentare e botanicals non autorizzabile,blocco prodotto e canale,legale_food,NOT_EVALUATED
+R12,alto,G5,guasto sensori o allarmi dryer,fail_safe locale blocco lotto,automazione_QA,NOT_EVALUATED
+R13,alto,G5,contaminazione aria da P01_P02,ventilazioni separate e nuovo layout,HSE_thermal,NOT_EVALUATED
+R14,alto,G6,lotti scartati contaminati,quarantena e controllo cause,QA,NOT_EVALUATED
+R15,alto,G6,EBITDA positivo ma cash negativo,stop CAPEX e tesoreria mensile,CFO,NOT_EVALUATED
+R16,medio,G6,recupero scarti dichiarato senza conformita,bloccare valorizzazione scarto,R&D_QA,NOT_EVALUATED
