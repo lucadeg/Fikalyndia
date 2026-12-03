@@ -179,3 +179,5 @@ Il documento IQube originale è conservato integralmente in [docs/incoming/Mr Vi
 - **Integrità dei dati:** endpoint FOS HTTP 200 e SQLite `PRAGMA quick_check=ok` dopo la riconciliazione.
 
 [**Dossier di riconciliazione FOS, matrice task/epic/sprint, decision log e blocchi**](docs/governance/FIKALYNDIA_FOS_RECONCILIATION_2026-12-03.md)
+
+[**Report QA software IQUBE/IQBRICK: 132 test Python PASS e checksum dei log (3 dicembre 2026)**](docs/governance/FIKALYNDIA_QA_IQUBE_IQBRICK_2026-12-03.md). Queste prove non equivalgono a collaudi meccanici, autorizzazioni edilizie o certificazioni.
