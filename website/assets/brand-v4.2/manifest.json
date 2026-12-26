@@ -161,8 +161,11 @@
   },
   {
     "path": "web/fermentato.webp",
-    "bytes": 339128,
-    "sha256": "58bc8f57ed2eb3ab95fc63f41fc3049e423a24c06fee606b1c2b9ad861616ece"
+    "bytes": 270390,
+    "sha256": "5ba325ade99e5fee06958fb6101701ca2482b9d272a7a37125e0616b8d40d8e7",
+    "original_web_sha256": "58bc8f57ed2eb3ab95fc63f41fc3049e423a24c06fee606b1c2b9ad861616ece",
+    "original_web_bytes": 339128,
+    "website_override": "Transparent ImageGen cutout, converted to WebP; archived RC1 render unchanged"
   },
   {
     "path": "web/miele.webp",

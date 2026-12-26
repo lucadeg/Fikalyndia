@@ -1,14 +1,45 @@
 'use strict';
-const cards=[...document.querySelectorAll('.tv-prod')];
-const selected=new Set();
-const drawer=document.getElementById('cartDrawer'), backdrop=document.getElementById('drawerBackdrop'), opener=document.getElementById('openCart');
-let previousFocus;
-function filter(cat){document.querySelectorAll('[data-flt]').forEach(b=>{const on=b.dataset.flt===cat;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});cards.forEach(c=>c.hidden=cat!=='all'&&c.dataset.category!==cat)}
-document.querySelectorAll('[data-flt]').forEach(b=>b.addEventListener('click',()=>filter(b.dataset.flt)));
-document.querySelectorAll('[data-filter-link]').forEach(b=>b.addEventListener('click',()=>filter(b.dataset.filterLink)));
-function render(){document.getElementById('cartCnt').textContent=selected.size;const list=document.getElementById('cartItems');list.replaceChildren();for(const c of cards){const on=selected.has(c.dataset.id),button=c.querySelector('[data-select]');button.setAttribute('aria-pressed',String(on));button.textContent=on?'Rimuovi dalla selezione':'Aggiungi alla selezione';if(on){const li=document.createElement('li');li.textContent=c.querySelector('h3').textContent;const b=document.createElement('button');b.textContent='Rimuovi';b.addEventListener('click',()=>{selected.delete(c.dataset.id);render()});li.append(b);list.append(li)}}if(!selected.size){const li=document.createElement('li');li.textContent='Nessun prodotto selezionato.';list.append(li)}}
-cards.forEach(c=>c.querySelector('[data-select]').addEventListener('click',()=>{const id=c.dataset.id;selected.has(id)?selected.delete(id):selected.add(id);render()}));
-function toggle(open){if(open){previousFocus=document.activeElement;drawer.hidden=false;backdrop.hidden=false;drawer.classList.add('open');backdrop.classList.add('open');opener.setAttribute('aria-expanded','true');document.getElementById('closeCart').focus()}else{drawer.classList.remove('open');backdrop.classList.remove('open');drawer.hidden=true;backdrop.hidden=true;opener.setAttribute('aria-expanded','false');previousFocus?.focus()}}
-opener.setAttribute('aria-expanded','false');opener.setAttribute('aria-controls','cartDrawer');opener.addEventListener('click',()=>toggle(true));document.getElementById('closeCart').addEventListener('click',()=>toggle(false));backdrop.addEventListener('click',()=>toggle(false));document.getElementById('clearSelection').addEventListener('click',()=>{selected.clear();render()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!drawer.hidden)toggle(false)});
-const track=document.getElementById('storyTrack'), slides=[...track.children],dots=document.getElementById('storyDots');slides.forEach((c,i)=>{const b=document.createElement('button');b.className='tv-dot'+(i===0?' active':'');b.setAttribute('aria-label','Vai alla scheda '+(i+1));b.addEventListener('click',()=>c.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',inline:'start',block:'nearest'}));dots.append(b)});function slide(d){track.scrollBy({left:d*(slides[0].offsetWidth+22),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}document.getElementById('prevSlide').addEventListener('click',()=>slide(-1));document.getElementById('nextSlide').addEventListener('click',()=>slide(1));track.addEventListener('scroll',()=>{const i=Math.min(slides.length-1,Math.round(track.scrollLeft/(slides[0].offsetWidth+22)));[...dots.children].forEach((b,j)=>b.classList.toggle('active',i===j))},{passive:true});
-render();
+const names = {succo:'Succo di fico d’India',confettura:'Confettura di fico d’India',miele:'Miele del paesaggio pugliese',fermentato:'Fermentato di fico d’India','birra-bottiglia':'Birra al fico d’India · bottiglia','birra-lattina':'Birra al fico d’India · lattina',amaro:'Amaro al fico d’India'};
+const alcohol = new Set(['fermentato','birra-bottiglia','birra-lattina','amaro']);
+const validId = id => Object.hasOwn(names,id);
+const key='fikalyndia-selection-v43';
+let selected=new Set();
+try{const stored=JSON.parse(sessionStorage.getItem(key)||'[]');if(Array.isArray(stored))selected=new Set(stored.filter(validId))}catch{}
+function renderSelection(){
+ try{sessionStorage.setItem(key,JSON.stringify([...selected]))}catch{}
+ const count=document.querySelector('#selection-count');if(count)count.textContent=String(selected.size);
+ for(const btn of document.querySelectorAll('[data-select]')){const on=selected.has(btn.dataset.select);btn.setAttribute('aria-pressed',String(on));btn.textContent=on?'Rimuovi dalla selezione':'Aggiungi alla selezione'}
+}
+document.querySelectorAll('[data-select]').forEach(btn=>btn.addEventListener('click',()=>{const id=btn.dataset.select;if(!validId(id))return;selected.has(id)?selected.delete(id):selected.add(id);renderSelection()}));
+document.querySelectorAll('[data-flt]').forEach(btn=>btn.addEventListener('click',()=>{const cat=btn.dataset.flt;document.querySelectorAll('[data-flt]').forEach(x=>x.setAttribute('aria-pressed',String(x===btn)));document.querySelectorAll('[data-category]').forEach(x=>x.hidden=cat!=='all'&&x.dataset.category!==cat)}));
+document.getElementById('clear-selection')?.addEventListener('click',()=>{selected.clear();renderSelection();document.getElementById('clear-status').textContent='Selezione cancellata.'});
+renderSelection();
+const form=document.querySelector('#reservation-form,#contact-form');
+if(form){
+ const reservation=form.id==='reservation-form',result=document.getElementById('draft-result'),preview=document.getElementById('draft-text');
+ const params=new URLSearchParams(location.search);
+ const quantities=[...form.querySelectorAll('[data-qty]')];
+ const adultRow=document.getElementById('adult-row'), adult=form.elements.namedItem('adult');
+ const updateAdult=()=>{if(!reservation)return;const any=quantities.some(x=>alcohol.has(x.dataset.qty)&&Number(x.value)>0);adultRow.hidden=!any;adult.required=any;if(!any)adult.checked=false};
+ if(reservation){const product=params.get('prodotto');if(validId(product)){selected.add(product);renderSelection()}for(const x of quantities)x.value=selected.has(x.dataset.qty)?'1':'0';quantities.forEach(x=>x.addEventListener('input',()=>{updateAdult();document.getElementById('qty-error').hidden=true}));updateAdult()}
+ else if(params.get('tema')==='b2b')form.elements.namedItem('topic').value='b2b';
+ let draft='';let stamp='';
+ // The page cannot submit through network. Even pressing Enter invokes local generation only.
+ form.addEventListener('submit',e=>{e.preventDefault();generate()});
+ document.getElementById('generate').addEventListener('click',generate);
+ function generate(){
+  if(!form.reportValidity())return;
+  const f=new FormData(form), val=k=>String(f.get(k)||'').trim();
+  const items=quantities.filter(x=>validId(x.dataset.qty)&&Number(x.value)>0);
+  if(reservation&&!items.length){const error=document.getElementById('qty-error');error.hidden=false;quantities[0].focus();return}
+  stamp=new Date().toISOString();
+  const lines=[reservation?'FIKALYNDIA — BOZZA PRECONTRATTUALE NON VINCOLANTE':'FIKALYNDIA — BOZZA DI CONTATTO', 'Documento personale generato sul dispositivo, NON TRASMESSO.', 'Data: '+stamp, 'Riferimento locale: '+(globalThis.crypto?.randomUUID?.()||stamp), '', 'Richiedente: '+val('name'), 'Email: '+val('email'), 'Organizzazione: '+(val('company')||'Non indicata'), 'Telefono: '+(val('phone')||'Non indicato')];
+  if(reservation){lines.push('Tipologia: '+val('customer'),'Periodo richiesto: '+(val('period')||'Da concordare'),'','PRODOTTI (unità richieste, non confermate)',...items.map(x=>names[x.dataset.qty]+': '+Number(x.value)+' unità'),'','Note: '+(val('notes')||'Nessuna'),'','CONDIZIONI PRELIMINARI','Prezzo, IVA, formato definitivo, disponibilità, quantità accettata, consegna, eventuali costi e condizioni applicabili: da definire in un futuro accordo.','Nessun ordine, pagamento, firma, accettazione o riserva. Nessun obbligo per le parti.','Eventuale contratto separato, con dati legali dell’operatore e condizioni complete.');if(items.some(x=>alcohol.has(x.dataset.qty)))lines.push('Il richiedente dichiara maggiore età.')}
+  else lines.push('Motivo: '+form.elements.namedItem('topic').selectedOptions[0].textContent,'','Messaggio: '+val('message'));
+  lines.push('','Dati elaborati nel browser. Nessun destinatario ufficiale verificato e nessuna trasmissione automatica.');
+  draft=lines.join('\n');preview.textContent=draft;result.hidden=false;result.scrollIntoView({block:'start'});result.setAttribute('tabindex','-1');result.focus();
+ }
+ document.getElementById('download').addEventListener('click',()=>{if(!draft)return;const url=URL.createObjectURL(new Blob([draft],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='FIKALYNDIA-'+(reservation?'bozza-prenotazione':'bozza-contatto')+'-'+stamp.slice(0,10)+'.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)});
+ document.getElementById('print').addEventListener('click',()=>{if(draft)window.print()});
+ document.getElementById('discard').addEventListener('click',()=>{draft='';stamp='';preview.textContent='';result.hidden=true;form.reset();if(reservation){quantities.forEach(x=>x.value='0');updateAdult();document.getElementById('qty-error').hidden=true}form.querySelector('input,select')?.focus()});
+}
