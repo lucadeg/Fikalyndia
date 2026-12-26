@@ -1,5 +1,7 @@
 # FIKALYNDIA
 
+**Sito web ufficiale:** [FIKALYNDIA — visita il sito](https://lucadeg.github.io/Fikalyndia/)
+
 **Master Project v2.2 · 7 ottobre 2026 · Puglia, Italia**
 
 *FIKALYNDIA è un piano d'impresa unitario per la trasformazione e la commercializzazione del fico d'India pugliese (`Opuntia ficus-indica`), con una roadmap per la progressiva integrazione agricola, industriale, digitale e circolare.*
