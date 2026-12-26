@@ -17,7 +17,9 @@
     "sensorial": "Fruttato, morbido, fresco; colore tipico della varietà del frutto selezionato.",
     "quality": "Separazione dei semi, pH, trattamento di stabilizzazione, integrità del contenitore e durata di conservazione da verificare.",
     "priceCurrency": "EUR",
-    "priceStatus": "indicative"
+    "priceStatus": "indicative",
+    "business_line": "frutto",
+    "group": "dispensa"
   },
   {
     "id": "confettura",
@@ -37,7 +39,9 @@
     "sensorial": "Dolcezza bilanciata e persistenza fruttata, texture setosa.",
     "quality": "Contenuto di frutta, pH, Brix, consistenza, trattamento termico e stabilità del vasetto.",
     "priceCurrency": "EUR",
-    "priceStatus": "indicative"
+    "priceStatus": "indicative",
+    "business_line": "frutto",
+    "group": "dispensa"
   },
   {
     "id": "miele",
@@ -57,7 +61,9 @@
     "sensorial": "Profilo floreale e vegetale variabile secondo la stagione; texture fluida o naturalmente cristallizzata secondo composizione.",
     "quality": "Umidità, origine, tracciabilità e autenticità del lotto; confezionamento e conservazione.",
     "priceCurrency": "EUR",
-    "priceStatus": "indicative"
+    "priceStatus": "indicative",
+    "business_line": "apicoltura",
+    "group": "apicoltura"
   },
   {
     "id": "fermentato",
@@ -77,7 +83,9 @@
     "sensorial": "Obiettivo: frutto maturo, note floreali e vegetali delicate, finale equilibrato.",
     "quality": "Titolo alcolometrico, sicurezza, stabilità e denominazione legale da confermare; le indicazioni grafiche “Primitivo” e “IGP” non attestano una certificazione.",
     "priceCurrency": "EUR",
-    "priceStatus": "indicative"
+    "priceStatus": "indicative",
+    "business_line": "frutto",
+    "group": "beverage"
   },
   {
     "id": "birra-bottiglia",
@@ -97,7 +105,9 @@
     "sensorial": "Fruttato fresco, malto delicato e finale luppolato moderato; carbonazione fine.",
     "quality": "Fermentazione, titolo alcolometrico, carbonazione, allergeni, stabilità e chiusura.",
     "priceCurrency": "EUR",
-    "priceStatus": "indicative"
+    "priceStatus": "indicative",
+    "business_line": "frutto",
+    "group": "beverage"
   },
   {
     "id": "birra-lattina",
@@ -117,7 +127,9 @@
     "sensorial": "Fruttato fresco, malto delicato e finale luppolato moderato.",
     "quality": "Ossigeno disciolto, tenuta aggraffatura, carbonazione, allergeni e stabilità in lattina.",
     "priceCurrency": "EUR",
-    "priceStatus": "indicative"
+    "priceStatus": "indicative",
+    "business_line": "frutto",
+    "group": "beverage"
   },
   {
     "id": "amaro",
@@ -137,6 +149,140 @@
     "sensorial": "Apertura fruttata e agrumata, cuore vegetale, finale balsamico-amaro.",
     "quality": "Identità e sicurezza botanica, profilo sensoriale, grado alcolico, solidi e stabilità.",
     "priceCurrency": "EUR",
-    "priceStatus": "indicative"
+    "priceStatus": "indicative",
+    "business_line": "frutto",
+    "group": "beverage"
+  },
+  {
+    "id": "crema-viso",
+    "name": "Crema viso alla pala di fico d’India",
+    "family": "Cosmetica",
+    "format": "50 ml",
+    "price": 29.9,
+    "line": "Cladode Care",
+    "short": "Emulsione viso dalla texture leggera e setosa, con estratto di pala e componenti emollienti per la routine quotidiana.",
+    "desc": "Una crema idratante per il viso concepita attorno alla mucillagine del cladodio di Opuntia ficus-indica, ottenuta da pale selezionate e sottoposta a stabilizzazione. Texture non untuosa, profilo botanico delicato.",
+    "recipe": "Emulsione olio in acqua: estratto acquoso standardizzato di cladodio, glicerina, squalano o olio emolliente, emulsionante, sistema conservante e regolazione del pH. Le percentuali finali dipendono da stabilità e valutazione di sicurezza.",
+    "pack": "Vasetto 50 ml con chiusura protettiva e astuccio coordinato.",
+    "use": "Applicazione cosmetica su cute integra del viso, come ultimo passaggio della routine; frequenza e precauzioni secondo etichetta definitiva.",
+    "quality": "Carica microbica, challenge test, stabilità termica, compatibilità con il contenitore, pH, valutazione di sicurezza e dossier cosmetico prima della commercializzazione.",
+    "tests": "Carica microbica, challenge test, stabilità termica, compatibilità con il contenitore, pH, valutazione di sicurezza e dossier cosmetico prima della commercializzazione.",
+    "sensorial": "Texture cremosa, assorbimento progressivo, finitura morbida.",
+    "stage": "Preordine su richiesta",
+    "alcohol": false,
+    "priceCurrency": "EUR",
+    "priceStatus": "indicative",
+    "business_line": "pala",
+    "group": "cosmetica"
+  },
+  {
+    "id": "gel-corpo",
+    "name": "Gel corpo alla mucillagine di pala",
+    "family": "Cosmetica",
+    "format": "100 ml",
+    "price": 25.9,
+    "line": "Cladode Care",
+    "short": "Gel acquoso fresco, dalla texture leggera, progettato per la cura quotidiana della pelle del corpo.",
+    "desc": "La frazione mucillaginosa dei cladodi è la base botanica di un gel a rapido assorbimento, pensato per un massaggio cosmetico su cute integra.",
+    "recipe": "Acqua purificata, estratto acquoso di cladodio standardizzato, glicerina, gelificante compatibile, conservante e correttore di pH. Nessun claim terapeutico o riparatore.",
+    "pack": "Flacone o tubo da 100 ml con erogazione controllata e chiusura igienica.",
+    "use": "Routine corpo e massaggio leggero su cute integra; modalità secondo scheda finale.",
+    "quality": "Viscosità, pH, separazione di fase, contaminazione microbiologica, challenge test e valutazione di sicurezza cosmetica.",
+    "tests": "Viscosità, pH, separazione di fase, contaminazione microbiologica, challenge test e valutazione di sicurezza cosmetica.",
+    "sensorial": "Gel scorrevole, sensazione fresca e finitura leggera.",
+    "stage": "Preordine su richiesta",
+    "alcohol": false,
+    "priceCurrency": "EUR",
+    "priceStatus": "indicative",
+    "business_line": "pala",
+    "group": "cosmetica"
+  },
+  {
+    "id": "balsamo",
+    "name": "Balsamo corpo alla pala di fico d’India",
+    "family": "Cosmetica",
+    "format": "50 ml",
+    "price": 27.9,
+    "line": "Cladode Care",
+    "short": "Unguento cosmetico ricco e fondente, pensato per la cura di mani, gomiti e zone cutanee secche.",
+    "desc": "Balsamo cosmetico semisolido a base emulsionata, progettato per distribuire la frazione botanica della pala in una matrice lipidica morbida e confortevole.",
+    "recipe": "Emulsione semisolida con estratto standardizzato di cladodio, oli e burri vegetali, emulsionante e sistema conservante adatto alla fase acquosa. Formula e claim verificati prima del rilascio.",
+    "pack": "Vasetto o contenitore compatibile da 50 ml, chiusura protettiva.",
+    "use": "Massaggiare sulle zone di cute integra che necessitano di emollienza; non destinato al trattamento di lesioni o patologie.",
+    "quality": "Stabilità dell’emulsione, ossidazione, compatibilità del packaging, controllo microbiologico e valutazione di sicurezza.",
+    "tests": "Stabilità dell’emulsione, ossidazione, compatibilità del packaging, controllo microbiologico e valutazione di sicurezza.",
+    "sensorial": "Consistenza ricca, fondente e protettiva al tatto.",
+    "stage": "Preordine su richiesta",
+    "alcohol": false,
+    "priceCurrency": "EUR",
+    "priceStatus": "indicative",
+    "business_line": "pala",
+    "group": "cosmetica"
+  },
+  {
+    "id": "ammendante",
+    "name": "Ammendante da residui di pala",
+    "family": "Agronomia",
+    "format": "5 kg",
+    "price": 14.9,
+    "line": "Cladode Earth",
+    "short": "Matrice organica da cladodi e co-substrati vegetali, progettata per valorizzare gli scarti agricoli mediante compostaggio controllato.",
+    "desc": "Il materiale fibroso dopo l’estrazione delle frazioni nobili viene miscelato con residui vegetali strutturanti. La maturazione aerobica mira a ottenere un ammendante stabile, omogeneo e caratterizzato per lotto.",
+    "recipe": "Cladodi triturati, frazione fibrosa residua e co-substrato lignocellulosico; processo di compostaggio con controllo di umidità, aerazione, temperatura e maturazione.",
+    "pack": "Sacco da 5 kg, con scheda tecnica di lotto e istruzioni di impiego.",
+    "use": "Orti, vivai e substrati professionali: dose e compatibilità da indicare dopo qualifica agronomica e normativa; non usare come fertilizzante a titolo NPK dichiarato.",
+    "quality": "Sostanza organica, umidità, stabilità, pH, EC, rapporto C/N, contaminanti e parametri igienici; categoria normativa da definire prima della fornitura.",
+    "tests": "Sostanza organica, umidità, stabilità, pH, EC, rapporto C/N, contaminanti e parametri igienici; categoria normativa da definire prima della fornitura.",
+    "sensorial": "Granulometria omogenea e maturazione controllata.",
+    "stage": "Preordine su richiesta",
+    "alcohol": false,
+    "priceCurrency": "EUR",
+    "priceStatus": "indicative",
+    "business_line": "pala",
+    "group": "agronomia"
+  },
+  {
+    "id": "biochar",
+    "name": "Biochar da biomassa di cladodi",
+    "family": "Agronomia",
+    "format": "5 kg",
+    "price": 24.9,
+    "line": "Cladode Earth",
+    "short": "Materiale carbonioso da pirolisi controllata delle frazioni vegetali residue, destinato a formulazioni agronomiche e sperimentazione di substrati.",
+    "desc": "La trasformazione termochimica della biomassa separata dalle componenti ad alto valore permette di progettare un biochar con proprietà fisico-chimiche riproducibili, senza attribuire benefici agronomici o crediti di carbonio non verificati.",
+    "recipe": "Residui essiccati di cladodi, eventualmente con co-substrato lignocellulosico idoneo; pirolisi controllata, raffreddamento, vagliatura e caratterizzazione di lotto.",
+    "pack": "Sacco da 5 kg con contenimento delle polveri e scheda tecnica.",
+    "use": "Componente per substrati e miscele professionali, solo secondo destinazione e dosi validate. Non è un combustibile o un alimento.",
+    "quality": "Carbonio organico, ceneri, umidità, granulometria, pH, EC, metalli e IPA; inquadramento applicabile e prove agronomiche prima della fornitura.",
+    "tests": "Carbonio organico, ceneri, umidità, granulometria, pH, EC, metalli e IPA; inquadramento applicabile e prove agronomiche prima della fornitura.",
+    "sensorial": "Granulare carbonioso a porosità caratteristica del processo.",
+    "stage": "Preordine su richiesta",
+    "alcohol": false,
+    "priceCurrency": "EUR",
+    "priceStatus": "indicative",
+    "business_line": "pala",
+    "group": "agronomia"
+  },
+  {
+    "id": "biomassa",
+    "name": "Biomassa di pala per filiere industriali",
+    "family": "Agronomia",
+    "format": "1 t",
+    "price": null,
+    "line": "Cladode Earth",
+    "short": "Frazione vegetale residua, selezionata e preparata per richieste industriali di valorizzazione e processi a specifica concordata.",
+    "desc": "La biomassa di cladodi proviene dalla separazione delle frazioni ad alto valore. Il servizio B2B definisce materia fresca o pretrattata, umidità, granulometria, tenore di sostanza secca e logistica in base al processo ricevente.",
+    "recipe": "Cladodi e frazioni fibrose residue, triturazione o disidratazione secondo accordo; caratterizzazione e tracciabilità per lotto.",
+    "pack": "Fornitura sfusa a tonnellata, big bag o contenitore concordato; nessun costo fisso senza specifica.",
+    "use": "Solo per processi industriali qualificati: compostaggio, digestione anaerobica, pirolisi o recupero di fibre secondo idoneità documentata. Non destinata a consumo o mangime.",
+    "quality": "Umidità, sostanza secca, ceneri, contaminanti, caratteristiche di processo e verifica del regime di gestione/trasferimento prima dell’accordo.",
+    "tests": "Umidità, sostanza secca, ceneri, contaminanti, caratteristiche di processo e verifica del regime di gestione/trasferimento prima dell’accordo.",
+    "sensorial": "Frazione verde o essiccata secondo specifica.",
+    "stage": "Preordine su richiesta",
+    "alcohol": false,
+    "priceCurrency": "EUR",
+    "priceStatus": "quote",
+    "business_line": "pala",
+    "group": "agronomia"
   }
 ]

@@ -6,13 +6,18 @@
   },
   {
     "path": "README.md",
-    "bytes": 2070,
-    "sha256": "1696bb382e9c6ce6a3335fbbd67abddc0fb2464aead86a21a024161983abd44c"
+    "bytes": 2748,
+    "sha256": "089b15f7e7781304f5837c9b31b0ab8f91d001549c8fcfcaa97b8ec66d51a59e"
   },
   {
     "path": "amaro.html",
-    "bytes": 4992,
-    "sha256": "b8550af19e670a0e690dc69d20aeaa0cffad9afc8bf4946b27aba66543e99465"
+    "bytes": 5039,
+    "sha256": "47ebdfeddab7e3690e1132e66107691ff5e798fc320938d8309b1dd58de4ac1c"
+  },
+  {
+    "path": "ammendante.html",
+    "bytes": 5170,
+    "sha256": "faca9eb605682d225f05b47178f2d5364a1ecde07728890fcb14017415de727d"
   },
   {
     "path": "assets/brand-v4.2/amaro.webp",
@@ -110,6 +115,36 @@
     "sha256": "6ae423bf79c1a2954eff8f81b5f005d993fbed489501280076c3c8686e0ddfa2"
   },
   {
+    "path": "assets/pala/ammendante.webp",
+    "bytes": 152380,
+    "sha256": "d6fec5dc410353da7ec0ff3eb5e2ac7b3818525efca556baa4499257355b91ed"
+  },
+  {
+    "path": "assets/pala/balsamo.webp",
+    "bytes": 154490,
+    "sha256": "d7116829250941e9c57d5965cf9986fe448d96ce307a18ee1ab9825ebe38d349"
+  },
+  {
+    "path": "assets/pala/biochar.webp",
+    "bytes": 146764,
+    "sha256": "6af4b6be62653e7dc4b1132858d077c56d15ecd37d75a2dac142853c0744c68b"
+  },
+  {
+    "path": "assets/pala/biomassa.webp",
+    "bytes": 180828,
+    "sha256": "635dd7190b5444d772369d627572c90d4d4d3d19136452a2cc546a308b6aff51"
+  },
+  {
+    "path": "assets/pala/crema-viso.webp",
+    "bytes": 152084,
+    "sha256": "906251db23a92e661a932e7a596e3333c668c276161b81f99a3fdcea3ecfa4a1"
+  },
+  {
+    "path": "assets/pala/gel-corpo.webp",
+    "bytes": 136164,
+    "sha256": "fd34997051f5c85cc3c0f13062c8d7a7eba09bfbdd38680883074c2a5a02306c"
+  },
+  {
     "path": "assets/processo-zero-waste.jpg",
     "bytes": 756341,
     "sha256": "17dfb58896b9296436ff7a6638caac40cce413260a13a4f6281f9f23a28350f5"
@@ -121,28 +156,43 @@
   },
   {
     "path": "b2b.html",
-    "bytes": 5846,
-    "sha256": "435dcf6890295e938370e118e6d3d6f4c6ee2f734b8b8614f2c10de6e1b06198"
+    "bytes": 5901,
+    "sha256": "a578bcd57e71c24d03efe0d0584e033c1c46a3d7dc05c589f30f8e030735f50b"
+  },
+  {
+    "path": "balsamo.html",
+    "bytes": 5013,
+    "sha256": "f942659461752f6ce6ef0680f162dda3226eb6b6032f7d8c8543d4289a245d01"
+  },
+  {
+    "path": "biochar.html",
+    "bytes": 5177,
+    "sha256": "c86b9d65e3d5bcad5fd0077f42718c5845467030c8916d7de8f579ea6c0cb3a9"
+  },
+  {
+    "path": "biomassa.html",
+    "bytes": 5166,
+    "sha256": "5c3b294ff23630fa2a9ea61ed9ef6be6c25340f78f94361dfbbd824a8a735f40"
   },
   {
     "path": "birra-bottiglia.html",
-    "bytes": 5093,
-    "sha256": "b18615baf28439e0b9138bf3b77e7b251aba1786fcb57801320116e6a7f19a46"
+    "bytes": 5140,
+    "sha256": "fb6194860b45249ee4bd484b8d00f449f1551bdda3b4290c93c9789e2fdc967d"
   },
   {
     "path": "birra-lattina.html",
-    "bytes": 4980,
-    "sha256": "13967303930569479e31457330217106e9c909e19da77b47266c89edf749ffbc"
+    "bytes": 5027,
+    "sha256": "da3b42bd1643f5a3c07be5896c0f321f0fe1e168ce8fdd14ce93fc3aaa13e9e1"
   },
   {
     "path": "brand-v42.css",
-    "bytes": 15116,
-    "sha256": "c1d12e95874e125ec5b3b0b7ba0e6f8e72534fd548820cc2a923fd682934f42f"
+    "bytes": 17932,
+    "sha256": "67949887ea6621ab0e7bbff90224499796fb082b1caafa716366a4a374ce0cde"
   },
   {
     "path": "colture-premium.html",
-    "bytes": 15288,
-    "sha256": "cf539d2f862185b19d7ae838869d969e4a8904161c766872f52652e12a0a1bff"
+    "bytes": 15343,
+    "sha256": "a85383639480860c56956e28c201866a36485d4956cd6d658e9f9b1aaf5e62df"
   },
   {
     "path": "colture.js",
@@ -156,82 +206,102 @@
   },
   {
     "path": "confettura.html",
-    "bytes": 5053,
-    "sha256": "21015cc6607f2bbeefb1aca5546d69e71a2b42812010f352933454ee19d6721e"
+    "bytes": 5100,
+    "sha256": "906cb1ff8e5af9b471468622b1c05d5fd454c295f8c026387e30f971ecaf6df0"
   },
   {
     "path": "contatti.html",
-    "bytes": 4977,
-    "sha256": "88b3f559ebe7ced4a19575d562d10621fca85be32ade8aeb86d20076b53f7963"
+    "bytes": 5120,
+    "sha256": "a0a1247c3bcaca9d38c822fd19824b989cb463b339ba8bd8b97b5a6977e2f556"
   },
   {
     "path": "cookie.html",
-    "bytes": 3543,
-    "sha256": "e21812fb0107149e1aba9d9d41ee61b56a0dd50731ba9acd15145dbe6461f920"
+    "bytes": 3598,
+    "sha256": "16a0d7e9521cb86e6cbdb653c1569988a5980d7d1747196108738ede2ed9fee5"
+  },
+  {
+    "path": "crema-viso.html",
+    "bytes": 5233,
+    "sha256": "e949e19bc3711f05f96326b85331b99f2a08a6f13d0d811dfec6bfa71d0d47c7"
   },
   {
     "path": "faq.html",
-    "bytes": 4249,
-    "sha256": "367ca03f3624a63edf7985bffdf6295634956770e45b19df5dcb2e7a988205eb"
+    "bytes": 4304,
+    "sha256": "e0a52e27b1fd0f3a50f27656a95674d0bc86051e2876ee4a07b90bf550d506aa"
   },
   {
     "path": "fermentato.html",
-    "bytes": 5259,
-    "sha256": "f176f1e4a2d24d690cce38cd6b14dd93227858c6a81e96b8d6309af732e24855"
+    "bytes": 5306,
+    "sha256": "7b2f0bc50a7ea84404ebcc6191a5ca7401d7af3ae2b0bdec453862b3a8838d3d"
+  },
+  {
+    "path": "frutto.html",
+    "bytes": 9733,
+    "sha256": "43c8b831231ad40422a41c95f351b8fe0b73e486b1ce3d6543ae67979613ec2a"
+  },
+  {
+    "path": "gel-corpo.html",
+    "bytes": 4941,
+    "sha256": "d473da6447792e8959ff34fe46d8be0b35a8f94a7862009bbb7dd32e95a8c4bd"
   },
   {
     "path": "index.html",
-    "bytes": 12484,
-    "sha256": "9c60e704fb066b313ccba3fa74a45eb4bcf8378f26c3b53a27c8fc1975ddf25e"
+    "bytes": 11178,
+    "sha256": "9064bdf5f28d9b5b1c2eda47543906a269e38033094343a7136a18c421adaf62"
   },
   {
     "path": "miele.html",
-    "bytes": 4951,
-    "sha256": "5d2ea6aa518bcf7e20fb6e6e99c0030aa8bfd5619b071d90e13ecd174f20e1a9"
+    "bytes": 5012,
+    "sha256": "9d662b39e026448a568e0d1a37aa59b72726cfe6a3d9701c6388fb14e751b0a5"
   },
   {
     "path": "note-legali.html",
-    "bytes": 3472,
-    "sha256": "2ae4fd806f7016b2b9c138eafbfa9c5dd7585993a5bdf48f94196a00e97b279e"
+    "bytes": 3527,
+    "sha256": "d7d9719967bc3845eaa56a2ddb3c91c9b04fed31f99ea232149c54bc2b227a75"
+  },
+  {
+    "path": "pala.html",
+    "bytes": 9147,
+    "sha256": "b6cbde93a5cdc636cc4626b3bdb9b3161e900e1e238d14d19cb74ba867b5481c"
   },
   {
     "path": "prenotazioni.html",
-    "bytes": 7523,
-    "sha256": "34dbb4a4fd8bb5dab9a31f1d6188016af014ea5743c44b7f69bcbf2831a41f37"
+    "bytes": 9429,
+    "sha256": "b1f5c6583c284fcf0d090e381d5ff3463abff8c32e5532db26455f24f53cbd4b"
   },
   {
     "path": "privacy.html",
-    "bytes": 4743,
-    "sha256": "9e70851f0baef66af21c92358ecac4be834d51c6cf4cc1927461a676738ebc88"
+    "bytes": 4798,
+    "sha256": "fc0af4d7e56101c063648998a4be1f069a73c443b57ee5a861d2c8d488a300c0"
   },
   {
     "path": "products.json",
-    "bytes": 10346,
-    "sha256": "c9fde3aeafd0d428a424e6a50a3275244e0b38fd1bb7f1302fd09553ded74451"
+    "bytes": 19941,
+    "sha256": "14fc314339053367436a91dc46e8f2d57f2dc07c1a09c51169b764c0192ebd09"
   },
   {
     "path": "progetto.html",
-    "bytes": 5277,
-    "sha256": "c07caa66b7e5f5991e4cedc7e876ee26d68819c86f692be080a07994dad8127d"
+    "bytes": 5420,
+    "sha256": "fadea2732728fb5a43f7bb3b130119e3e081519076cc4224d5ac8bbc44ddb881"
   },
   {
     "path": "richiesta-colture.html",
-    "bytes": 11168,
-    "sha256": "c79a8e50c7d5ea70e74a7f899f0458e9fbb0b48acee28814683ff7bd83cd75c6"
+    "bytes": 11223,
+    "sha256": "c7c0c077691787c23e073631b5338a91df7689614d0fb8765e038e1406ee000d"
   },
   {
     "path": "site.js",
-    "bytes": 6675,
-    "sha256": "d702bfd0b448bfed3a96be801ee42674de9a8244b2e9592d97d8fedb247bba82"
+    "bytes": 7732,
+    "sha256": "87796754869dd45c086ffa1f2da1d75af50c680fd21ceb5bc0e51824226b3f47"
   },
   {
     "path": "succo.html",
-    "bytes": 5133,
-    "sha256": "58631ccacce3ffd7db400165e799a2c0e6f3214ec671d4ff0f5932583cca173f"
+    "bytes": 5180,
+    "sha256": "6a7156138a57a4639fbafbd63715145a31e9246d6d91c29c97324568d274e813"
   },
   {
     "path": "termini.html",
-    "bytes": 4772,
-    "sha256": "906b8b228345985dc332404291fabb354ada3f86ecc32dfd0a52b9a25e500168"
+    "bytes": 4827,
+    "sha256": "ff3981290d9141fe17bb200e32f17f669a50278c9cde598ec1f221183c5e0c58"
   }
 ]

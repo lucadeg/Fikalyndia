@@ -187,9 +187,15 @@ Il documento IQube originale è conservato integralmente in [docs/incoming/Mr Vi
 [**Report QA software IQUBE/IQBRICK: 132 test Python PASS e checksum dei log (3 dicembre 2026)**](docs/governance/FIKALYNDIA_QA_IQUBE_IQBRICK_2026-12-03.md). Il dossier storico conserva il primo run; il readback FOS registra anche la correzione PR #6 e i rerun successivi.
 
 
-## FIKALYNDIA website v4.2 - catalogue and preliminary requests
+## FIKALYNDIA website v4.2 - tre categorie, una filiera integrata
 
-[GitHub Pages](https://lucadeg.github.io/Fikalyndia/) | [Website source](website/README.md). Seven product detail pages, project, B2B, FAQ, contact and non-binding reservation drafts, legal notices, privacy and session storage information. No live commerce or request delivery. Legal identity, VAT and verified business contacts are explicit publication gates. Fermentato packshot now has alpha transparency. QA: 85 browser checks passed on mini-pc1.
+[GitHub Pages](https://lucadeg.github.io/Fikalyndia/) | [Sorgenti del sito](website/README.md).
+
+- [Trasformazione del frutto](https://lucadeg.github.io/Fikalyndia/frutto.html): sei specialità alimentari e beverage; miele come apicoltura complementare.
+- [Trasformazione della pala](https://lucadeg.github.io/Fikalyndia/pala.html): crema viso, gel corpo, balsamo cosmetico, ammendante, biochar e biomassa industriale.
+- [Serre dedicate B2B](https://lucadeg.github.io/Fikalyndia/colture-premium.html): colture personalizzate per ristoranti; ramo complementare, con richiesta del piano colturale.
+
+Homepage con due filiere primarie di pari evidenza, 27 pagine HTML, 13 schede prodotto, sei immagini individuali della linea pala. Prezzi indicativi; biomassa a preventivo. I moduli producono riepiloghi locali scaricabili, non trasmettono dati e non costituiscono ordini. Identità legale, partita IVA, canali verificati e qualifica finale di prodotto restano necessari per l'operatività commerciale.
 
 
 ### Premium greenhouse crops and preorder price book
