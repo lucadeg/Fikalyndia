@@ -1,0 +1,177 @@
+[
+  {
+    "path": "README.md",
+    "bytes": 283,
+    "sha256": "85d779265d1cf6673ed2f244b6db230b7abcaab38f8c0f4242d4cdfbcf74ed47"
+  },
+  {
+    "path": "master-original.png",
+    "bytes": 318718,
+    "sha256": "203c0f9ec1993f4ee994aa96f17feb61d34ee006ed3a58ed94c3b88c03c3d4c2"
+  },
+  {
+    "path": "original-crops/README.md",
+    "bytes": 210,
+    "sha256": "8f5df32f20b00d2be92b61bb8dc5b4cbe7c387294804a4c69a8a43dfee3597f7"
+  },
+  {
+    "path": "original-crops/amaro.png",
+    "bytes": 254136,
+    "sha256": "bed00e144781ded7fe2ae80332a64f3637f2ad4af3058b779108cfc32ab3bce7"
+  },
+  {
+    "path": "original-crops/astuccio-amaro.png",
+    "bytes": 239201,
+    "sha256": "5731441a65c883cd204e6602cdce977e96604c1b30c98656b68c0f27ad97515c"
+  },
+  {
+    "path": "original-crops/astuccio-confettura.png",
+    "bytes": 97704,
+    "sha256": "154dacd13543a986850f71d6fc5ee578f3cd7debb96d0a9eed490cd2ecde82ec"
+  },
+  {
+    "path": "original-crops/astuccio-fermentato.png",
+    "bytes": 323602,
+    "sha256": "f451a6fb27865e57a741233979e10f61a3d986b6130e4d0d3f6af830fd57d2b6"
+  },
+  {
+    "path": "original-crops/astuccio-miele.png",
+    "bytes": 99621,
+    "sha256": "b7feca07f17baf977e4bc0d02331e6f7a189ac362ac9c087f4fcb92e711264cf"
+  },
+  {
+    "path": "original-crops/astuccio-succo.png",
+    "bytes": 117844,
+    "sha256": "0eb2755ac77f9d12962b6e7bfc905b31745e905916f7f424555290e0d9c146db"
+  },
+  {
+    "path": "original-crops/birra-bottiglia.png",
+    "bytes": 147511,
+    "sha256": "cf9801d98714065ed826e33574cacc68944d83190776c37df5a19800dce01106"
+  },
+  {
+    "path": "original-crops/birra-lattina.png",
+    "bytes": 114226,
+    "sha256": "d1240a0ff818b4b8bb9e766776f51d55010c02f2e3486a20f0f008cb7b3a9ca8"
+  },
+  {
+    "path": "original-crops/brand-icon.png",
+    "bytes": 17413,
+    "sha256": "dfb20f68327df2ac7821255c9056adbf968698df0a59c26ce77dca417287a166"
+  },
+  {
+    "path": "original-crops/brand-lockup.png",
+    "bytes": 155371,
+    "sha256": "7d9a3a61c347122952cd9ba929ed5c81f06466406a44103c0621a7ce74915773"
+  },
+  {
+    "path": "original-crops/confettura.png",
+    "bytes": 124014,
+    "sha256": "cfa813ce8756eddc8121b2bd8f5e141be9e9412c87be589692348ef16b029fe3"
+  },
+  {
+    "path": "original-crops/fermentato.png",
+    "bytes": 359954,
+    "sha256": "16d925b39cf565011a5aff3983682ad3271b73c0e0d01586a1160fb18cb6c00a"
+  },
+  {
+    "path": "original-crops/master.png",
+    "bytes": 2893839,
+    "sha256": "29bd976271c2f9e290bc85a085c14a978acc292d7d639e83fd80fe72ea46d95d"
+  },
+  {
+    "path": "original-crops/miele.png",
+    "bytes": 124945,
+    "sha256": "0edbd4be497341ecbf48e20c59f4bcf30bdf4f949c2749c7f247d2c88664414d"
+  },
+  {
+    "path": "original-crops/succo.png",
+    "bytes": 145806,
+    "sha256": "4dd11e313a4ac13d3ea55d8c7729e81f8e52569d2b8cefd3f350c1dd6dba9c35"
+  },
+  {
+    "path": "original-crops/wordmark.png",
+    "bytes": 59053,
+    "sha256": "3c4e22303c6797d555b1d4f8e5f0d84d4dff6085a0fc4dc76a79fff5923eada0"
+  },
+  {
+    "path": "renders/amaro.png",
+    "bytes": 2182730,
+    "sha256": "13c68bc42a77e8ef29f2c188bbf6de522491386b9540794d03eff9200302e895"
+  },
+  {
+    "path": "renders/birra-bottiglia.png",
+    "bytes": 1903755,
+    "sha256": "de56a50d9546b46142f736682cae390cd191c71f80fc029b90cb9a50118149a3"
+  },
+  {
+    "path": "renders/birra-lattina.png",
+    "bytes": 2616032,
+    "sha256": "c912ff242317374740c374dc6877eb2e12f13a1065f7fd2a409781ae7ab0792b"
+  },
+  {
+    "path": "renders/brand-icon.png",
+    "bytes": 1432371,
+    "sha256": "3f8f2285d78373bed87cdd5b9d6103854efca4b1a32ecb1d0ac5bb26f617b48e"
+  },
+  {
+    "path": "renders/confettura.png",
+    "bytes": 2803648,
+    "sha256": "ee59cc44f320a0b7ab67f8542598fd9ce7e6e362e7752e8feb0122c066f401a7"
+  },
+  {
+    "path": "renders/fermentato.png",
+    "bytes": 2473048,
+    "sha256": "bf4e3ae6b7f42eca5d2b0c4c5cebd1b3f4f6954e9435f959401bd1e1b26ed10b"
+  },
+  {
+    "path": "renders/miele.png",
+    "bytes": 2935698,
+    "sha256": "d666ff8cab5282cc3c6fe0d8f1c7b2e4d382aba15e4bd57f1a4c49b91d72d515"
+  },
+  {
+    "path": "renders/succo.png",
+    "bytes": 2137441,
+    "sha256": "40f426efbefdf67a2b525ae554430db6ddf67288325d7d30fc3a36e9c01d8835"
+  },
+  {
+    "path": "web/amaro.webp",
+    "bytes": 371952,
+    "sha256": "3fd273507d81aed360a877269a11480cc1efc337989983916b9e4d00b5ad5498"
+  },
+  {
+    "path": "web/birra-bottiglia.webp",
+    "bytes": 160114,
+    "sha256": "e35112261bb47f2d57a6f4358c2916931338a608ab32b8b7967a07792bd8eaf4"
+  },
+  {
+    "path": "web/birra-lattina.webp",
+    "bytes": 252038,
+    "sha256": "f401b40935a9a345492985576b8b9eb3b29ad25e6f437c6a60a69e2b62ac044f"
+  },
+  {
+    "path": "web/brand-icon.webp",
+    "bytes": 263598,
+    "sha256": "67e28c2d0e6e8fddf8f9587f0df6c8ca7dfb269b9ed4cdd34edabe4275329574"
+  },
+  {
+    "path": "web/confettura.webp",
+    "bytes": 304704,
+    "sha256": "f2d33564cce5e19b48f9ce5bc8d38bae28c9f89c16107b4d88783a8dfb91cfa8"
+  },
+  {
+    "path": "web/fermentato.webp",
+    "bytes": 339128,
+    "sha256": "58bc8f57ed2eb3ab95fc63f41fc3049e423a24c06fee606b1c2b9ad861616ece"
+  },
+  {
+    "path": "web/miele.webp",
+    "bytes": 318060,
+    "sha256": "c72138d91de618b6b50394483db2f6e8ce78278df7802a76ae99c7952ca1365d"
+  },
+  {
+    "path": "web/succo.webp",
+    "bytes": 341500,
+    "sha256": "5ac780cdbfb16ca19c65128f946894ad0df8fb3bde61602ff145235c3ecd2543"
+  }
+]

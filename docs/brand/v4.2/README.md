@@ -21,3 +21,6 @@ Owner-supplied original mock, 1000062080.png. Preserve the actual golden Opuntia
 
 ## Status
 Documentation only. Binary upload, packshot generation, SVG tracing, frontend replacement and QA remain open. The master project v2.2 phase distinctions remain authoritative for launch versus future products.
+
+## Website candidate - 26 December 2026
+Standalone source recovered on mini-pc1 and adapted in website/. Seven individual RC1 packshots, canonical original mock, original icon crop and HD reconstructed emblem, local filtering and selection. Removed IQube gallery and all of its assets from the website build. Browser smoke test: 49 checks passed at widths 320, 390, 768, 1280, 1920 and 3840 px. No fake OTP, checkout or B2B send; real commerce and Shopify theme deployment remain pending. The fermentato checkerboard and unverified packaging claims are documented. Pages status must be verified separately. Full RC1 archive remains in the owner's Library; the website contains the selected web assets only.
