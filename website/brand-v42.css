@@ -29,3 +29,14 @@
 .greenhouse-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(24px,4vw,48px);align-items:center;border:1px solid var(--border);border-radius:18px;padding:clamp(15px,3vw,33px);background:#eee9da}
 .greenhouse-panel img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}.greenhouse-panel h2{font-size:clamp(1.6rem,2.7vw,2.4rem)}.secondary-business{padding-block:clamp(28px,4vw,48px)}
 @media(max-width:680px){.pillar-grid,.greenhouse-panel{grid-template-columns:1fr}.pillar-image{aspect-ratio:16/11}.pillar-intro h1{font-size:clamp(2.4rem,9vw,4rem)}.pillar-content .btn{width:100%}.greenhouse-panel img{max-height:230px}.pillar-grid{gap:16px}}
+
+/* Keep both primary lines in the first mobile viewport rather than hiding one below the other. */
+@media(max-width:680px){
+  .pillar-intro{padding-block:26px 18px}.pillar-intro .lead{font-size:1rem;line-height:1.55}
+  .pillar-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .pillar-card{border-radius:13px}.pillar-image{aspect-ratio:1/1}
+  .pillar-content{padding:14px 10px 12px}.pillar-content .overline{font-size:10px;letter-spacing:.045em;margin-bottom:8px;min-height:28px}
+  .pillar-content h2{font-size:clamp(1.05rem,4.7vw,1.55rem);line-height:1.16;min-height:2.32em;margin-bottom:12px}
+  .pillar-content p{display:none}.pillar-content .btn{font-size:11px;min-height:43px;padding:8px 6px;margin-top:auto;text-align:center;border-radius:20px}
+  .pillar-image.fruit-visual img{padding:5px}
+}
