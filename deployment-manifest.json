@@ -1,102 +1,187 @@
 [
-    {
-        "path":  ".nojekyll",
-        "bytes":  0,
-        "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-        "path":  "assets/brand-v4.2/amaro.webp",
-        "bytes":  371952,
-        "sha256":  "3fd273507d81aed360a877269a11480cc1efc337989983916b9e4d00b5ad5498"
-    },
-    {
-        "path":  "assets/brand-v4.2/birra-bottiglia.webp",
-        "bytes":  160114,
-        "sha256":  "e35112261bb47f2d57a6f4358c2916931338a608ab32b8b7967a07792bd8eaf4"
-    },
-    {
-        "path":  "assets/brand-v4.2/birra-lattina.webp",
-        "bytes":  252038,
-        "sha256":  "f401b40935a9a345492985576b8b9eb3b29ad25e6f437c6a60a69e2b62ac044f"
-    },
-    {
-        "path":  "assets/brand-v4.2/brand-icon.webp",
-        "bytes":  263598,
-        "sha256":  "67e28c2d0e6e8fddf8f9587f0df6c8ca7dfb269b9ed4cdd34edabe4275329574"
-    },
-    {
-        "path":  "assets/brand-v4.2/confettura.webp",
-        "bytes":  304704,
-        "sha256":  "f2d33564cce5e19b48f9ce5bc8d38bae28c9f89c16107b4d88783a8dfb91cfa8"
-    },
-    {
-        "path":  "assets/brand-v4.2/fermentato.webp",
-        "bytes":  339128,
-        "sha256":  "58bc8f57ed2eb3ab95fc63f41fc3049e423a24c06fee606b1c2b9ad861616ece"
-    },
-    {
-        "path":  "assets/brand-v4.2/manifest.json",
-        "bytes":  5471,
-        "sha256":  "993adee05f583bb86ca657e78c64dfe512975689dc5a63c17261b1c24c2d30b4"
-    },
-    {
-        "path":  "assets/brand-v4.2/master-original.png",
-        "bytes":  318718,
-        "sha256":  "203c0f9ec1993f4ee994aa96f17feb61d34ee006ed3a58ed94c3b88c03c3d4c2"
-    },
-    {
-        "path":  "assets/brand-v4.2/miele.webp",
-        "bytes":  318060,
-        "sha256":  "c72138d91de618b6b50394483db2f6e8ce78278df7802a76ae99c7952ca1365d"
-    },
-    {
-        "path":  "assets/brand-v4.2/original-brand-icon.png",
-        "bytes":  17413,
-        "sha256":  "dfb20f68327df2ac7821255c9056adbf968698df0a59c26ce77dca417287a166"
-    },
-    {
-        "path":  "assets/brand-v4.2/original-wordmark.png",
-        "bytes":  59053,
-        "sha256":  "3c4e22303c6797d555b1d4f8e5f0d84d4dff6085a0fc4dc76a79fff5923eada0"
-    },
-    {
-        "path":  "assets/brand-v4.2/succo.webp",
-        "bytes":  341500,
-        "sha256":  "5ac780cdbfb16ca19c65128f946894ad0df8fb3bde61602ff145235c3ecd2543"
-    },
-    {
-        "path":  "assets/linea-cosmetica-pale.jpg",
-        "bytes":  631330,
-        "sha256":  "6ae423bf79c1a2954eff8f81b5f005d993fbed489501280076c3c8686e0ddfa2"
-    },
-    {
-        "path":  "assets/processo-zero-waste.jpg",
-        "bytes":  756341,
-        "sha256":  "17dfb58896b9296436ff7a6638caac40cce413260a13a4f6281f9f23a28350f5"
-    },
-    {
-        "path":  "assets/serre-delegate-b2b.jpg",
-        "bytes":  1032432,
-        "sha256":  "90ea781141682627e57ccd32d1729d0bdf51d21f30c90f0e0d108e43706e81d9"
-    },
-    {
-        "path":  "brand-v42.css",
-        "bytes":  3423,
-        "sha256":  "403b9bacd172938eb107c3708a7ad9c24f61697dd9ae7aff5a7cfe5003f260cb"
-    },
-    {
-        "path":  "index.html",
-        "bytes":  40697,
-        "sha256":  "181d4419863e3e3e457b2efbfa7f3a63627e0d6788c9ff12c32b2aa44a1a62f9"
-    },
-    {
-        "path":  "README.md",
-        "bytes":  522,
-        "sha256":  "d496b8c4c26b10efd0ab7c3972eb4fdaaadf2e74d7abea7ed46d8c44f1f12845"
-    },
-    {
-        "path":  "site.js",
-        "bytes":  3571,
-        "sha256":  "d7c2fe66e5960ae0f21f528b345df74a107104db12d39a60e0125e24b5a58ca1"
-    }
+  {
+    "path": ".nojekyll",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "README.md",
+    "bytes": 874,
+    "sha256": "34700081ab690e00bc590350faaeaac01e15a25af09992b57476926f539dd66d"
+  },
+  {
+    "path": "amaro.html",
+    "bytes": 4779,
+    "sha256": "0d51eb2cc7a7d8dc71fd31868c5917adeb339d484d7511971805c6736498f248"
+  },
+  {
+    "path": "assets/brand-v4.2/amaro.webp",
+    "bytes": 371952,
+    "sha256": "3fd273507d81aed360a877269a11480cc1efc337989983916b9e4d00b5ad5498"
+  },
+  {
+    "path": "assets/brand-v4.2/birra-bottiglia.webp",
+    "bytes": 160114,
+    "sha256": "e35112261bb47f2d57a6f4358c2916931338a608ab32b8b7967a07792bd8eaf4"
+  },
+  {
+    "path": "assets/brand-v4.2/birra-lattina.webp",
+    "bytes": 252038,
+    "sha256": "f401b40935a9a345492985576b8b9eb3b29ad25e6f437c6a60a69e2b62ac044f"
+  },
+  {
+    "path": "assets/brand-v4.2/brand-icon.webp",
+    "bytes": 263598,
+    "sha256": "67e28c2d0e6e8fddf8f9587f0df6c8ca7dfb269b9ed4cdd34edabe4275329574"
+  },
+  {
+    "path": "assets/brand-v4.2/confettura.webp",
+    "bytes": 304704,
+    "sha256": "f2d33564cce5e19b48f9ce5bc8d38bae28c9f89c16107b4d88783a8dfb91cfa8"
+  },
+  {
+    "path": "assets/brand-v4.2/fermentato.webp",
+    "bytes": 270390,
+    "sha256": "5ba325ade99e5fee06958fb6101701ca2482b9d272a7a37125e0616b8d40d8e7"
+  },
+  {
+    "path": "assets/brand-v4.2/manifest.json",
+    "bytes": 5530,
+    "sha256": "2af03b1d5e179ed3a2f31694a0960643c792362431b02b3a6674dd51d8018e10"
+  },
+  {
+    "path": "assets/brand-v4.2/master-original.png",
+    "bytes": 318718,
+    "sha256": "203c0f9ec1993f4ee994aa96f17feb61d34ee006ed3a58ed94c3b88c03c3d4c2"
+  },
+  {
+    "path": "assets/brand-v4.2/miele.webp",
+    "bytes": 318060,
+    "sha256": "c72138d91de618b6b50394483db2f6e8ce78278df7802a76ae99c7952ca1365d"
+  },
+  {
+    "path": "assets/brand-v4.2/original-brand-icon.png",
+    "bytes": 17413,
+    "sha256": "dfb20f68327df2ac7821255c9056adbf968698df0a59c26ce77dca417287a166"
+  },
+  {
+    "path": "assets/brand-v4.2/original-wordmark.png",
+    "bytes": 59053,
+    "sha256": "3c4e22303c6797d555b1d4f8e5f0d84d4dff6085a0fc4dc76a79fff5923eada0"
+  },
+  {
+    "path": "assets/brand-v4.2/succo.webp",
+    "bytes": 341500,
+    "sha256": "5ac780cdbfb16ca19c65128f946894ad0df8fb3bde61602ff145235c3ecd2543"
+  },
+  {
+    "path": "assets/linea-cosmetica-pale.jpg",
+    "bytes": 631330,
+    "sha256": "6ae423bf79c1a2954eff8f81b5f005d993fbed489501280076c3c8686e0ddfa2"
+  },
+  {
+    "path": "assets/processo-zero-waste.jpg",
+    "bytes": 756341,
+    "sha256": "17dfb58896b9296436ff7a6638caac40cce413260a13a4f6281f9f23a28350f5"
+  },
+  {
+    "path": "assets/serre-delegate-b2b.jpg",
+    "bytes": 1032432,
+    "sha256": "90ea781141682627e57ccd32d1729d0bdf51d21f30c90f0e0d108e43706e81d9"
+  },
+  {
+    "path": "b2b.html",
+    "bytes": 4063,
+    "sha256": "d09851dcd97ae5c36423343364f3ca0a23b1d65d28d1b7116e4433ace1097bba"
+  },
+  {
+    "path": "birra-bottiglia.html",
+    "bytes": 4926,
+    "sha256": "615677db1527d1cfa632a0431a089345de928f687f6eb466d828554c9d98c3a0"
+  },
+  {
+    "path": "birra-lattina.html",
+    "bytes": 4833,
+    "sha256": "9823cf8273fe184588aceb3d18a514803cf5fed081836b0eacd400d993c3497e"
+  },
+  {
+    "path": "brand-v42.css",
+    "bytes": 11265,
+    "sha256": "1088be3d3b6ff07dba480586abfe833b76f1c9713d5e26204a5e8423b9158733"
+  },
+  {
+    "path": "confettura.html",
+    "bytes": 4753,
+    "sha256": "7b8185a3ffd4707b0ff7c2ab970d64a9e43a26394ee5419a3a2097bd5925f9c6"
+  },
+  {
+    "path": "contatti.html",
+    "bytes": 4930,
+    "sha256": "7b70fa523e083251406ccd5cbc800e23617cdb7e523b0649366e5db9e5c5621d"
+  },
+  {
+    "path": "cookie.html",
+    "bytes": 3517,
+    "sha256": "d653c3f34f972a595f5d3286a56d797af885d4d21a7cd3fe76d4f57b3f54417d"
+  },
+  {
+    "path": "faq.html",
+    "bytes": 3879,
+    "sha256": "c202483e1ba0c4b0328ce62da6c4b74f19e3cd3dd908d617c75cd73f0d696d50"
+  },
+  {
+    "path": "fermentato.html",
+    "bytes": 5023,
+    "sha256": "aca202c58c53ca675f00e665455ab24e30ee00577ea434a203a1a07d12580e20"
+  },
+  {
+    "path": "index.html",
+    "bytes": 11694,
+    "sha256": "5a7ab3ace8486504d54d3e7f5945854c5a96d04500af4995c71ac4fc17505eee"
+  },
+  {
+    "path": "miele.html",
+    "bytes": 4835,
+    "sha256": "d082a9c04ecd92e0ab6fd0ad3883f744575005f970af295b3b06f32c08bacc23"
+  },
+  {
+    "path": "note-legali.html",
+    "bytes": 3446,
+    "sha256": "c449f17d0f6e36f3ad49309ea5a30287a2e5198ec48bdd7d631a4e8baf4a08d4"
+  },
+  {
+    "path": "prenotazioni.html",
+    "bytes": 7301,
+    "sha256": "483e1c91429e45b3a5176b517d1a77347c4fc9f018e8b9135732800a02457abb"
+  },
+  {
+    "path": "privacy.html",
+    "bytes": 4654,
+    "sha256": "5d2273c2b04a3050fde6e14264816f8e9b8617698cf1ec7e9a44d5d3cde0eb95"
+  },
+  {
+    "path": "products.json",
+    "bytes": 7134,
+    "sha256": "ef14bc25f260d80b6ea68df9234a9e78a98a376e9b14a830cce183aa34e0f608"
+  },
+  {
+    "path": "progetto.html",
+    "bytes": 4652,
+    "sha256": "fc86815db8e8e7f8e6f0edc76f05e4cdccad7d3f6725308ddd6518cbbdcf3b2c"
+  },
+  {
+    "path": "site.js",
+    "bytes": 5858,
+    "sha256": "10e9df2e9d0f69dd104681540d8f29978e7bdb012560c393a5e28f3251d92f7b"
+  },
+  {
+    "path": "succo.html",
+    "bytes": 4918,
+    "sha256": "1d58ce054947022f714f2143583d512dff992cca1a65692ec85e9cdb980011f2"
+  },
+  {
+    "path": "termini.html",
+    "bytes": 4452,
+    "sha256": "14698985711d564068303c1d5e268c29bc7ca105ac09f21b3613af5eb4d792b8"
+  }
 ]
