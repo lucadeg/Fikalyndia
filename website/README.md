@@ -7,3 +7,6 @@ Six illustrated crop families plus an open custom-crop request. Proposed cultiva
 
 ## Commercial presentation
 Seven consumer product price hypotheses, six restaurant crop price hypotheses and three indicative monthly management-fee scenarios. All are marked with an asterisk, subject to confirmation, and are not binding offers or validated cost-based quotes. Consumer estimates include VAT if due; B2B estimates exclude VAT and transport. Drafts compute quantities and subtotals locally. Product formulations and sensory profiles are explicit design targets requiring pilot validation. The six horticulture visual assets are independent generated photographs, each 1100×825 WebP, not crops from a contact sheet. No transmission, invoice, payment or accepted contract.
+
+## Three business lines
+[Public website](https://lucadeg.github.io/Fikalyndia/). The homepage prioritizes fruit transformation and cladode transformation; dedicated greenhouse cultivation is a related, separate B2B branch. Six fruit SKUs, six cladode products, and one complementary apiculture product have dedicated detail pages. Cladode product pictures are individual 1100×825 WebP illustrations. Five new indicative retail prices and one industrial quote-only item, excluded from the fixed-price subtotal. Cosmetic formulations and agronomic specifications are targets, not verified claims.

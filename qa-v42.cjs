@@ -17,13 +17,15 @@ async function nav(page,w){await send('Emulation.setDeviceMetricsOverride',{widt
  socket.addEventListener('message',e=>{const m=JSON.parse(e.data);if(m.id){const p=pending.get(m.id);pending.delete(m.id);if(p){m.error?p.reject(Error(JSON.stringify(m.error))):p.resolve(m.result)}}else if(m.method==='Runtime.exceptionThrown'){errors.push(m.params.exceptionDetails.text)}else if(m.method==='Network.requestWillBeSent'){requests.push(m.params.request.url)}});
  await send('Page.enable');await send('Runtime.enable');await send('Network.enable');await send('Browser.setDownloadBehavior',{behavior:'allow',downloadPath:downloads});
  const pages=fs.readdirSync(root).filter(x=>x.endsWith('.html'));
- assert(pages.length===19,'19 HTML pages');
+ assert(pages.length===27,'27 HTML pages');
  for(const page of pages){for(const w of [320,390,768,1280]){await nav(page,w);const data=await ev("(async()=>{const imgs=[...document.images];for(const im of imgs)im.loading='eager';await Promise.all(imgs.map(im=>im.decode().catch(()=>{})));return {broken:imgs.filter(im=>!im.naturalWidth).map(im=>im.src),width:document.documentElement.scrollWidth,client:document.documentElement.clientWidth,h1:document.querySelectorAll('h1').length,links:[...document.querySelectorAll('a[href]')].map(e=>e.getAttribute('href')),bad:/docx-iqube|iqbrick/i.test(document.body.innerHTML)}})()");assert(data.h1===1&&data.broken.length===0&&!data.bad&&data.width<=data.client+1,page+' '+w+'px images/heading/overflow');for(const l of data.links){if(l.startsWith('http')||l.startsWith('#'))continue;const target=l.split(/[?#]/)[0];if(!fs.existsSync(path.join(root,target)))throw Error('broken link '+page+' '+l)} }}
  for(const w of [1920,3840]){await nav('index.html',w);assert(await ev('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'),'home '+w+'px')}
  await nav('index.html',390);
- assert(await ev("document.querySelectorAll('.product').length===7"),'catalog 7');
- assert(await ev("document.querySelector('[data-flt=dispensa]').click();[...document.querySelectorAll('.product')].filter(x=>!x.hidden).length===3"),'filter pantry');
- assert(await ev("document.querySelector('[data-flt=beverage]').click();[...document.querySelectorAll('.product')].filter(x=>!x.hidden).length===4"),'filter beverages');
+ assert(await ev("document.querySelectorAll('.pillar-card').length===2 && document.getElementById('primary-pala').getBoundingClientRect().top < document.getElementById('secondary-greenhouse').getBoundingClientRect().top"),'two primary pillars above greenhouse branch');
+ await nav('frutto.html',390);
+ assert(await ev("document.querySelectorAll('#frutto-product-grid .product').length===6 && document.querySelectorAll('.product').length===7"),'fruit 6 plus complementary honey');
+ assert(await ev("document.querySelector('[data-flt=dispensa]').click();[...document.querySelectorAll('#frutto-product-grid .product')].filter(x=>!x.hidden).length===2"),'filter pantry');
+ assert(await ev("document.querySelector('[data-flt=beverage]').click();[...document.querySelectorAll('#frutto-product-grid .product')].filter(x=>!x.hidden).length===4"),'filter beverages');
  await ev("document.querySelector('[data-flt=all]').click();document.querySelector('[data-select=succo]').click()");
  await nav('prenotazioni.html?prodotto=fermentato',390);
  assert(await ev("document.getElementById('q-succo').value==='1'&&document.getElementById('q-fermentato').value==='1'&&document.getElementById('selection-count').textContent==='2'"),'cross-page selection');
@@ -44,10 +46,24 @@ async function nav(page,w){await send('Emulation.setDeviceMetricsOverride',{widt
  await nav('cookie.html',390);await ev("document.getElementById('clear-selection').click()");
  assert(await ev("document.getElementById('selection-count').textContent==='0'"),'clear session selection');
  
- await nav('index.html',1280);
+ await nav('frutto.html',1280);
  assert(await ev("document.querySelectorAll('.product-price').length===7 && document.body.textContent.includes('34,90') && !/catalogo in sviluppo|nessuna vendita attiva|non in vendita/i.test(document.body.textContent)"),'commercial catalogue prices and copy');
  await nav('prenotazioni.html?prodotto=amaro',390);
  assert(await ev("document.getElementById('order-estimate').textContent.includes('39,90')"),'retail estimate uses correct price');
+ await nav('cookie.html',390);await ev("document.getElementById('clear-selection').click()");
+ await nav('pala.html',390);
+ await ev("(async()=>{for(const x of document.images)x.loading='eager';await Promise.all([...document.images].map(x=>x.decode().catch(()=>{})))})()");
+ assert(await ev("document.querySelectorAll('#pala-product-grid .product').length===6 && new Set([...document.querySelectorAll('#pala-product-grid img')].map(e=>e.src)).size===6 && [...document.querySelectorAll('#pala-product-grid img')].every(e=>e.naturalWidth===1100&&e.naturalHeight===825)"),'six individual cladode images');
+ assert(await ev("document.querySelector('[data-flt=cosmetica]').click();[...document.querySelectorAll('.product')].filter(e=>!e.hidden).length===3"),'cosmetics filter');
+ assert(await ev("document.querySelector('[data-flt=agronomia]').click();[...document.querySelectorAll('.product')].filter(e=>!e.hidden).length===3"),'agronomy filter');
+ await ev("document.querySelector('[data-flt=all]').click();document.querySelector('[data-select=crema-viso]').click();document.querySelector('[data-select=biomassa]').click()");
+ await nav('prenotazioni.html',390);
+ assert(await ev("document.querySelectorAll('[data-qty]').length===13&&document.getElementById('q-crema-viso').value==='1'&&document.getElementById('q-biomassa').value==='1'&&document.getElementById('order-estimate').textContent.includes('29,90')&&document.getElementById('order-estimate').textContent.includes('preventivo')&&document.getElementById('adult-row').hidden"),'cladode reservation and quote exclusion');
+ await ev("let f=document.getElementById('reservation-form');f.elements.name.value='QA Cladode';f.elements.email.value='test@example.invalid';f.elements.read.checked=true;f.elements.nonbinding.checked=true;document.getElementById('generate').click()");
+ assert(await ev("!document.getElementById('draft-result').hidden&&document.getElementById('draft-text').textContent.includes('Biomassa di pala per filiere industriali: 1 unità (1 t) — su preventivo')&&document.getElementById('draft-text').textContent.includes('29,90')"),'quote draft without fictitious price');
+ await nav('contatti.html?tema=pala',390);
+ assert(await ev("document.querySelector('[name=topic]').value==='pala'"),'cladode contact prefill');
+ await nav('cookie.html',390);await ev("document.getElementById('clear-selection').click()");
  await nav('colture-premium.html',390);
  await ev("(async()=>{for(const x of document.images)x.loading='eager';await Promise.all([...document.images].map(x=>x.decode().catch(()=>{})))})()");
  assert(await ev("document.querySelectorAll('.crop-card').length===6 && new Set([...document.querySelectorAll('.crop-card img')].map(e=>e.src)).size===6 && [...document.querySelectorAll('.crop-card img')].every(e=>e.naturalWidth===1100&&e.naturalHeight===825)"),'six individual crop images 1100x825');
