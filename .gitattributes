@@ -1,0 +1,6 @@
+website/**/*.html text eol=lf
+website/**/*.css text eol=lf
+website/**/*.js text eol=lf
+website/**/*.json text eol=lf
+website/**/*.md text eol=lf
+website/.nojekyll text eol=lf
