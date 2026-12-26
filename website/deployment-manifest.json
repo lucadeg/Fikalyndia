@@ -6,13 +6,13 @@
   },
   {
     "path": "README.md",
-    "bytes": 874,
-    "sha256": "34700081ab690e00bc590350faaeaac01e15a25af09992b57476926f539dd66d"
+    "bytes": 2070,
+    "sha256": "1696bb382e9c6ce6a3335fbbd67abddc0fb2464aead86a21a024161983abd44c"
   },
   {
     "path": "amaro.html",
-    "bytes": 4779,
-    "sha256": "0d51eb2cc7a7d8dc71fd31868c5917adeb339d484d7511971805c6736498f248"
+    "bytes": 4992,
+    "sha256": "b8550af19e670a0e690dc69d20aeaa0cffad9afc8bf4946b27aba66543e99465"
   },
   {
     "path": "assets/brand-v4.2/amaro.webp",
@@ -75,6 +75,36 @@
     "sha256": "5ac780cdbfb16ca19c65128f946894ad0df8fb3bde61602ff145235c3ecd2543"
   },
   {
+    "path": "assets/colture-premium/aromatiche.webp",
+    "bytes": 219144,
+    "sha256": "59fff3648cce9f4e3ec8ed09bc871601185d35fac36a959b8f5c10d140ff7bff"
+  },
+  {
+    "path": "assets/colture-premium/fiori-eduli.webp",
+    "bytes": 190570,
+    "sha256": "21d33ba178e13ca302300ae584cd6d28294c589480de8965270f676fd3c57acc"
+  },
+  {
+    "path": "assets/colture-premium/microgreens.webp",
+    "bytes": 180258,
+    "sha256": "f265f9d8ca3828584907e59549a0081750f2552105ee3a0cda96b595f1aebfa7"
+  },
+  {
+    "path": "assets/colture-premium/ortaggi-baby.webp",
+    "bytes": 173266,
+    "sha256": "f64a1734fdc46841252f1d911f46990d548bd261432b44058a7c36734eaeb4ff"
+  },
+  {
+    "path": "assets/colture-premium/pomodori-gourmet.webp",
+    "bytes": 137162,
+    "sha256": "1198df0d4196139f62e1903ddb8af8dbdbf96045cd8333eba5191d8277ea3d00"
+  },
+  {
+    "path": "assets/colture-premium/zafferano.webp",
+    "bytes": 161778,
+    "sha256": "ca3a0bcddef110d1d91ffe4ade5fe15035ea98b8351775640f1dc5a5d48992fe"
+  },
+  {
     "path": "assets/linea-cosmetica-pale.jpg",
     "bytes": 631330,
     "sha256": "6ae423bf79c1a2954eff8f81b5f005d993fbed489501280076c3c8686e0ddfa2"
@@ -91,97 +121,117 @@
   },
   {
     "path": "b2b.html",
-    "bytes": 4063,
-    "sha256": "d09851dcd97ae5c36423343364f3ca0a23b1d65d28d1b7116e4433ace1097bba"
+    "bytes": 5846,
+    "sha256": "435dcf6890295e938370e118e6d3d6f4c6ee2f734b8b8614f2c10de6e1b06198"
   },
   {
     "path": "birra-bottiglia.html",
-    "bytes": 4926,
-    "sha256": "615677db1527d1cfa632a0431a089345de928f687f6eb466d828554c9d98c3a0"
+    "bytes": 5093,
+    "sha256": "b18615baf28439e0b9138bf3b77e7b251aba1786fcb57801320116e6a7f19a46"
   },
   {
     "path": "birra-lattina.html",
-    "bytes": 4833,
-    "sha256": "9823cf8273fe184588aceb3d18a514803cf5fed081836b0eacd400d993c3497e"
+    "bytes": 4980,
+    "sha256": "13967303930569479e31457330217106e9c909e19da77b47266c89edf749ffbc"
   },
   {
     "path": "brand-v42.css",
-    "bytes": 11265,
-    "sha256": "1088be3d3b6ff07dba480586abfe833b76f1c9713d5e26204a5e8423b9158733"
+    "bytes": 15116,
+    "sha256": "c1d12e95874e125ec5b3b0b7ba0e6f8e72534fd548820cc2a923fd682934f42f"
+  },
+  {
+    "path": "colture-premium.html",
+    "bytes": 15288,
+    "sha256": "cf539d2f862185b19d7ae838869d969e4a8904161c766872f52652e12a0a1bff"
+  },
+  {
+    "path": "colture.js",
+    "bytes": 5718,
+    "sha256": "430d595c9c51fa481174204f746f12035103fe019c535bf9945893cb3eaf807a"
+  },
+  {
+    "path": "colture.json",
+    "bytes": 6277,
+    "sha256": "d37aa24cfaa62d07cb2739d86bbf1f1ee82e050162dd5259f376aa7bb0d3c0ca"
   },
   {
     "path": "confettura.html",
-    "bytes": 4753,
-    "sha256": "7b8185a3ffd4707b0ff7c2ab970d64a9e43a26394ee5419a3a2097bd5925f9c6"
+    "bytes": 5053,
+    "sha256": "21015cc6607f2bbeefb1aca5546d69e71a2b42812010f352933454ee19d6721e"
   },
   {
     "path": "contatti.html",
-    "bytes": 4930,
-    "sha256": "7b70fa523e083251406ccd5cbc800e23617cdb7e523b0649366e5db9e5c5621d"
+    "bytes": 4977,
+    "sha256": "88b3f559ebe7ced4a19575d562d10621fca85be32ade8aeb86d20076b53f7963"
   },
   {
     "path": "cookie.html",
-    "bytes": 3517,
-    "sha256": "d653c3f34f972a595f5d3286a56d797af885d4d21a7cd3fe76d4f57b3f54417d"
+    "bytes": 3543,
+    "sha256": "e21812fb0107149e1aba9d9d41ee61b56a0dd50731ba9acd15145dbe6461f920"
   },
   {
     "path": "faq.html",
-    "bytes": 3879,
-    "sha256": "c202483e1ba0c4b0328ce62da6c4b74f19e3cd3dd908d617c75cd73f0d696d50"
+    "bytes": 4249,
+    "sha256": "367ca03f3624a63edf7985bffdf6295634956770e45b19df5dcb2e7a988205eb"
   },
   {
     "path": "fermentato.html",
-    "bytes": 5023,
-    "sha256": "aca202c58c53ca675f00e665455ab24e30ee00577ea434a203a1a07d12580e20"
+    "bytes": 5259,
+    "sha256": "f176f1e4a2d24d690cce38cd6b14dd93227858c6a81e96b8d6309af732e24855"
   },
   {
     "path": "index.html",
-    "bytes": 11694,
-    "sha256": "5a7ab3ace8486504d54d3e7f5945854c5a96d04500af4995c71ac4fc17505eee"
+    "bytes": 12484,
+    "sha256": "9c60e704fb066b313ccba3fa74a45eb4bcf8378f26c3b53a27c8fc1975ddf25e"
   },
   {
     "path": "miele.html",
-    "bytes": 4835,
-    "sha256": "d082a9c04ecd92e0ab6fd0ad3883f744575005f970af295b3b06f32c08bacc23"
+    "bytes": 4951,
+    "sha256": "5d2ea6aa518bcf7e20fb6e6e99c0030aa8bfd5619b071d90e13ecd174f20e1a9"
   },
   {
     "path": "note-legali.html",
-    "bytes": 3446,
-    "sha256": "c449f17d0f6e36f3ad49309ea5a30287a2e5198ec48bdd7d631a4e8baf4a08d4"
+    "bytes": 3472,
+    "sha256": "2ae4fd806f7016b2b9c138eafbfa9c5dd7585993a5bdf48f94196a00e97b279e"
   },
   {
     "path": "prenotazioni.html",
-    "bytes": 7301,
-    "sha256": "483e1c91429e45b3a5176b517d1a77347c4fc9f018e8b9135732800a02457abb"
+    "bytes": 7523,
+    "sha256": "34dbb4a4fd8bb5dab9a31f1d6188016af014ea5743c44b7f69bcbf2831a41f37"
   },
   {
     "path": "privacy.html",
-    "bytes": 4654,
-    "sha256": "5d2273c2b04a3050fde6e14264816f8e9b8617698cf1ec7e9a44d5d3cde0eb95"
+    "bytes": 4743,
+    "sha256": "9e70851f0baef66af21c92358ecac4be834d51c6cf4cc1927461a676738ebc88"
   },
   {
     "path": "products.json",
-    "bytes": 7134,
-    "sha256": "ef14bc25f260d80b6ea68df9234a9e78a98a376e9b14a830cce183aa34e0f608"
+    "bytes": 10346,
+    "sha256": "c9fde3aeafd0d428a424e6a50a3275244e0b38fd1bb7f1302fd09553ded74451"
   },
   {
     "path": "progetto.html",
-    "bytes": 4652,
-    "sha256": "fc86815db8e8e7f8e6f0edc76f05e4cdccad7d3f6725308ddd6518cbbdcf3b2c"
+    "bytes": 5277,
+    "sha256": "c07caa66b7e5f5991e4cedc7e876ee26d68819c86f692be080a07994dad8127d"
+  },
+  {
+    "path": "richiesta-colture.html",
+    "bytes": 11168,
+    "sha256": "c79a8e50c7d5ea70e74a7f899f0458e9fbb0b48acee28814683ff7bd83cd75c6"
   },
   {
     "path": "site.js",
-    "bytes": 5858,
-    "sha256": "10e9df2e9d0f69dd104681540d8f29978e7bdb012560c393a5e28f3251d92f7b"
+    "bytes": 6675,
+    "sha256": "d702bfd0b448bfed3a96be801ee42674de9a8244b2e9592d97d8fedb247bba82"
   },
   {
     "path": "succo.html",
-    "bytes": 4918,
-    "sha256": "1d58ce054947022f714f2143583d512dff992cca1a65692ec85e9cdb980011f2"
+    "bytes": 5133,
+    "sha256": "58631ccacce3ffd7db400165e799a2c0e6f3214ec671d4ff0f5932583cca173f"
   },
   {
     "path": "termini.html",
-    "bytes": 4452,
-    "sha256": "14698985711d564068303c1d5e268c29bc7ca105ac09f21b3613af5eb4d792b8"
+    "bytes": 4772,
+    "sha256": "906b8b228345985dc332404291fabb354ada3f86ecc32dfd0a52b9a25e500168"
   }
 ]

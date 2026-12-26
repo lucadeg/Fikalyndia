@@ -188,3 +188,8 @@ Il documento IQube originale è conservato integralmente in [docs/incoming/Mr Vi
 ## FIKALYNDIA website v4.2 - catalogue and preliminary requests
 
 [GitHub Pages](https://lucadeg.github.io/Fikalyndia/) | [Website source](website/README.md). Seven product detail pages, project, B2B, FAQ, contact and non-binding reservation drafts, legal notices, privacy and session storage information. No live commerce or request delivery. Legal identity, VAT and verified business contacts are explicit publication gates. Fermentato packshot now has alpha transparency. QA: 85 browser checks passed on mini-pc1.
+
+
+### Premium greenhouse crops and preorder price book
+
+Six independent crop images, chef-driven crop selection, 19 public pages, seven consumer product specifications and price hypotheses, six professional crop prices, three indicative management-fee scenarios, local quotation drafts and calculated subtotals. Product recipes and prices are targets subject to commercial and pilot confirmation. Browser QA 105/105 PASS.
