@@ -183,3 +183,8 @@ Il documento IQube originale è conservato integralmente in [docs/incoming/Mr Vi
 [**Dossier di riconciliazione FOS, matrice task/epic/sprint, decision log e blocchi**](docs/governance/FIKALYNDIA_FOS_RECONCILIATION_2026-12-03.md)
 
 [**Report QA software IQUBE/IQBRICK: 132 test Python PASS e checksum dei log (3 dicembre 2026)**](docs/governance/FIKALYNDIA_QA_IQUBE_IQBRICK_2026-12-03.md). Il dossier storico conserva il primo run; il readback FOS registra anche la correzione PR #6 e i rerun successivi.
+
+
+## FIKALYNDIA website v4.2 - catalogue and preliminary requests
+
+[GitHub Pages](https://lucadeg.github.io/Fikalyndia/) | [Website source](website/README.md). Seven product detail pages, project, B2B, FAQ, contact and non-binding reservation drafts, legal notices, privacy and session storage information. No live commerce or request delivery. Legal identity, VAT and verified business contacts are explicit publication gates. Fermentato packshot now has alpha transparency. QA: 85 browser checks passed on mini-pc1.

@@ -5,6 +5,16 @@
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+    "path": "README.md",
+    "bytes": 874,
+    "sha256": "34700081ab690e00bc590350faaeaac01e15a25af09992b57476926f539dd66d"
+  },
+  {
+    "path": "amaro.html",
+    "bytes": 4779,
+    "sha256": "0d51eb2cc7a7d8dc71fd31868c5917adeb339d484d7511971805c6736498f248"
+  },
+  {
     "path": "assets/brand-v4.2/amaro.webp",
     "bytes": 371952,
     "sha256": "3fd273507d81aed360a877269a11480cc1efc337989983916b9e4d00b5ad5498"
@@ -31,13 +41,13 @@
   },
   {
     "path": "assets/brand-v4.2/fermentato.webp",
-    "bytes": 339128,
-    "sha256": "58bc8f57ed2eb3ab95fc63f41fc3049e423a24c06fee606b1c2b9ad861616ece"
+    "bytes": 270390,
+    "sha256": "5ba325ade99e5fee06958fb6101701ca2482b9d272a7a37125e0616b8d40d8e7"
   },
   {
     "path": "assets/brand-v4.2/manifest.json",
-    "bytes": 5295,
-    "sha256": "36719b3b810a6965f79a74fbd559406abf74803759354682e5014b47ed503246"
+    "bytes": 5530,
+    "sha256": "2af03b1d5e179ed3a2f31694a0960643c792362431b02b3a6674dd51d8018e10"
   },
   {
     "path": "assets/brand-v4.2/master-original.png",
@@ -80,23 +90,98 @@
     "sha256": "90ea781141682627e57ccd32d1729d0bdf51d21f30c90f0e0d108e43706e81d9"
   },
   {
+    "path": "b2b.html",
+    "bytes": 4063,
+    "sha256": "d09851dcd97ae5c36423343364f3ca0a23b1d65d28d1b7116e4433ace1097bba"
+  },
+  {
+    "path": "birra-bottiglia.html",
+    "bytes": 4926,
+    "sha256": "615677db1527d1cfa632a0431a089345de928f687f6eb466d828554c9d98c3a0"
+  },
+  {
+    "path": "birra-lattina.html",
+    "bytes": 4833,
+    "sha256": "9823cf8273fe184588aceb3d18a514803cf5fed081836b0eacd400d993c3497e"
+  },
+  {
     "path": "brand-v42.css",
-    "bytes": 3418,
-    "sha256": "a96c93359e4bd9673b3ea0ccff4ed40af64c10296a15b0a90b14d7a9bba250be"
+    "bytes": 11265,
+    "sha256": "1088be3d3b6ff07dba480586abfe833b76f1c9713d5e26204a5e8423b9158733"
+  },
+  {
+    "path": "confettura.html",
+    "bytes": 4753,
+    "sha256": "7b8185a3ffd4707b0ff7c2ab970d64a9e43a26394ee5419a3a2097bd5925f9c6"
+  },
+  {
+    "path": "contatti.html",
+    "bytes": 4930,
+    "sha256": "7b70fa523e083251406ccd5cbc800e23617cdb7e523b0649366e5db9e5c5621d"
+  },
+  {
+    "path": "cookie.html",
+    "bytes": 3517,
+    "sha256": "d653c3f34f972a595f5d3286a56d797af885d4d21a7cd3fe76d4f57b3f54417d"
+  },
+  {
+    "path": "faq.html",
+    "bytes": 3879,
+    "sha256": "c202483e1ba0c4b0328ce62da6c4b74f19e3cd3dd908d617c75cd73f0d696d50"
+  },
+  {
+    "path": "fermentato.html",
+    "bytes": 5023,
+    "sha256": "aca202c58c53ca675f00e665455ab24e30ee00577ea434a203a1a07d12580e20"
   },
   {
     "path": "index.html",
-    "bytes": 40101,
-    "sha256": "60d85b9435cc7ec08e554c360428d41200d14def8cc46981203381dffb7a30cd"
+    "bytes": 11694,
+    "sha256": "5a7ab3ace8486504d54d3e7f5945854c5a96d04500af4995c71ac4fc17505eee"
   },
   {
-    "path": "README.md",
-    "bytes": 519,
-    "sha256": "9e29724e469c211e185e08a8521f75c3f86b708efc15ef23a510e0782e7b2bc3"
+    "path": "miele.html",
+    "bytes": 4835,
+    "sha256": "d082a9c04ecd92e0ab6fd0ad3883f744575005f970af295b3b06f32c08bacc23"
+  },
+  {
+    "path": "note-legali.html",
+    "bytes": 3446,
+    "sha256": "c449f17d0f6e36f3ad49309ea5a30287a2e5198ec48bdd7d631a4e8baf4a08d4"
+  },
+  {
+    "path": "prenotazioni.html",
+    "bytes": 7301,
+    "sha256": "483e1c91429e45b3a5176b517d1a77347c4fc9f018e8b9135732800a02457abb"
+  },
+  {
+    "path": "privacy.html",
+    "bytes": 4654,
+    "sha256": "5d2273c2b04a3050fde6e14264816f8e9b8617698cf1ec7e9a44d5d3cde0eb95"
+  },
+  {
+    "path": "products.json",
+    "bytes": 7134,
+    "sha256": "ef14bc25f260d80b6ea68df9234a9e78a98a376e9b14a830cce183aa34e0f608"
+  },
+  {
+    "path": "progetto.html",
+    "bytes": 4652,
+    "sha256": "fc86815db8e8e7f8e6f0edc76f05e4cdccad7d3f6725308ddd6518cbbdcf3b2c"
   },
   {
     "path": "site.js",
-    "bytes": 3557,
-    "sha256": "9fa41eb9568f987c7e8647ec39e7d1476eacb6fff17ffe28c26e6dc13e7554f3"
+    "bytes": 5858,
+    "sha256": "10e9df2e9d0f69dd104681540d8f29978e7bdb012560c393a5e28f3251d92f7b"
+  },
+  {
+    "path": "succo.html",
+    "bytes": 4918,
+    "sha256": "1d58ce054947022f714f2143583d512dff992cca1a65692ec85e9cdb980011f2"
+  },
+  {
+    "path": "termini.html",
+    "bytes": 4452,
+    "sha256": "14698985711d564068303c1d5e268c29bc7ca105ac09f21b3613af5eb4d792b8"
   }
 ]
