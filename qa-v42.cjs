@@ -17,7 +17,7 @@ async function nav(page,w){await send('Emulation.setDeviceMetricsOverride',{widt
  socket.addEventListener('message',e=>{const m=JSON.parse(e.data);if(m.id){const p=pending.get(m.id);pending.delete(m.id);if(p){m.error?p.reject(Error(JSON.stringify(m.error))):p.resolve(m.result)}}else if(m.method==='Runtime.exceptionThrown'){errors.push(m.params.exceptionDetails.text)}else if(m.method==='Network.requestWillBeSent'){requests.push(m.params.request.url)}});
  await send('Page.enable');await send('Runtime.enable');await send('Network.enable');await send('Browser.setDownloadBehavior',{behavior:'allow',downloadPath:downloads});
  const pages=fs.readdirSync(root).filter(x=>x.endsWith('.html'));
- assert(pages.length===17,'17 HTML pages');
+ assert(pages.length===19,'19 HTML pages');
  for(const page of pages){for(const w of [320,390,768,1280]){await nav(page,w);const data=await ev("(async()=>{const imgs=[...document.images];for(const im of imgs)im.loading='eager';await Promise.all(imgs.map(im=>im.decode().catch(()=>{})));return {broken:imgs.filter(im=>!im.naturalWidth).map(im=>im.src),width:document.documentElement.scrollWidth,client:document.documentElement.clientWidth,h1:document.querySelectorAll('h1').length,links:[...document.querySelectorAll('a[href]')].map(e=>e.getAttribute('href')),bad:/docx-iqube|iqbrick/i.test(document.body.innerHTML)}})()");assert(data.h1===1&&data.broken.length===0&&!data.bad&&data.width<=data.client+1,page+' '+w+'px images/heading/overflow');for(const l of data.links){if(l.startsWith('http')||l.startsWith('#'))continue;const target=l.split(/[?#]/)[0];if(!fs.existsSync(path.join(root,target)))throw Error('broken link '+page+' '+l)} }}
  for(const w of [1920,3840]){await nav('index.html',w);assert(await ev('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'),'home '+w+'px')}
  await nav('index.html',390);
@@ -43,6 +43,32 @@ async function nav(page,w){await send('Emulation.setDeviceMetricsOverride',{widt
  assert(await ev("document.getElementById('draft-text').textContent.includes('Richiesta test')&&!document.getElementById('draft-result').hidden"),'contact draft');
  await nav('cookie.html',390);await ev("document.getElementById('clear-selection').click()");
  assert(await ev("document.getElementById('selection-count').textContent==='0'"),'clear session selection');
+ 
+ await nav('index.html',1280);
+ assert(await ev("document.querySelectorAll('.product-price').length===7 && document.body.textContent.includes('34,90') && !/catalogo in sviluppo|nessuna vendita attiva|non in vendita/i.test(document.body.textContent)"),'commercial catalogue prices and copy');
+ await nav('prenotazioni.html?prodotto=amaro',390);
+ assert(await ev("document.getElementById('order-estimate').textContent.includes('39,90')"),'retail estimate uses correct price');
+ await nav('colture-premium.html',390);
+ await ev("(async()=>{for(const x of document.images)x.loading='eager';await Promise.all([...document.images].map(x=>x.decode().catch(()=>{})))})()");
+ assert(await ev("document.querySelectorAll('.crop-card').length===6 && new Set([...document.querySelectorAll('.crop-card img')].map(e=>e.src)).size===6 && [...document.querySelectorAll('.crop-card img')].every(e=>e.naturalWidth===1100&&e.naturalHeight===825)"),'six individual crop images 1100x825');
+ assert(await ev("document.querySelectorAll('.crop-card .product-price').length===6"),'six professional price points');
+ await nav('b2b.html',1280);
+ assert(await ev("document.querySelectorAll('.spec-grid .product-price').length===3 && document.querySelectorAll('a[href=\"colture-premium.html\"]').length>=1"),'B2B service canons and navigation');
+ await nav('richiesta-colture.html?coltura=zafferano',390);
+ assert(await ev("document.querySelector('[name=q-zafferano]').value==='1'&&document.getElementById('crop-estimate').textContent.includes('26,00')"),'crop prefill and estimate');
+ await ev("document.getElementById('crop-generate').click()");
+ assert(await ev("document.getElementById('draft-result').hidden"),'invalid crop request blocked');
+ await ev("let g=document.getElementById('cultivation-form');g.elements.company.value='Ristorante QA';g.elements.name.value='Chef QA';g.elements.email.value='test@example.invalid';g.elements.location.value='Taranto';g.elements.frequency.selectedIndex=1;g.elements.model.selectedIndex=1;g.elements.nonbinding.checked=true;g.elements.read.checked=true;g.elements['q-zafferano'].value='2';g.elements['q-microgreens'].value='3';g.elements['v-microgreens'].value='Pisello';g.elements.custom.value='Mizuna rossa';g.elements.customQuantity.value='2 kg';g.elements['q-microgreens'].dispatchEvent(new Event('input',{bubbles:true}));");
+ assert(await ev("document.getElementById('crop-estimate').textContent.includes('74,50')"),'crop estimate quantity arithmetic');
+ const cropStart=requests.length;
+ await ev("document.getElementById('crop-generate').click()");
+ assert(await ev("!document.getElementById('draft-result').hidden&&document.getElementById('draft-text').textContent.includes('Mizuna rossa')&&document.getElementById('draft-text').textContent.includes('74,50')"),'crop draft with custom variety and price');
+ assert(requests.length===cropStart,'no network in crop draft');
+ await ev("document.getElementById('crop-download').click()");
+ for(let i=0;i<40&&!fs.readdirSync(downloads).some(f=>f.includes('piano-colturale'));i++)await sleep(100);
+ assert(fs.readdirSync(downloads).some(f=>f.includes('piano-colturale')&&fs.readFileSync(path.join(downloads,f),'utf8').includes('Zafferano in pistilli: 2')),'actual crop draft download');
+ await ev("document.getElementById('crop-discard').click()");
+ assert(await ev("document.getElementById('draft-result').hidden&&document.querySelector('[name=company]').value===''&&document.getElementById('crop-estimate').textContent.includes('0,00')"),'crop discard clears local data');
  assert(errors.length===0,'no uncaught browser errors');
  console.log('TOTAL '+passes+' PASS');
 })().catch(e=>{console.error(e);process.exitCode=1}).finally(()=>{socket?.close();proc?.kill();server.close()});
