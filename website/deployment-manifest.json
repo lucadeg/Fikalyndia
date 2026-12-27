@@ -216,8 +216,8 @@
   },
   {
     "path": "contatti.html",
-    "bytes": 5468,
-    "sha256": "3654b1ca24310c73ddf9ec48d7a5a583bc65d8cbaaa43469e7a572be917010fa"
+    "bytes": 5511,
+    "sha256": "cef326635573d884702746b7321cd4a7fd4c3015da55e443b2c1162d5d035f3e"
   },
   {
     "path": "cookie.html",
@@ -233,6 +233,11 @@
     "path": "email-draft.js",
     "bytes": 1352,
     "sha256": "d76036d3ab147f709b3be511ccd66fdd62492ab273051c3e76bd5278b6515bc6"
+  },
+  {
+    "path": "erp-client.js",
+    "bytes": 7717,
+    "sha256": "decd0837457c01f17cf4a11883063d2a3ab0b59983d33211ece1de52a6f4d2da"
   },
   {
     "path": "faq.html",
@@ -281,8 +286,8 @@
   },
   {
     "path": "prenotazioni.html",
-    "bytes": 10106,
-    "sha256": "5ec55e718d2cd8ff7bf3f408e70e346ad7a968ad359a10775a6a71285ca6b519"
+    "bytes": 10149,
+    "sha256": "0e7deeff332ae4f021be0a3bb7efaf290a4f8f805079c698153d90936d332464"
   },
   {
     "path": "privacy.html",
@@ -301,8 +306,8 @@
   },
   {
     "path": "richiesta-colture.html",
-    "bytes": 11575,
-    "sha256": "9b1227444dd3123b41280672ef3c5a6606677cfd21b9191b8eeccf89dddb0927"
+    "bytes": 11618,
+    "sha256": "91bf8d129d333ee4c00da40076b446c6851cd34e594f512f473931ca736937f5"
   },
   {
     "path": "site.js",
