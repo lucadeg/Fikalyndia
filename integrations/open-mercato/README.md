@@ -125,3 +125,78 @@ Native GET /api/catalog/prices supports productId, channelId, currencyCode, pric
 FIKA_PUBLIC_PRICING_ENABLED=true (separate feature gate; false by default), FIKA_PUBLIC_PRICE_KIND_ID (approved public price-kind UUID), FIKA_PUBLIC_PRICE_IDS (JSON website key -> individually approved price UUID). Verify actual native response and pricing law/commercial qualification before activating; actual product/price IDs are not supplied here. Stock availability is **not** inferred from active catalog or price records. No verified inventory/lot endpoint was located in the inspected fork, so stock reservation/availability remains blocked rather than fabricated.
 
 Tests: `python -m unittest prospect_import_test.py` and `node --test gateway.test.mjs commercial.test.mjs pricing.test.mjs`: 8 Python + 18 Node PASS locally (26 total). Real v4 offline audit passes. Browser syntax passes; live ERP, actual instance credentials, responsive browser E2E, other 38 languages, FOS reconciliation and production release remain open.
+
+## Phase 4 — private fulfillment and financial-record reconciliation
+
+The same receipt/quote/order link is used for private operator operations. The
+native routes were checked against the owner Open Mercato source, including
+payment and shipment create commands, invoice creation, order document factory,
+and the invoice/payment/shipment/return list routes. The payment and shipment
+commands enforce a parent-order optimistic version; shipment validation locks
+and checks order lines. No stock or batch API is assumed.
+
+- `fulfillment-cli.mjs snapshot`: input `{"reference":"<receipt hash>"}`. Reads the
+  scoped linked order and its invoices, payments, shipments and returns. Outputs
+  private record IDs/statuses and EUR totals in integer cents. Rejects incomplete
+  lists (maximum 100 records per type), duplicate IDs, wrong order or an order
+  version change during the read. This is a bounded reconciliation read, not a
+  transactional snapshot across the ERP.
+- `record`: explicitly records an external payment already received or an
+  external shipment already dispatched. Does not initiate a payment, charge a
+  card, buy a shipping label, reserve inventory or send an invoice.
+- `reconcile`: accepts the exact original input and only reads the native
+  records. A durable unique operation ID and evidence hash prevent replay;
+  metadata includes the request hash, operation ID and normalized payload
+  digest. On timeout or divergent readback, the operation stays pending and
+  no POST is automatically retried. Recovered records must match exact
+  evidence values, native ID if known, parent order and status.
+
+Configuration (all values are supplied privately by the deployment operator):
+`FIKA_FULFILLMENT_ENABLED=true`, `OM_SALES_READ_TOKEN` for snapshots.
+For write/reconciliation, additionally `FIKA_FULFILLMENT_WRITE_ENABLED=true`,
+`OM_FULFILLMENT_WRITE_TOKEN` (distinct from CRM and commercial tokens),
+`OM_FULFILLMENT_ORDER_STATUS_ID`, `OM_RECEIVED_PAYMENT_STATUS_ID`,
+`OM_EXTERNAL_PAYMENT_METHOD_ID`, `OM_SHIPPED_STATUS_ID`,
+`OM_EXTERNAL_SHIPPING_METHOD_ID`. These dictionary and method IDs must be
+qualified in the actual tenant before enabling. The private write token should
+have only the native scoped permissions needed to read the order and create
+payments/shipments (native manage permissions also grant broader actions;
+never expose the token). The CLI itself offers no update or delete actions.
+
+Example input schema (placeholders, not production data):
+
+```json
+{
+  "reference": "<64 hex receipt hash>",
+  "operationId": "<unique UUID>",
+  "kind": "payments",
+  "expectedUpdatedAt": "<native order updatedAt>",
+  "confirm": "RECORD_RECEIVED_EXTERNAL_PAYMENT",
+  "evidence": {
+    "reference": "<external bank or settlement reference>",
+    "amountCents": 2500,
+    "receivedAt": "<actual ISO timestamp>"
+  }
+}
+```
+
+For shipments, use `kind: "shipments"`,
+`confirm: "RECORD_DISPATCHED_EXTERNAL_SHIPMENT"`, and evidence
+`{carrier, tracking, shippedAt, items: [{orderLineId, quantity}]}`. Quantities
+must be whole units for this native endpoint. Native order-line validation
+remains authoritative. Payment amount may not exceed native outstanding balance.
+The operator is responsible for authenticating the external evidence before
+recording; this adapter does not validate bank or carrier credentials.
+
+Invoice/return records are read-only here: native invoice creation defaults to
+zero amounts if lines are omitted and does not derive order totals, so automated
+invoice writes are intentionally excluded pending a verified line/tax mapping and
+fiscal issuance flow. Native stock/batches, carrier/provider webhooks, actual
+payment initiation, electronic invoicing and live end-to-end testing remain
+unqualified. The public website continues to expose only non-sensitive
+registered-record indications through its existing receipt status API; private
+record IDs, payment amounts, tracking and evidence never reach the landing page.
+
+Tests: `node --test *.test.mjs` (28 cases) and
+`python -m unittest prospect_import_test.py` (8 cases). Tests use synthetic
+native responses and SQLite, not actual ERP transactions.
