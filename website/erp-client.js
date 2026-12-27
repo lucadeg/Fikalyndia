@@ -10,8 +10,8 @@
     return response.json();
   };
   const labels = {
-    it:{privacy:'Ho letto l’informativa per l’invio online',send:'Invia richiesta non vincolante',status:'Controlla stato',received:'Richiesta ricevuta nel CRM; nessun ordine è stato accettato.',review_closed:'Valutazione conclusa. Non costituisce accettazione di ordine.',reconciliation_required:'Esito in verifica. Non inviare una nuova richiesta.',error:'Servizio non disponibile. Conserva la bozza e riprova con lo stesso codice.',receipt:'Codice privato di verifica (conservalo; non condividerlo)',catalog:'Prodotti abilitati nel catalogo ERP',changed:'La richiesta è cambiata. Verifica prima lo stato della precedente.',required:'Leggi l’informativa online e completa i campi richiesti.'},
-    en:{privacy:'I have read the online request privacy notice',send:'Send non-binding request',status:'Check status',received:'Request received in CRM; no order has been accepted.',review_closed:'Review closed. This is not order acceptance.',reconciliation_required:'Outcome under reconciliation. Do not send a new request.',error:'Service unavailable. Keep the draft and retry with the same code.',receipt:'Private verification code (keep it; do not share)',catalog:'ERP-enabled catalog products',changed:'The request has changed. Check the previous request first.',required:'Read the online privacy notice and complete the required fields.'}
+    it:{privacy:'Ho letto l’informativa per l’invio online',send:'Invia richiesta non vincolante',status:'Controlla stato',received:'Richiesta ricevuta nel CRM; nessun ordine è stato accettato.',review_closed:'Valutazione conclusa. Non costituisce accettazione di ordine.',reconciliation_required:'Esito in verifica. Non inviare una nuova richiesta.',error:'Servizio non disponibile. Conserva la bozza e riprova con lo stesso codice.',receipt:'Codice privato di verifica (conservalo; non condividerlo)',catalog:'Prodotti abilitati nel catalogo ERP',changed:'La richiesta è cambiata. Verifica prima lo stato della precedente.',required:'Leggi l’informativa online e completa i campi richiesti.',quote_registered:'Preventivo registrato; da confermare nel canale commerciale.',order_registered:'Ordine registrato nell’ERP.',commercial_reconciliation:'Documento commerciale in verifica.',commercial_unavailable:'Stato commerciale temporaneamente non disponibile.',invoice:'Fatturazione',payment:'Registrazione pagamenti',shipment:'Spedizione',recorded:'presente nell’ERP',not_recorded:'non registrato',unavailable:'non verificabile'},
+    en:{privacy:'I have read the online request privacy notice',send:'Send non-binding request',status:'Check status',received:'Request received in CRM; no order has been accepted.',review_closed:'Review closed. This is not order acceptance.',reconciliation_required:'Outcome under reconciliation. Do not send a new request.',error:'Service unavailable. Keep the draft and retry with the same code.',receipt:'Private verification code (keep it; do not share)',catalog:'ERP-enabled catalog products',changed:'The request has changed. Check the previous request first.',required:'Read the online privacy notice and complete the required fields.',quote_registered:'Quote registered; confirmation remains in the sales channel.',order_registered:'Order registered in ERP.',commercial_reconciliation:'Commercial document under reconciliation.',commercial_unavailable:'Commercial status temporarily unavailable.',invoice:'Invoicing',payment:'Payment records',shipment:'Shipment',recorded:'record exists in ERP',not_recorded:'not recorded',unavailable:'not verified'}
   };
   const copy=labels[document.documentElement.lang.split('-')[0]]||labels.en;
   const el=(tag,txt)=>{const n=document.createElement(tag);if(txt)n.textContent=txt;return n;};
@@ -54,7 +54,13 @@
     });
     lookup.addEventListener('click',async()=>{
       lookup.disabled=true;
-      try{const result=await request('status','GET',receiptInput.value.trim());output.textContent=copy[result.state]||copy.error;}
+      try{const result=await request('status','GET',receiptInput.value.trim());output.textContent=copy[result.state]||copy.error;
+        const commercial=result.commercial;
+        if(commercial&&Object.hasOwn(copy,commercial.stage)){
+          const parts=[copy[commercial.stage]];
+          for(const k of ['invoice','payment','shipment'])if(['recorded','not_recorded','unavailable'].includes(commercial[k]))parts.push(copy[k]+': '+copy[commercial[k]]);
+          output.textContent+=' '+parts.join(' · ');
+        }}
       catch{output.textContent=copy.error;}finally{lookup.disabled=false;}
     });
     if(kind!=='contact')try{
