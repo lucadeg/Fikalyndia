@@ -8,6 +8,12 @@ function assert(cond,label){if(!cond)throw Error(label);console.log('PASS '+labe
 function send(method,params={}){return new Promise((resolve,reject)=>{const id=++seq;pending.set(id,{resolve,reject});socket.send(JSON.stringify({id,method,params}))})}
 async function ev(expression){const r=await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));return r.result.value}
 async function nav(page,w){await send('Emulation.setDeviceMetricsOverride',{width:w,height:900,deviceScaleFactor:1,mobile:false});await send('Page.navigate',{url:base+page});for(let i=0;i<60;i++){let done=false;try{done=await ev("document.readyState==='complete' && location.pathname+"+JSON.stringify('')+"==="+JSON.stringify('/'+page.split('?')[0]))}catch{}if(done)return;await sleep(100)}throw Error('navigate '+page)}
+async function checkEml(part,subject,expected){
+ let filename;for(let i=0;i<60;i++){filename=fs.readdirSync(downloads).find(f=>f.includes(part)&&f.endsWith('.eml'));if(filename)break;await sleep(100)}
+ assert(!!filename,'actual EML download '+part);
+ const raw=fs.readFileSync(path.join(downloads,filename),'utf8'),split=raw.indexOf('\r\n\r\n'),headers=raw.slice(0,split),body=Buffer.from(raw.slice(split+4).replace(/\s/g,''),'base64').toString('utf8');
+ assert(split>0&&headers.split('\r\n').includes('To:')&&headers.includes('X-Unsent: 1')&&headers.includes('Subject: '+subject)&&body.includes(expected)&&!headers.includes('test@example.invalid'),'recipient-free EML payload '+part);
+}
 (async()=>{
  await new Promise(r=>server.listen(0,'127.0.0.1',r));base='http://127.0.0.1:'+server.address().port+'/';
  proc=spawn(chrome,['--headless=new','--disable-gpu','--no-first-run','--no-sandbox','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore',windowsHide:true});
@@ -17,7 +23,7 @@ async function nav(page,w){await send('Emulation.setDeviceMetricsOverride',{widt
  socket.addEventListener('message',e=>{const m=JSON.parse(e.data);if(m.id){const p=pending.get(m.id);pending.delete(m.id);if(p){m.error?p.reject(Error(JSON.stringify(m.error))):p.resolve(m.result)}}else if(m.method==='Runtime.exceptionThrown'){errors.push(m.params.exceptionDetails.text)}else if(m.method==='Network.requestWillBeSent'){requests.push(m.params.request.url)}});
  await send('Page.enable');await send('Runtime.enable');await send('Network.enable');await send('Browser.setDownloadBehavior',{behavior:'allow',downloadPath:downloads});
  const pages=fs.readdirSync(root).filter(x=>x.endsWith('.html'));
- assert(pages.length===27,'27 HTML pages');
+ assert(pages.length===28,'28 HTML pages');
  for(const page of pages){for(const w of [320,390,768,1280]){await nav(page,w);const data=await ev("(async()=>{const imgs=[...document.images];for(const im of imgs)im.loading='eager';await Promise.all(imgs.map(im=>im.decode().catch(()=>{})));return {broken:imgs.filter(im=>!im.naturalWidth).map(im=>im.src),width:document.documentElement.scrollWidth,client:document.documentElement.clientWidth,h1:document.querySelectorAll('h1').length,links:[...document.querySelectorAll('a[href]')].map(e=>e.getAttribute('href')),bad:/docx-iqube|iqbrick/i.test(document.body.innerHTML)}})()");assert(data.h1===1&&data.broken.length===0&&!data.bad&&data.width<=data.client+1,page+' '+w+'px images/heading/overflow');for(const l of data.links){if(l.startsWith('http')||l.startsWith('#'))continue;const target=l.split(/[?#]/)[0];if(!fs.existsSync(path.join(root,target)))throw Error('broken link '+page+' '+l)} }}
  for(const w of [1920,3840]){await nav('index.html',w);assert(await ev('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'),'home '+w+'px')}
  await nav('index.html',390);
@@ -43,6 +49,8 @@ async function nav(page,w){await send('Emulation.setDeviceMetricsOverride',{widt
  assert(await ev("document.querySelector('[name=topic]').value==='b2b'"),'B2B prefill');
  await ev("let c=document.getElementById('contact-form');c.elements.name.value='Test Contact';c.elements.email.value='test@example.invalid';c.elements.message.value='Richiesta test';c.elements.read.checked=true;document.getElementById('generate').click()");
  assert(await ev("document.getElementById('draft-text').textContent.includes('Richiesta test')&&!document.getElementById('draft-result').hidden"),'contact draft');
+ await ev("document.querySelector('[data-eml-draft=contact]').click()");
+ await checkEml('bozza-contatto','FIKALYNDIA - Richiesta di contatto','Richiesta test');
  await nav('cookie.html',390);await ev("document.getElementById('clear-selection').click()");
  assert(await ev("document.getElementById('selection-count').textContent==='0'"),'clear session selection');
  
@@ -53,14 +61,19 @@ async function nav(page,w){await send('Emulation.setDeviceMetricsOverride',{widt
  await nav('cookie.html',390);await ev("document.getElementById('clear-selection').click()");
  await nav('pala.html',390);
  await ev("(async()=>{for(const x of document.images)x.loading='eager';await Promise.all([...document.images].map(x=>x.decode().catch(()=>{})))})()");
- assert(await ev("document.querySelectorAll('#pala-product-grid .product').length===6 && new Set([...document.querySelectorAll('#pala-product-grid img')].map(e=>e.src)).size===6 && [...document.querySelectorAll('#pala-product-grid img')].every(e=>e.naturalWidth===1100&&e.naturalHeight===825)"),'six individual cladode images');
+ assert(await ev("document.querySelectorAll('#pala-product-grid .product').length===7 && new Set([...document.querySelectorAll('#pala-product-grid img')].map(e=>e.src)).size===7 && [...document.querySelectorAll('#pala-product-grid img')].every(e=>e.naturalWidth===1100&&e.naturalHeight===825)"),'seven individual cladode images');
  assert(await ev("document.querySelector('[data-flt=cosmetica]').click();[...document.querySelectorAll('.product')].filter(e=>!e.hidden).length===3"),'cosmetics filter');
- assert(await ev("document.querySelector('[data-flt=agronomia]').click();[...document.querySelectorAll('.product')].filter(e=>!e.hidden).length===3"),'agronomy filter');
+ assert(await ev("document.querySelector('[data-flt=agronomia]').click();[...document.querySelectorAll('.product')].filter(e=>!e.hidden).length===4"),'agronomy filter');
  await ev("document.querySelector('[data-flt=all]').click();document.querySelector('[data-select=crema-viso]').click();document.querySelector('[data-select=biomassa]').click()");
  await nav('prenotazioni.html',390);
- assert(await ev("document.querySelectorAll('[data-qty]').length===13&&document.getElementById('q-crema-viso').value==='1'&&document.getElementById('q-biomassa').value==='1'&&document.getElementById('order-estimate').textContent.includes('29,90')&&document.getElementById('order-estimate').textContent.includes('preventivo')&&document.getElementById('adult-row').hidden"),'cladode reservation and quote exclusion');
+ assert(await ev("document.querySelectorAll('[data-qty]').length===14&&document.getElementById('q-crema-viso').value==='1'&&document.getElementById('q-biomassa').value==='1'&&document.getElementById('order-estimate').textContent.includes('29,90')&&document.getElementById('order-estimate').textContent.includes('preventivo')&&document.getElementById('adult-row').hidden"),'cladode reservation and quote exclusion');
  await ev("let f=document.getElementById('reservation-form');f.elements.name.value='QA Cladode';f.elements.email.value='test@example.invalid';f.elements.read.checked=true;f.elements.nonbinding.checked=true;document.getElementById('generate').click()");
  assert(await ev("!document.getElementById('draft-result').hidden&&document.getElementById('draft-text').textContent.includes('Biomassa di pala per filiere industriali: 1 unità (1 t) — su preventivo')&&document.getElementById('draft-text').textContent.includes('29,90')"),'quote draft without fictitious price');
+ await ev("document.querySelector('[data-eml-draft=reservation]').click()");
+ await checkEml('bozza-preordine','FIKALYNDIA - Richiesta di preordine','Biomassa di pala per filiere industriali');
+ await nav('cookie.html',390);await ev("document.getElementById('clear-selection').click()");
+ await nav('prenotazioni.html?prodotto=fertilizzante-liquido',390);
+ assert(await ev("document.getElementById('q-fertilizzante-liquido').value==='1'&&document.getElementById('order-estimate').textContent.includes('19,90')"),'fertiliser prefill and indicative price');
  await nav('contatti.html?tema=pala',390);
  assert(await ev("document.querySelector('[name=topic]').value==='pala'"),'cladode contact prefill');
  await nav('cookie.html',390);await ev("document.getElementById('clear-selection').click()");
@@ -83,6 +96,8 @@ async function nav(page,w){await send('Emulation.setDeviceMetricsOverride',{widt
  await ev("document.getElementById('crop-download').click()");
  for(let i=0;i<40&&!fs.readdirSync(downloads).some(f=>f.includes('piano-colturale'));i++)await sleep(100);
  assert(fs.readdirSync(downloads).some(f=>f.includes('piano-colturale')&&fs.readFileSync(path.join(downloads,f),'utf8').includes('Zafferano in pistilli: 2')),'actual crop draft download');
+ await ev("document.querySelector('[data-eml-draft=cultivation]').click()");
+ await checkEml('bozza-piano-colturale','FIKALYNDIA - Richiesta piano colturale B2B','Mizuna rossa');
  await ev("document.getElementById('crop-discard').click()");
  assert(await ev("document.getElementById('draft-result').hidden&&document.querySelector('[name=company]').value===''&&document.getElementById('crop-estimate').textContent.includes('0,00')"),'crop discard clears local data');
  assert(errors.length===0,'no uncaught browser errors');

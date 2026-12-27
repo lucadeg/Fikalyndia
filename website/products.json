@@ -220,6 +220,28 @@
     "group": "cosmetica"
   },
   {
+    "id": "fertilizzante-liquido",
+    "name": "Fertilizzante liquido da pala di fico d’India",
+    "family": "Agronomia",
+    "format": "1 L",
+    "price": 19.9,
+    "line": "Cladode Earth",
+    "short": "Formulazione liquida progettata per il recupero dei nutrienti dalle frazioni vegetali di cladodi, destinata alla nutrizione delle colture dopo qualificazione agronomica.",
+    "desc": "Il fertilizzante liquido valorizza la frazione liquida ottenuta dal trattamento controllato dei residui della pala, dopo la separazione delle mucillagini e delle fibre. La proposta integra digestione anaerobica, separazione solido-liquido, filtrazione e stabilizzazione, con analisi di lotto per individuare una composizione riproducibile.",
+    "recipe": "Matrice di partenza: residui vegetali di cladodi selezionati e tracciati. Digestione anaerobica controllata, separazione della frazione liquida, rimozione dei solidi, filtrazione, stabilizzazione e formulazione in base al titolo nutrizionale effettivamente misurato. Il processo deve essere verificato sperimentalmente; nessuna percentuale NPK è dichiarata prima delle analisi.",
+    "pack": "Flacone opaco da 1 L con chiusura a tenuta, etichetta tecnica e identificativo del lotto. Per usi professionali, formato e logistica da concordare.",
+    "use": "Per orticoltura, vivai e colture in serra, con modalità di somministrazione e diluizione da definire in base a titolo nutrizionale, coltura, substrato e sistema irriguo. Non destinato a uso alimentare. Non applicare come prodotto qualificato prima della scheda definitiva.",
+    "quality": "Titolo di azoto totale e ammoniacale, fosforo, potassio, carbonio organico, sostanza secca, pH, conducibilità elettrica, stabilità, carica microbiologica e contaminanti. Prove di fitotossicità, compatibilità con sistemi irrigui, conformità dei materiali di ingresso e inquadramento normativo prima dell’immissione sul mercato.",
+    "sensorial": "Liquido filtrato, omogeneità e stabilità da definire per lotto.",
+    "stage": "Preordine su richiesta",
+    "alcohol": false,
+    "priceCurrency": "EUR",
+    "priceStatus": "indicative",
+    "business_line": "pala",
+    "group": "agronomia",
+    "tests": "Titolo di azoto totale e ammoniacale, fosforo, potassio, carbonio organico, sostanza secca, pH, conducibilità elettrica, stabilità, carica microbiologica e contaminanti. Prove di fitotossicità, compatibilità con sistemi irrigui, conformità dei materiali di ingresso e inquadramento normativo prima dell’immissione sul mercato."
+  },
+  {
     "id": "ammendante",
     "name": "Ammendante da residui di pala",
     "family": "Agronomia",

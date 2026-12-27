@@ -6,8 +6,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 2748,
-    "sha256": "089b15f7e7781304f5837c9b31b0ab8f91d001549c8fcfcaa97b8ec66d51a59e"
+    "bytes": 3113,
+    "sha256": "9eb4d0c62969309dff594f63ba4277d7cc71049cd37f2e2ec59df33b79d12c40"
   },
   {
     "path": "amaro.html",
@@ -140,6 +140,11 @@
     "sha256": "906251db23a92e661a932e7a596e3333c668c276161b81f99a3fdcea3ecfa4a1"
   },
   {
+    "path": "assets/pala/fertilizzante-liquido.webp",
+    "bytes": 125132,
+    "sha256": "cb441bf554a20d419d9540ea9f067340d99a92dd7e358f0f12c32aac5a86cb35"
+  },
+  {
     "path": "assets/pala/gel-corpo.webp",
     "bytes": 136164,
     "sha256": "fd34997051f5c85cc3c0f13062c8d7a7eba09bfbdd38680883074c2a5a02306c"
@@ -211,8 +216,8 @@
   },
   {
     "path": "contatti.html",
-    "bytes": 5120,
-    "sha256": "a0a1247c3bcaca9d38c822fd19824b989cb463b339ba8bd8b97b5a6977e2f556"
+    "bytes": 5468,
+    "sha256": "3654b1ca24310c73ddf9ec48d7a5a583bc65d8cbaaa43469e7a572be917010fa"
   },
   {
     "path": "cookie.html",
@@ -225,6 +230,11 @@
     "sha256": "e949e19bc3711f05f96326b85331b99f2a08a6f13d0d811dfec6bfa71d0d47c7"
   },
   {
+    "path": "email-draft.js",
+    "bytes": 1352,
+    "sha256": "d76036d3ab147f709b3be511ccd66fdd62492ab273051c3e76bd5278b6515bc6"
+  },
+  {
     "path": "faq.html",
     "bytes": 4304,
     "sha256": "e0a52e27b1fd0f3a50f27656a95674d0bc86051e2876ee4a07b90bf550d506aa"
@@ -233,6 +243,11 @@
     "path": "fermentato.html",
     "bytes": 5306,
     "sha256": "7b2f0bc50a7ea84404ebcc6191a5ca7401d7af3ae2b0bdec453862b3a8838d3d"
+  },
+  {
+    "path": "fertilizzante-liquido.html",
+    "bytes": 6325,
+    "sha256": "6c886866554e9e368ae2eb06709e14885a9002e19532bad02ebc6c91d85ebd41"
   },
   {
     "path": "frutto.html",
@@ -246,8 +261,8 @@
   },
   {
     "path": "index.html",
-    "bytes": 11178,
-    "sha256": "9064bdf5f28d9b5b1c2eda47543906a269e38033094343a7136a18c421adaf62"
+    "bytes": 11193,
+    "sha256": "35117f0f38b24c2824083ae5c00f966a54b1b7e77cafeb2157775d7510e07c26"
   },
   {
     "path": "miele.html",
@@ -261,23 +276,23 @@
   },
   {
     "path": "pala.html",
-    "bytes": 9147,
-    "sha256": "b6cbde93a5cdc636cc4626b3bdb9b3161e900e1e238d14d19cb74ba867b5481c"
+    "bytes": 10102,
+    "sha256": "d1ad73dcbbcfe0a1554bb69787a8b6ed63a1d8718af45e1208680d0578ce93c2"
   },
   {
     "path": "prenotazioni.html",
-    "bytes": 9429,
-    "sha256": "b1f5c6583c284fcf0d090e381d5ff3463abff8c32e5532db26455f24f53cbd4b"
+    "bytes": 10106,
+    "sha256": "5ec55e718d2cd8ff7bf3f408e70e346ad7a968ad359a10775a6a71285ca6b519"
   },
   {
     "path": "privacy.html",
-    "bytes": 4798,
-    "sha256": "fc0af4d7e56101c063648998a4be1f069a73c443b57ee5a861d2c8d488a300c0"
+    "bytes": 4917,
+    "sha256": "a5f76a6aab2ab1c9752a3bc717d860e064172d53754881d4c82ec07202819bcd"
   },
   {
     "path": "products.json",
-    "bytes": 19941,
-    "sha256": "14fc314339053367436a91dc46e8f2d57f2dc07c1a09c51169b764c0192ebd09"
+    "bytes": 22496,
+    "sha256": "6b714a4bd281717ab0cc82777ed34e13d087d8b029f1e80f53d1f15f38033e0e"
   },
   {
     "path": "progetto.html",
@@ -286,13 +301,13 @@
   },
   {
     "path": "richiesta-colture.html",
-    "bytes": 11223,
-    "sha256": "c7c0c077691787c23e073631b5338a91df7689614d0fb8765e038e1406ee000d"
+    "bytes": 11575,
+    "sha256": "9b1227444dd3123b41280672ef3c5a6606677cfd21b9191b8eeccf89dddb0927"
   },
   {
     "path": "site.js",
-    "bytes": 7732,
-    "sha256": "87796754869dd45c086ffa1f2da1d75af50c680fd21ceb5bc0e51824226b3f47"
+    "bytes": 7871,
+    "sha256": "44e0828e6ada91a055489e6ff190c729ccd605516169b721a4bddc35a8d47ee6"
   },
   {
     "path": "succo.html",

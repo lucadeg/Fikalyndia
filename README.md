@@ -189,13 +189,13 @@ Il documento IQube originale è conservato integralmente in [docs/incoming/Mr Vi
 
 ## FIKALYNDIA website v4.2 - tre categorie, una filiera integrata
 
-[GitHub Pages](https://lucadeg.github.io/Fikalyndia/) | [Sorgenti del sito](website/README.md).
+[GitHub Pages](https://lucadeg.github.io/Fikalyndia/) | [Sorgenti del sito](website/README.md) | [Attivazione del canale commerciale](docs/website-commercial-channel.md).
 
 - [Trasformazione del frutto](https://lucadeg.github.io/Fikalyndia/frutto.html): sei specialità alimentari e beverage; miele come apicoltura complementare.
-- [Trasformazione della pala](https://lucadeg.github.io/Fikalyndia/pala.html): crema viso, gel corpo, balsamo cosmetico, ammendante, biochar e biomassa industriale.
+- [Trasformazione della pala](https://lucadeg.github.io/Fikalyndia/pala.html): crema viso, gel corpo, balsamo cosmetico, fertilizzante liquido, ammendante, biochar e biomassa industriale.
 - [Serre dedicate B2B](https://lucadeg.github.io/Fikalyndia/colture-premium.html): colture personalizzate per ristoranti; ramo complementare, con richiesta del piano colturale.
 
-Homepage con due filiere primarie di pari evidenza, 27 pagine HTML, 13 schede prodotto, sei immagini individuali della linea pala. Prezzi indicativi; biomassa a preventivo. I moduli producono riepiloghi locali scaricabili, non trasmettono dati e non costituiscono ordini. Identità legale, partita IVA, canali verificati e qualifica finale di prodotto restano necessari per l'operatività commerciale.
+Homepage con due filiere primarie di pari evidenza, 28 pagine HTML, 14 schede prodotto, sette immagini individuali della linea pala. Prezzi indicativi; biomassa a preventivo. I moduli producono riepiloghi locali scaricabili in TXT, bozza email EML o stampa PDF; non trasmettono dati e non costituiscono ordini. Identità legale, partita IVA, canali verificati e qualifica finale di prodotto restano necessari per l'operatività commerciale.
 
 
 ### Premium greenhouse crops and preorder price book
