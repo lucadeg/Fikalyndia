@@ -3,6 +3,7 @@ import { createHash, createHmac } from 'node:crypto';
 import { DatabaseSync } from 'node:sqlite';
 import { pathToFileURL } from 'node:url';
 import { commercialConfig, commercialLedger, commercialService, salesApi } from './commercial.mjs';
+import { pricingConfig, publicPrice } from './pricing.mjs';
 
 const uuid = /^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/i;
 const receiptPattern = /^[a-f0-9]{64}$/;
@@ -67,9 +68,10 @@ export function configFromEnv(env) {
       !env.OM_API_TOKEN || !env.FIKA_PRIVACY_VERSION || !env.FIKA_DB_PATH || (env.FIKA_RECEIPT_SECRET||'').length<32) throw Error('Invalid production configuration');
   const products=JSON.parse(env.FIKA_PUBLIC_PRODUCTS||'{}');
   if (Object.entries(products).some(([k,id])=>![...productKeys,...cropKeys].includes(k)||!uuid.test(id)) || Object.keys(products).length>20 || new Set(Object.values(products)).size!==Object.keys(products).length) throw Error('Invalid product allowlist');
-  return {enabled,origin:origin.origin,base:base.origin,privacyUrl:privacy.href,privacyVersion:env.FIKA_PRIVACY_VERSION,
+  const cfg={enabled,origin:origin.origin,base:base.origin,privacyUrl:privacy.href,privacyVersion:env.FIKA_PRIVACY_VERSION,
     tenant:env.OM_TENANT_ID,organization:env.OM_ORGANIZATION_ID,channel:env.OM_CHANNEL_ID,token:env.OM_API_TOKEN,
     secret:env.FIKA_RECEIPT_SECRET,dbPath:env.FIKA_DB_PATH,products};
+  return {...cfg,pricing:pricingConfig(env,cfg)};
 }
 
 export function openLedger(path) {
@@ -109,7 +111,9 @@ export function mercato(cfg, transport=fetch) {
         const {data}=await call('/api/catalog/products?'+search);
         if(!Array.isArray(data?.items)) throw new Fault(502,'upstream_unavailable');
         const p=data.items.find(x=>x.id===id && x.is_active===true && Array.isArray(x.channelIds) && x.channelIds.includes(cfg.channel));
-        return p && typeof p.title==='string' && typeof p.sku==='string'?{key,sku:p.sku,title:p.title,quoteOnly:p.is_quote_only===true}:null;
+        if(!p||typeof p.title!=='string'||typeof p.sku!=='string')return null;
+        const price=await publicPrice(cfg,cfg.pricing,call,key,p);
+        return {key,sku:p.sku,title:p.title,quoteOnly:p.is_quote_only===true,...(price?{price}:{})};
       }));
       return items.filter(Boolean);
     }
