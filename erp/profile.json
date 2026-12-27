@@ -5,9 +5,10 @@
   "erp": {
     "repository": "https://github.com/lucadeg/open-mercato.git",
     "branch": "fikalyndia/erp",
-    "commit": "028ae6a9dfd6e0e960f11d2b9b6cccac9daa262d",
+    "commit": "0cc2ce19ddb743c7217caf8a77fd12d6928073ed",
     "upstream": "f0dc966f204dd8389c31cac770f5f1d63803f789",
-    "version": "0.10.0"
+    "version": "0.10.0",
+    "customization_version": "0.2.0"
   },
   "profile": {
     "locale": "it-IT",
