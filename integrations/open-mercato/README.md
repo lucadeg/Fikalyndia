@@ -55,3 +55,40 @@ Run from this directory: `node gateway.mjs`. Integrate a single-instance gateway
 - Add native reconciliation tooling, durable retention enforcement, load/availability testing and operational monitoring before production activation.
 - UI strings use local i18n dictionary (Italian/English only, existing site language Italian). Other 38 locales and responsive browser tests remain open. No layout redesign.
 - FOS live project read blocked (401); no governance state has been modified.
+
+## Phase 2 — native quote/order workflow (controlled operator and readback)
+
+The same gateway now optionally projects a receipt-bound commercial stage in GET /api/fikalyndia/status. An operator-only CLI qualifies the request against an existing, explicitly linked CRM customer, creates a draft quote with native product IDs, and converts an accepted quote to an order only after an explicit operator confirmation and version check. There are no public sales mutation routes. Existing phase-1 behavior is unchanged when disabled.
+
+Verified native source contracts (owner Open Mercato fork):
+- POST /api/sales/quotes → 201 {id}; GET /api/sales/quotes?id=...&channelId=... → scoped document projection.
+- POST /api/sales/quotes/convert → 200 {orderId}; this native command replaces the quote with an order, copies metadata and uses the quote ID as the order ID when specified. It checks the quote version under a pessimistic lock using the x-om-ext-optimistic-lock-expected-updated-at header.
+- GET /api/sales/orders?id=...&channelId=... → scoped document projection.
+- GET /api/sales/{invoices,payments,shipments}?orderId=... → existence checks; if IDs cannot be verified or an API is unavailable, the corresponding value is unavailable.
+
+Additional environment variables:
+- FIKA_COMMERCIAL_ENABLED=true (separate feature gate; false by default).
+- OM_SALES_READ_TOKEN (dedicated scoped readback credential; sales.quotes.view, sales.orders.view; invoice GET requires sales.invoices.manage in the inspected native version, so omit that permission unless explicitly approved; invoice status becomes unavailable).
+- OM_SALES_WRITE_TOKEN (distinct private operator credential; required only by CLI; native quote/order permissions and scoped catalog/deal reads).
+- OM_QUOTE_DRAFT_STATUS_ID, OM_QUOTE_ACCEPTED_STATUS_ID (distinct verified native status dictionary UUIDs; do not invent).
+- FIKA_ALLOW_ORDER_CONVERSION=true (operator-only opt-in; enable only with verified native optimistic lock enabled and accepted commercial/legal conditions). Never enable automatically.
+
+Run CLI in the private operator environment with JSON on stdin (never put credentials in the command line). The reference is the hashed receiptReference stored in the native deal description, not the customer's bearer receipt. Use the existing CRM to qualify and link customer/company to the deal before issuing the quote.
+
+```
+node commercial-cli.mjs quote < private-quote-input.json
+node commercial-cli.mjs convert < private-convert-input.json
+node commercial-cli.mjs reconcile < private-reconciliation-input.json
+```
+
+Quote input: reference, customerId, lines [{key,quantity,unitPriceNet,taxRateId,quantityUnit}]. The line price and approved tax rate are provided by the authorized operator, not by the website; only active, non-quote-only allowlisted products in the configured channel may be used. No local VAT/tax calculation. The native ERP calculates totals. Alcohol requires a recorded adult declaration, which alone is not a legal sales qualification.
+
+Conversion input: reference, quoteId, expectedUpdatedAt, confirm (exact string CONVERT_ACCEPTED_QUOTE). The native quote must be in the configured accepted status, still valid, and have the exact version. A separate operator must verify true acceptance, legal/commercial eligibility, totals, stock and fulfillment before running this mutation; this code cannot prove those conditions from the dictionary status alone. No automatic checkout. This native command removes the original quote; preserve the native audit history.
+
+Reconciliation input: reference, documentId. The command performs readback and updates only the private linkage ledger; no native sales mutation. Pending quote requests cannot automatically be recreated; locate the native quote by its exact receipt and quote digest metadata, then reconcile that ID. Conversion has a deterministic order ID; after an ambiguous response verify the existing order and reconcile. Never blindly retry the native conversion. Native quotes/orders are authoritative and the private SQLite ledger is only a receipt-to-document index plus operation-state guard. Preserve it together with phase 1; take encrypted backups and restrict operator access.
+
+Website projection: quote_registered, order_registered, commercial_reconciliation or commercial_unavailable. It never includes ERP IDs, customer identity, prices, tracking numbers or internal status codes. For an order, presence of invoice/payment/shipment records is reported independently as recorded/not_recorded/unavailable; presence is not payment settlement, a legally issued invoice or delivered shipment. No create-payment, issue-invoice, reserve-stock or ship operation was added.
+
+Testing: `node --test gateway.test.mjs commercial.test.mjs` — 14/14 pass locally; uses temporary SQLite and synthetic native responses, including version conflict, lost responses, cross-tenant readback and unauthorized receipt. Actual deployment and browser-device E2E remain open. Local Italian/English strings preserve existing layout; 38 other locales remain open.
+
+Remaining phase 3: qualified bulk prospect import and customer deduplication (PR #15); inventory/lot availability, approved channel pricing, invoice issuance (including applicable fiscal workflow), payment provider and settlement, dispatch, delivery/returns, webhooks with durable event outbox/replay, and real staging verification. These remain unimplemented; no production write was performed.
