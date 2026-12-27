@@ -2,6 +2,7 @@ import http from 'node:http';
 import { createHash, createHmac } from 'node:crypto';
 import { DatabaseSync } from 'node:sqlite';
 import { pathToFileURL } from 'node:url';
+import { commercialConfig, commercialLedger, commercialService, salesApi } from './commercial.mjs';
 
 const uuid = /^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/i;
 const receiptPattern = /^[a-f0-9]{64}$/;
@@ -120,7 +121,7 @@ async function body(req) {
   for await (const chunk of req) { size+=chunk.length; if(size>16384) throw new Fault(413,'payload_too_large'); chunks.push(chunk); }
   try{return JSON.parse(Buffer.concat(chunks).toString('utf8'));}catch{invalid();}
 }
-export function server(cfg, ledger, om) {
+export function server(cfg, ledger, om, commercial=null) {
   const limits=new Map();
   function rate(req,method) {
     const now=Date.now(), key=req.socket.remoteAddress+':'+method;
@@ -157,7 +158,9 @@ export function server(cfg, ledger, om) {
         if(!match) throw new Fault(401,'receipt_required');
         const row=ledger.get(hash(match[1]));
         if(!row) throw new Fault(404,'not_found');
-        return send(200,{state:row.state==='received'?await om.status(row.deal):'reconciliation_required'});
+        const state=row.state==='received'?await om.status(row.deal):'reconciliation_required';
+        const details=row.state==='received'&&commercial?await commercial.snapshot(hash(match[1])):null;
+        return send(200,{state,...(details?{commercial:details}:{})});
       }
       throw new Fault(404,'not_found');
     }catch(e){if(!res.headersSent)send(e instanceof Fault?e.status:502,{error:e instanceof Fault?e.message:'upstream_unavailable'});}
@@ -168,6 +171,8 @@ if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href){
   const cfg=configFromEnv(process.env);
   process.umask(0o077);
   const ledger=cfg.enabled?openLedger(cfg.dbPath):null;
-  const instance=server(cfg,ledger,cfg.enabled?mercato(cfg):null);
+  const sales=cfg.enabled?commercialConfig(process.env,cfg):null;
+  const salesLedger=sales?commercialLedger(cfg.dbPath):null;
+  const instance=server(cfg,ledger,cfg.enabled?mercato(cfg):null,sales?commercialService(sales,salesLedger,salesApi(sales)):null);
   instance.listen(Number(process.env.PORT||8787),process.env.HOST||'127.0.0.1');
 }
