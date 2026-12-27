@@ -1,0 +1,4 @@
+[submodule "erp/open-mercato"]
+	path = erp/open-mercato
+	url = https://github.com/lucadeg/open-mercato.git
+	branch = fikalyndia/erp
