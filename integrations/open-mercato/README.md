@@ -92,3 +92,36 @@ Website projection: quote_registered, order_registered, commercial_reconciliatio
 Testing: `node --test gateway.test.mjs commercial.test.mjs` — 14/14 pass locally; uses temporary SQLite and synthetic native responses, including version conflict, lost responses, cross-tenant readback and unauthorized receipt. Actual deployment and browser-device E2E remain open. Local Italian/English strings preserve existing layout; 38 other locales remain open.
 
 Remaining phase 3: qualified bulk prospect import and customer deduplication (PR #15); inventory/lot availability, approved channel pricing, invoice issuance (including applicable fiscal workflow), payment provider and settlement, dispatch, delivery/returns, webhooks with durable event outbox/replay, and real staging verification. These remain unimplemented; no production write was performed.
+
+## Phase 3 — private prospect intake and qualified ERP public pricing
+
+### Prospect batch
+
+The independently published PR #15 is the source of the manifest. The exact private v4 CSV was recovered and verified against SHA-256 and all 42 column headers; the complete CSV is deliberately **not** in Git. The source remains in the owner's private archive. The offline audit (no network) yielded 2,212 source records, 912 conservative create candidates, and 1,300 held: 1,194 incomplete legal identity/VAT, 79 incomplete or invalid primary contact pairs, 23 shared identity/contact signals, and 4 possible inactive/liquidation records. Categories are mutually exclusive by first matching rule. Candidate is not proof of active VAT registration or an approved marketing contact. 0 marketing opt-ins.
+
+`prospect_import.py` performs three separate operations:
+- audit: exact source integrity and classification, aggregate only; no ERP access.
+- plan: paginated scoped native company identity reconciliation, no mutation. Native exact reference/VAT, legal/trading name, business email and phone signals are used. Existing matches (other than an exact previously imported reference) are held for manual review; no merge or overwrite. The digest binds exact scope, field mapping, full native identity snapshot and candidate decisions.
+- apply: explicit opt-in, separate write credential, approved plan digest, local single-writer SQLite lock, maximum 25 create-only candidates per run. Rechecks the plan after acquiring the lock and the candidate immediately before each create. Confirms native ID, VAT, source reference, email and phone on readback. On any uncertain write, the ledger stays pending, further writes stop, and only verified native readback can reconcile. No automatic retry or deletion. Use one controlled importer and prevent parallel native company imports/edits during this process; local lock is not a distributed ERP lock.
+- reconcile: read-only native lookup and private ledger update when the exact reference/VAT/contacts resolve uniquely. A crash can leave a writer lock: an operator must check processes/native receipts before clearing that local lock. No blind clearing, deletion or mass overwrite.
+
+Native routes/source validated: GET/POST /api/customers/companies, native companyCreateSchema, company profile custom-field handling (customFields and cf_ readback), scope and pagination. The table must return an explicit stable total and scope on every item; otherwise fail closed. No personal representative is automatically split into first/last names or created; no inferred revenue, consent, campaigns, or contact enrichment. The source retains all raw fields privately.
+
+Configuration: OM_BASE_URL (HTTPS), OM_TENANT_ID, OM_ORGANIZATION_ID, OM_PROSPECT_READ_TOKEN (customers.companies.view); for apply, separate OM_PROSPECT_WRITE_TOKEN (manage + view, tenant/org scoped), FIKA_PROSPECT_IMPORT_ENABLED=true. OM_PROSPECT_VAT_FIELD and OM_PROSPECT_REFERENCE_FIELD must be actual existing string custom field keys on the native company profile; provision and confirm them in staging first, including existing VAT coverage. Never use a broad administrator token. Store private SQLite path outside website/repository with restricted permissions and backup. Explicit owner approval after the real dry-run is required before importing.
+
+Commands (paths are private):
+```
+python prospect_import.py /private/source.csv
+python prospect_import.py /private/source.csv --mode plan
+python prospect_import.py /private/source.csv --mode apply --approve-plan APPROVED_SHA256 --ledger /private/intake.sqlite --limit 10
+python prospect_import.py /private/source.csv --mode reconcile --reference PRIVATE_BATCH_REFERENCE --ledger /private/intake.sqlite
+```
+No real native dry-run or write has occurred here. Source audit is real; unit tests use synthetic records/native responses. No status is asserted for the 912 candidates in an actual CRM.
+
+### Public catalog pricing
+
+Native GET /api/catalog/prices supports productId, channelId, currencyCode, priceKindId, quantity and quantityUnit. The gateway now optionally reads an explicitly allowlisted product-level price ID with an approved price kind. It requires the exact active product and channel, EUR, explicit public-only null audience/variant/offer selectors, an effective date range, quantity 1 and identical base/sales unit. Incomplete pages, duplicate IDs, missing fields, discounts/tier ambiguity, wrong audience or upstream errors hide the price. Return only gross amount, currency, unit and indicative flag, not internal IDs, tax costs, margins or private metadata. The existing landing shows the ERP indicative price alongside the catalog list; it does not overwrite local draft totals or accept payment.
+
+FIKA_PUBLIC_PRICING_ENABLED=true (separate feature gate; false by default), FIKA_PUBLIC_PRICE_KIND_ID (approved public price-kind UUID), FIKA_PUBLIC_PRICE_IDS (JSON website key -> individually approved price UUID). Verify actual native response and pricing law/commercial qualification before activating; actual product/price IDs are not supplied here. Stock availability is **not** inferred from active catalog or price records. No verified inventory/lot endpoint was located in the inspected fork, so stock reservation/availability remains blocked rather than fabricated.
+
+Tests: `python -m unittest prospect_import_test.py` and `node --test gateway.test.mjs commercial.test.mjs pricing.test.mjs`: 8 Python + 18 Node PASS locally (26 total). Real v4 offline audit passes. Browser syntax passes; live ERP, actual instance credentials, responsive browser E2E, other 38 languages, FOS reconciliation and production release remain open.
