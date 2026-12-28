@@ -138,18 +138,18 @@
     "data_access": "private_runtime_only",
     "no_outreach": true,
     "final_readback": "pending_recovery",
-    "creation_receipts_at_checkpoint": 425,
-    "unique_created_ids_at_checkpoint": 425,
-    "qualified_at_checkpoint": 919,
-    "qualified_with_both_contacts_at_checkpoint": 919,
+    "creation_receipts_at_checkpoint": 505,
+    "unique_created_ids_at_checkpoint": 505,
+    "qualified_at_checkpoint": 944,
+    "qualified_with_both_contacts_at_checkpoint": 944,
     "qualified_michelin_at_checkpoint": 152,
     "resume_if_needed_pid": 12156,
     "final_target_readback_pid": 31676,
     "qualified_category_totals": {
       "Ristorante stellato": 152,
-      "Ristorante gourmet": 139,
-      "Ristorante fine dining": 163,
-      "Ristorante premium": 465
+      "Ristorante gourmet": 142,
+      "Ristorante fine dining": 166,
+      "Ristorante premium": 484
     },
     "last_reconciled_complete_restaurants": 385,
     "last_reconciled_total_crm": 1215,
@@ -175,6 +175,8 @@
     "geographic_audit_pid": 26320,
     "geographic_audit_sha256": "10490f503912eb4f17719040e3c96b06c4735489f5e0f055102ec3db789f3117",
     "geographic_audit_status": "prepared_syntax_pass_waiting_for_import",
-    "geographic_audit_scope": "Native full list, source/receipt reconciliation, no duplicate contacts or IDs, exact sets and pagination for all restaurant regions and category/region, sampled province and category/province queries; no writes."
+    "geographic_audit_scope": "Native full list, source/receipt reconciliation, no duplicate contacts or IDs, exact sets and pagination for all restaurant regions and category/region, sampled province and category/province queries; no writes.",
+    "recovery_new_receipts_at_checkpoint": 120,
+    "receipt_milestone_percent_of_target": 50.5
   }
 }
