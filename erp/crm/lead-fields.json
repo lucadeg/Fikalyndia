@@ -19,7 +19,11 @@
           "Residenza turistico-alberghiera",
           "Trasformatore alimentare",
           "Villaggio turistico",
-          "Villaggio-albergo"
+          "Villaggio-albergo",
+          "Ristorante stellato",
+          "Ristorante gourmet",
+          "Ristorante fine dining",
+          "Ristorante premium"
         ],
         "description": "FIKALYNDIA CRM - qualificazione commerciale"
       }
@@ -51,7 +55,8 @@
         "options": [
           "Campania",
           "Puglia",
-          "Sicilia"
+          "Sicilia",
+          "Toscana"
         ],
         "description": "FIKALYNDIA CRM - qualificazione commerciale"
       }
@@ -75,7 +80,10 @@
           "Lecce",
           "Napoli",
           "Palermo",
-          "Salerno"
+          "Salerno",
+          "Bari",
+          "Brindisi",
+          "Grosseto"
         ],
         "description": "FIKALYNDIA CRM - qualificazione commerciale"
       }
@@ -107,7 +115,10 @@
           "5 stelle",
           "5 stelle lusso",
           "Non applicabile",
-          "Non indicata"
+          "Non indicata",
+          "2 stelle Michelin",
+          "Menu degustazione",
+          "Fine dining"
         ],
         "description": "FIKALYNDIA CRM - qualificazione commerciale"
       }

@@ -109,5 +109,34 @@
       "richiesta_colture": 200
     },
     "public_intake": "local_drafts_only_not_connected_to_crm"
+  },
+  "crm_restaurant_expansion": {
+    "date": "2026-12-28",
+    "status": "import_in_progress",
+    "target_complete_crm_restaurants": 1000,
+    "qualification_target_with_dedup_buffer": 1150,
+    "open_data_release": "2026-12-16.0",
+    "open_data_contact_rows": 77543,
+    "eligible_after_business_email_geography_status_checks": 40519,
+    "eligible_with_website": 27865,
+    "official_michelin_awards_parsed": 380,
+    "official_michelin_awards_total": 382,
+    "exact_award_matches_with_complete_public_contacts": 150,
+    "seed_import_confirmed": 7,
+    "seed_reconciliation": "PASS",
+    "seed_email_phone_complete": 7,
+    "first_qualified_snapshot": 178,
+    "first_snapshot_sha256": "80f1e91859530a1c8a6d0135548a7eddae36d83dbfb14e2f8eb3fb259cde9a0d",
+    "research_pid": 5748,
+    "import_supervisor_pid": 38176,
+    "category_options": [
+      "Ristorante stellato",
+      "Ristorante gourmet",
+      "Ristorante fine dining",
+      "Ristorante premium"
+    ],
+    "data_access": "private_runtime_only",
+    "no_outreach": true,
+    "final_readback": "pending"
   }
 }
