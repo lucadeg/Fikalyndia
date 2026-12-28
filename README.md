@@ -2,6 +2,8 @@
 
 **Sito web ufficiale:** [FIKALYNDIA — visita il sito](https://lucadeg.github.io/Fikalyndia/)
 
+**Area riservata aziendale:** [Accesso al gestionale ERP](https://lucadeg.github.io/Fikalyndia/area-riservata.html) — collegamento al portale privato, richiede accesso autorizzato alla rete aziendale e credenziali personali.
+
 **Master Project v2.2 · 7 ottobre 2026 · Puglia, Italia**
 
 *FIKALYNDIA è un piano d'impresa unitario per la trasformazione e la commercializzazione del fico d'India pugliese (`Opuntia ficus-indica`), con una roadmap per la progressiva integrazione agricola, industriale, digitale e circolare.*
