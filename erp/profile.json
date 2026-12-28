@@ -137,6 +137,13 @@
     ],
     "data_access": "private_runtime_only",
     "no_outreach": true,
-    "final_readback": "pending"
+    "final_readback": "pending",
+    "creation_receipts_at_checkpoint": 82,
+    "unique_created_ids_at_checkpoint": 82,
+    "qualified_at_checkpoint": 204,
+    "qualified_with_both_contacts_at_checkpoint": 204,
+    "qualified_michelin_at_checkpoint": 152,
+    "resume_if_needed_pid": 12156,
+    "final_target_readback_pid": 31676
   }
 }
