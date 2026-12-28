@@ -62,7 +62,9 @@
     "verified_company_contact_candidates": 6,
     "source_tsv_sha256": "0c49e8db9dda866c399a133a0173dd24b97e2b11a8d2055477ce831edc699d08",
     "data_access": "private_runtime_only",
-    "browser_gate": "pending",
-    "full_readback": "pending"
+    "browser_gate": "PASS",
+    "full_readback": "pending",
+    "confirmed_insertions_at_checkpoint": 81,
+    "final_reconciliation": "queued_after_import"
   }
 }
