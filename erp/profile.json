@@ -5,7 +5,7 @@
   "erp": {
     "repository": "https://github.com/lucadeg/open-mercato.git",
     "branch": "fikalyndia/erp",
-    "commit": "0cc2ce19ddb743c7217caf8a77fd12d6928073ed",
+    "commit": "ab4bd13dd849f6c289a0ac5ec5a138f32851c5fb",
     "upstream": "f0dc966f204dd8389c31cac770f5f1d63803f789",
     "version": "0.10.0",
     "customization_version": "0.2.0"
@@ -27,5 +27,11 @@
     "complementary_honey": 1,
     "greenhouse": 6
   },
-  "readiness": "integration_candidate_not_deployed"
+  "readiness": "build_qualified_runtime_pending",
+  "deployment_gate": {
+    "build": "PASS",
+    "database": "dedicated_tls_verified",
+    "runtime": "pending",
+    "public_website_link": "not_published"
+  }
 }
