@@ -80,6 +80,34 @@
     "with_website": 29,
     "import_exit": 0,
     "readback_exit": 0,
-    "post_import_https_exit": 0
+    "post_import_https_exit": 0,
+    "filter_matrix": {
+      "result": "PASS",
+      "passed": 33,
+      "failed": 0,
+      "total": 33,
+      "category": 9,
+      "region": 3,
+      "province": 10,
+      "combined_region_category": 10,
+      "negative": 1,
+      "exit": 0,
+      "method": "exact_external_id_set_count_and_pagination"
+    },
+    "browser_mobile_diagnostics": {
+      "result": "PASS",
+      "page_errors": 0,
+      "horizontal_overflow": false,
+      "aborted_requests": 3,
+      "exit": 0
+    },
+    "public_pages_http": {
+      "home": 200,
+      "area_riservata": 200,
+      "contatti": 200,
+      "prenotazioni": 200,
+      "richiesta_colture": 200
+    },
+    "public_intake": "local_drafts_only_not_connected_to_crm"
   }
 }

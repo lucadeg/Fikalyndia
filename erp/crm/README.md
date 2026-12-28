@@ -18,3 +18,9 @@ Accesso privato: [CRM / Aziende](https://mini-pc1.tailae55c7.ts.net:10000/backen
 - Stato: 10 definizioni persistite, 8 filtrabili; filtro positivo/negativo PASS anche dopo il lotto. Browser reale: exit 0, pagina Aziende HTTP 200, colonne Categoria lead, Regione, Provincia, Comune e Qualificazione visibili; pannello Filtri avanzati aperto; zero pageerror.
 - Distribuzione: Campania 824, Puglia 3, Sicilia 3. Con email: 6; con telefono: 4; con sito web: 29. Nessun dato di recapito inventato.
 - Evidenza operativa: `IMPORT_PASS`, `CRM_FULL_EXIT=0` (PID 33944); `CRM_FINAL_RECONCILIATION_PASS`, `CRM_READBACK_EXIT=0`, `ERP_SMOKE_PASS`, `POST_IMPORT_HTTPS_EXIT=0` (PID 29684). Health HTTP 200; API CRM senza autenticazione 401; login nativo e API autenticata HTTP 200; cookie Secure/HttpOnly verificati; redirect anonimo al login. Il test di accesso non attesta la disponibilità continuativa né la connessione Tailscale dello smartphone.
+
+## Collaudo esteso (28/12/2026)
+
+- Matrice API in sola lettura (PID 22532): 33/33 PASS, 0 FAIL, exit 0. Nove categorie, tre regioni, dieci province, dieci combinazioni categoria/regione e un caso negativo. Verificati conteggio totale, paginazione, esatto insieme degli ID fonte e assenza di duplicati per ciascun filtro.
+- Browser mobile (PID 19480): login e dashboard HTTP 200, nessun errore JavaScript, nessun overflow orizzontale, exit 0. Tre richieste GET interrotte con ERR_ABORTED (layout dashboard, stream eventi, navigazione admin); non classificate come risposte HTTP di errore.
+- Sito pubblico (PID 26148): home, area riservata, contatti, prenotazioni e richiesta colture HTTP 200. I moduli pubblici rimangono generatori di bozze locali e non trasmettono al CRM; serve un canale di acquisizione separato, non l'esposizione del gestionale privato. Dati societari e recapiti ufficiali non verificati nelle note legali pubblicate.
