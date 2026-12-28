@@ -1,0 +1,166 @@
+{
+  "entityId": "customers:customer_company_profile",
+  "definitions": [
+    {
+      "key": "fika_lead_category",
+      "kind": "select",
+      "isActive": true,
+      "configJson": {
+        "label": "Categoria lead",
+        "filterable": true,
+        "formEditable": true,
+        "listVisible": true,
+        "options": [
+          "Agriturismo",
+          "Cosmetica e botanica",
+          "Hotel",
+          "Produttore Opuntia",
+          "Produttore beverage",
+          "Residenza turistico-alberghiera",
+          "Trasformatore alimentare",
+          "Villaggio turistico",
+          "Villaggio-albergo"
+        ],
+        "description": "FIKALYNDIA CRM - qualificazione commerciale"
+      }
+    },
+    {
+      "key": "fika_country",
+      "kind": "select",
+      "isActive": true,
+      "configJson": {
+        "label": "Paese",
+        "filterable": true,
+        "formEditable": true,
+        "listVisible": true,
+        "options": [
+          "Italia"
+        ],
+        "description": "FIKALYNDIA CRM - qualificazione commerciale"
+      }
+    },
+    {
+      "key": "fika_region",
+      "kind": "select",
+      "isActive": true,
+      "configJson": {
+        "label": "Regione",
+        "filterable": true,
+        "formEditable": true,
+        "listVisible": true,
+        "options": [
+          "Campania",
+          "Puglia",
+          "Sicilia"
+        ],
+        "description": "FIKALYNDIA CRM - qualificazione commerciale"
+      }
+    },
+    {
+      "key": "fika_province",
+      "kind": "select",
+      "isActive": true,
+      "configJson": {
+        "label": "Provincia",
+        "filterable": true,
+        "formEditable": true,
+        "listVisible": true,
+        "options": [
+          "Agrigento",
+          "Avellino",
+          "Benevento",
+          "Caserta",
+          "Catania",
+          "Foggia",
+          "Lecce",
+          "Napoli",
+          "Palermo",
+          "Salerno"
+        ],
+        "description": "FIKALYNDIA CRM - qualificazione commerciale"
+      }
+    },
+    {
+      "key": "fika_city",
+      "kind": "text",
+      "isActive": true,
+      "configJson": {
+        "label": "Comune",
+        "filterable": true,
+        "formEditable": true,
+        "listVisible": true,
+        "description": "FIKALYNDIA CRM - qualificazione commerciale"
+      }
+    },
+    {
+      "key": "fika_classification",
+      "kind": "select",
+      "isActive": true,
+      "configJson": {
+        "label": "Classificazione",
+        "filterable": true,
+        "formEditable": true,
+        "listVisible": true,
+        "options": [
+          "3 stelle",
+          "4 stelle",
+          "5 stelle",
+          "5 stelle lusso",
+          "Non applicabile",
+          "Non indicata"
+        ],
+        "description": "FIKALYNDIA CRM - qualificazione commerciale"
+      }
+    },
+    {
+      "key": "fika_qualification",
+      "kind": "select",
+      "isActive": true,
+      "configJson": {
+        "label": "Qualificazione",
+        "filterable": true,
+        "formEditable": true,
+        "listVisible": true,
+        "options": [
+          "Da qualificare",
+          "Recapito aziendale verificato"
+        ],
+        "description": "FIKALYNDIA CRM - qualificazione commerciale"
+      }
+    },
+    {
+      "key": "fika_external_id",
+      "kind": "text",
+      "isActive": true,
+      "configJson": {
+        "label": "ID fonte",
+        "filterable": true,
+        "formEditable": true,
+        "listVisible": true,
+        "description": "FIKALYNDIA CRM - qualificazione commerciale"
+      }
+    },
+    {
+      "key": "fika_source_url",
+      "kind": "text",
+      "isActive": true,
+      "configJson": {
+        "label": "Fonte documentale",
+        "filterable": false,
+        "formEditable": true,
+        "listVisible": false
+      }
+    },
+    {
+      "key": "fika_source_page",
+      "kind": "text",
+      "isActive": true,
+      "configJson": {
+        "label": "Pagina fonte",
+        "filterable": false,
+        "formEditable": true,
+        "listVisible": false
+      }
+    }
+  ]
+}

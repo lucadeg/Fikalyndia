@@ -38,3 +38,7 @@ Il modulo applicativo implementa 10 registri operativi con accesso per entità e
 - Sito: `main` aggiornato a `93df37762bd5654516587a0dd7f3afba373cc725` e `gh-pages` a `1919df6b8bc5587242df6faf7d271118c1228677` con Area riservata; [Area riservata live](https://lucadeg.github.io/Fikalyndia/area-riservata.html) e homepage entrambe HTTP 200 con marker del nuovo collegamento verificati dopo propagazione.
 - Importazione nel catalogo vendibile, configurazione EUR/IVA, API tra sito e gestionale, relazioni vincolanti fra lotti, integrazione contabile/SDI: prossimi gate, non dichiarati pronti.
 - Non attivare CI GitHub Actions o servizi produttivi senza specifica autorizzazione. Non commitare dati personali o segreti.
+
+## CRM lead
+
+[Configurazione e procedura di importazione dei lead](crm/README.md): campi nativi con filtri categoria e territorio, dataset privato, importazione con deduplicazione e readback.

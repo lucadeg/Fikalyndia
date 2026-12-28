@@ -49,5 +49,20 @@
     "worker_scheduler": "not_configured",
     "website_source_commit": "93df37762bd5654516587a0dd7f3afba373cc725",
     "website_pages_commit": "1919df6b8bc5587242df6faf7d271118c1228677"
+  },
+  "crm_leads": {
+    "status": "native_fields_verified_import_in_progress",
+    "date": "2026-12-28",
+    "company_fields": 10,
+    "filterable_fields": 8,
+    "pilot": "PASS",
+    "combined_category_province_filter_positive_negative": "PASS",
+    "target_records": 830,
+    "registry_candidates": 824,
+    "verified_company_contact_candidates": 6,
+    "source_tsv_sha256": "0c49e8db9dda866c399a133a0173dd24b97e2b11a8d2055477ce831edc699d08",
+    "data_access": "private_runtime_only",
+    "browser_gate": "pending",
+    "full_readback": "pending"
   }
 }
