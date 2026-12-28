@@ -27,11 +27,27 @@
     "complementary_honey": 1,
     "greenhouse": 6
   },
-  "readiness": "build_qualified_runtime_pending",
+  "readiness": "private_https_verified",
   "deployment_gate": {
     "build": "PASS",
-    "database": "dedicated_tls_verified",
-    "runtime": "pending",
-    "public_website_link": "not_published"
+    "database": "dedicated_tls_verified_initialized",
+    "runtime": "PASS",
+    "public_website_link": "live_verified_http_200"
+  },
+  "private_deployment": {
+    "verified_date": "2026-12-28",
+    "access": "tailnet-only + native staff authentication",
+    "endpoint": "https://mini-pc1.tailae55c7.ts.net:10000/login",
+    "initialized_tables": 359,
+    "active_human_users": 1,
+    "superadmins": 1,
+    "reference_products": 14,
+    "reference_greenhouse_crops": 6,
+    "local_smoke_exit": 0,
+    "private_https_smoke_exit": 0,
+    "web_start": "user_logon",
+    "worker_scheduler": "not_configured",
+    "website_source_commit": "93df37762bd5654516587a0dd7f3afba373cc725",
+    "website_pages_commit": "1919df6b8bc5587242df6faf7d271118c1228677"
   }
 }
