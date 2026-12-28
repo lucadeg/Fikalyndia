@@ -13,3 +13,6 @@ Thirteen consumer product price hypotheses (six fruit, one honey, six cladode), 
 
 ## Liquid plant nutrition
 The liquid-fertilizer formulation is a distinct product hypothesis derived from controlled recovery of nutrients in cladode digestate. It is not a validated NPK grade, registered fertiliser or a certified product. Batch characterisation, agronomic trials and applicable qualification are mandatory.
+
+## Area riservata
+The public website provides a link to the distinct authenticated ERP, restricted to the company private network. The public page has no login form, credential collection, password storage, or automatic connection to the portal. Publish only after exact deployment, authentication, and private-route verification.
