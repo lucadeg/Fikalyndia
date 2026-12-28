@@ -51,7 +51,7 @@
     "website_pages_commit": "1919df6b8bc5587242df6faf7d271118c1228677"
   },
   "crm_leads": {
-    "status": "native_fields_verified_import_in_progress",
+    "status": "native_import_verified",
     "date": "2026-12-28",
     "company_fields": 10,
     "filterable_fields": 8,
@@ -63,8 +63,23 @@
     "source_tsv_sha256": "0c49e8db9dda866c399a133a0173dd24b97e2b11a8d2055477ce831edc699d08",
     "data_access": "private_runtime_only",
     "browser_gate": "PASS",
-    "full_readback": "pending",
-    "confirmed_insertions_at_checkpoint": 81,
-    "final_reconciliation": "queued_after_import"
+    "full_readback": "PASS",
+    "confirmed_insertions_at_checkpoint": 830,
+    "final_reconciliation": "PASS",
+    "post_import_https": "PASS",
+    "confirmed_records": 830,
+    "missing": 0,
+    "field_mismatch": 0,
+    "regions": {
+      "Campania": 824,
+      "Puglia": 3,
+      "Sicilia": 3
+    },
+    "with_email": 6,
+    "with_phone": 4,
+    "with_website": 29,
+    "import_exit": 0,
+    "readback_exit": 0,
+    "post_import_https_exit": 0
   }
 }
