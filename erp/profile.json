@@ -111,10 +111,10 @@
     "public_intake": "local_drafts_only_not_connected_to_crm"
   },
   "crm_restaurant_expansion": {
-    "date": "2026-12-28",
-    "status": "recovery_import_in_progress",
-    "target_complete_crm_restaurants": 1000,
-    "qualification_target_with_dedup_buffer": 1150,
+    "date": "2026-12-29",
+    "status": "expansion_to_2000_in_progress",
+    "target_complete_crm_restaurants": 2000,
+    "qualification_target_with_dedup_buffer": 2300,
     "open_data_release": "2026-12-16.0",
     "open_data_contact_rows": 77543,
     "eligible_after_business_email_geography_status_checks": 40519,
@@ -137,20 +137,14 @@
     ],
     "data_access": "private_runtime_only",
     "no_outreach": true,
-    "final_readback": "pending_recovery",
-    "creation_receipts_at_checkpoint": 505,
-    "unique_created_ids_at_checkpoint": 505,
-    "qualified_at_checkpoint": 944,
-    "qualified_with_both_contacts_at_checkpoint": 944,
+    "final_readback": "pending_initial_then_2000",
+    "creation_receipts_at_checkpoint": 751,
+    "unique_created_ids_at_checkpoint": 751,
+    "qualified_at_checkpoint": 1012,
+    "qualified_with_both_contacts_at_checkpoint": 1012,
     "qualified_michelin_at_checkpoint": 152,
     "resume_if_needed_pid": 12156,
     "final_target_readback_pid": 31676,
-    "qualified_category_totals": {
-      "Ristorante stellato": 152,
-      "Ristorante gourmet": 142,
-      "Ristorante fine dining": 166,
-      "Ristorante premium": 484
-    },
     "last_reconciled_complete_restaurants": 385,
     "last_reconciled_total_crm": 1215,
     "last_reconciled_incomplete": 0,
@@ -177,6 +171,34 @@
     "geographic_audit_status": "prepared_syntax_pass_waiting_for_import",
     "geographic_audit_scope": "Native full list, source/receipt reconciliation, no duplicate contacts or IDs, exact sets and pagination for all restaurant regions and category/region, sampled province and category/province queries; no writes.",
     "recovery_new_receipts_at_checkpoint": 120,
-    "receipt_milestone_percent_of_target": 50.5
+    "initial_target_complete_crm_restaurants": 1000,
+    "initial_recovery_qualification_target": 1150,
+    "qualified_category_totals_at_national_checkpoint": {
+      "Ristorante stellato": 152,
+      "Ristorante gourmet": 146,
+      "Ristorante fine dining": 183,
+      "Ristorante premium": 528
+    },
+    "national_qualified_at_checkpoint": 1009,
+    "manual_expansion_qualified_at_checkpoint": 7,
+    "qualified_campania_at_dedup_checkpoint": 101,
+    "qualified_amalfi_coast_at_dedup_checkpoint": 12,
+    "qualified_sorrento_peninsula_and_adjacent_at_dedup_checkpoint": 27,
+    "qualified_categories_scope": "National snapshot only; combined union checkpoint separately",
+    "priority_geographies": [
+      "Costiera Amalfitana",
+      "Penisola Sorrentina e comuni limitrofi",
+      "Campania",
+      "Resto d'Italia"
+    ],
+    "campania_expansion_extract_pid": 30572,
+    "campania_expansion_extract_sha256": "7cd1e82ca2e923e8af1d0fb81242ca47e9d72a18dfeb539eb6fbe2ad4a5caadf",
+    "campania_qualifier_pid": 17468,
+    "campania_qualifier_sha256": "d3bd49202ffc59de4e9fa78263c9bdb9383b486e05cefafa3e80860dd6efacc9",
+    "expanded_import_supervisor_pid": 30068,
+    "expanded_merge_sha256": "505930dbc51789e16e6f5c2ec5752dbddf5049425fda97a4ac05f801168cdaa6",
+    "expanded_audit_sha256": "e91553d79c8253ff85d73a53d7f8ae4ca14e72568c4d5a72600bf44a796f3c29",
+    "expanded_supervisor_status": "waiting_previous_import_and_geographic_audit",
+    "expansion_contact_policy": "Official-website public business contact extraction, missing dataset contact(s) must be filled, explicit dining quality evidence, no guessed emails, robots checks, identity check, conservative deduplication."
   }
 }
