@@ -39,7 +39,7 @@
     "access": "tailnet-only + native staff authentication",
     "endpoint": "https://mini-pc1.tailae55c7.ts.net:10000/login",
     "initialized_tables": 359,
-    "active_human_users": 1,
+    "active_human_users": 3,
     "superadmins": 1,
     "reference_products": 14,
     "reference_greenhouse_crops": 6,
@@ -48,7 +48,29 @@
     "web_start": "user_logon",
     "worker_scheduler": "not_configured",
     "website_source_commit": "93df37762bd5654516587a0dd7f3afba373cc725",
-    "website_pages_commit": "1919df6b8bc5587242df6faf7d271118c1228677"
+    "website_pages_commit": "1919df6b8bc5587242df6faf7d271118c1228677",
+    "active_auth_users": 4,
+    "team_access": {
+      "date": "2026-12-29",
+      "status": "native_members_provisioned_https_rbac_verified",
+      "named_accounts": 3,
+      "roles": {
+        "admin": 1,
+        "employee": 2
+      },
+      "technical_superadmin_preserved": true,
+      "unique_user_ids": 3,
+      "https_login_pass": 3,
+      "crm_read_pass": 3,
+      "employee_admin_route_denied": 2,
+      "admin_admin_route_allowed": 1,
+      "secure_httponly_session_cookies": 3,
+      "credential_storage": "private device-only Windows CurrentUser DPAPI; owner and SYSTEM ACL; no secrets or personal login aliases in repository",
+      "password_delivery": "private owner-controlled distribution; internal aliases are not routable email",
+      "tailnet_device_access": "required; independent member devices not verified",
+      "provisioning_exit": 0,
+      "provisioning_pid": 36676
+    }
   },
   "crm_leads": {
     "status": "native_import_verified",
@@ -140,8 +162,8 @@
     "final_readback": "preflight_905_PASS_target_2000_pending",
     "creation_receipts_at_checkpoint": 905,
     "unique_created_ids_at_checkpoint": 905,
-    "qualified_at_checkpoint": 1571,
-    "qualified_with_both_contacts_at_checkpoint": 1571,
+    "qualified_at_checkpoint": 1576,
+    "qualified_with_both_contacts_at_checkpoint": 1576,
     "qualified_michelin_at_checkpoint": 152,
     "resume_if_needed_pid": 12156,
     "final_target_readback_pid": 31676,
@@ -208,7 +230,7 @@
       "planned_new": 598,
       "verified_schema_fields": 10,
       "verified_options_added": 8,
-      "observed_created_unreconciled": 2
+      "observed_created_unreconciled": 250
     },
     "recovery_master_sha256": "d25104f5fa236c17ce27ab62a64d3f85c63e4a05c8eb7deeb89afe562b90aad7",
     "reconciled_integrity": {
