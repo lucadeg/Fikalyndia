@@ -202,7 +202,13 @@
       "campania": 62,
       "amalfi_coast": 14,
       "sha256": "e5e8945ce493b4f5d79131413ad9c614c3b1f0c5fbd889860017a5edb932e7db",
-      "status": "started_not_yet_reconciled"
+      "status": "native_writes_observed_pending_reconciliation",
+      "existing_crm_before": 1735,
+      "native_dedupe_skipped": 2,
+      "planned_new": 598,
+      "verified_schema_fields": 10,
+      "verified_options_added": 8,
+      "observed_created_unreconciled": 2
     },
     "recovery_master_sha256": "d25104f5fa236c17ce27ab62a64d3f85c63e4a05c8eb7deeb89afe562b90aad7",
     "reconciled_integrity": {
